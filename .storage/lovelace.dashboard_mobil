@@ -186,6 +186,37 @@
                   }
                 },
                 {
+                  "type": "custom:mushroom-media-player-card",
+                  "entity": "media_player.living_room_living_room",
+                  "use_media_info": false,
+                  "show_volume_level": false,
+                  "volume_controls": [
+                    "volume_set",
+                    "volume_mute"
+                  ],
+                  "media_controls": [
+                    "play_pause_stop",
+                    "next",
+                    "previous",
+                    "on_off"
+                  ],
+                  "collapsible_controls": true,
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "state_not": "idle"
+                    }
+                  ],
+                  "primary_info": "state",
+                  "secondary_info": "none",
+                  "icon_type": "none",
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": 1
+                  },
+                  "layout": "horizontal"
+                },
+                {
                   "show_state": false,
                   "show_name": false,
                   "camera_view": "auto",
@@ -210,6 +241,120 @@
                           "condition": "state",
                           "entity": "vacuum.karen",
                           "state_not": "idle"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "type": "button",
+                  "name": "Testlampa för popup",
+                  "icon": "mdi:test-tube",
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  },
+                  "icon_height": "40px",
+                  "entity": "switch.tegel_kok_tak",
+                  "hold_action": {
+                    "action": "toggle"
+                  },
+                  "double_tap_action": {
+                    "action": "toggle"
+                  }
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "type": "button",
+                  "name": "Starta om Home Assistant",
+                  "icon": "mdi:restart",
+                  "tap_action": {
+                    "action": "call-service",
+                    "service": "homeassistant.restart"
+                  },
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  },
+                  "icon_height": "40px"
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "type": "button",
+                  "name": "Testlampa för popup",
+                  "icon": "",
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  },
+                  "icon_height": "40px",
+                  "entity": "input_boolean.clock_large",
+                  "hold_action": {
+                    "action": "toggle"
+                  },
+                  "double_tap_action": {
+                    "action": "toggle"
+                  },
+                  "tap_action": {
+                    "action": "toggle"
+                  }
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "type": "button",
+                  "name": "Mys",
+                  "icon": "mdi:sofa-outline",
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  },
+                  "icon_height": "40px",
+                  "entity": "scene.mys",
+                  "hold_action": {
+                    "action": "toggle"
+                  },
+                  "double_tap_action": {
+                    "action": "toggle"
+                  },
+                  "tap_action": {
+                    "action": "toggle"
+                  }
+                },
+                {
+                  "type": "vertical-stack",
+                  "cards": [
+                    {
+                      "type": "horizontal-stack",
+                      "cards": [
+                        {
+                          "type": "horizontal-stack",
+                          "cards": [
+                            {
+                              "type": "button",
+                              "name": "Mys",
+                              "icon": "mdi:sofa-outline",
+                              "grid_options": {
+                                "columns": 2,
+                                "rows": 1
+                              },
+                              "icon_height": "40px",
+                              "entity": "scene.mys",
+                              "hold_action": {
+                                "action": "toggle"
+                              },
+                              "double_tap_action": {
+                                "action": "toggle"
+                              },
+                              "tap_action": {
+                                "action": "toggle"
+                              }
+                            }
+                          ]
                         }
                       ]
                     }
@@ -249,94 +394,6 @@
                       "state": "off"
                     }
                   ]
-                },
-                {
-                  "show_name": false,
-                  "show_icon": true,
-                  "type": "button",
-                  "name": "Starta om Home Assistant",
-                  "icon": "mdi:restart",
-                  "tap_action": {
-                    "action": "call-service",
-                    "service": "homeassistant.restart"
-                  },
-                  "grid_options": {
-                    "columns": 2,
-                    "rows": 1
-                  },
-                  "icon_height": "40px"
-                },
-                {
-                  "show_name": false,
-                  "show_icon": true,
-                  "type": "button",
-                  "name": "Testlampa för popup",
-                  "icon": "mdi:test-tube",
-                  "grid_options": {
-                    "columns": 2,
-                    "rows": 1
-                  },
-                  "icon_height": "40px",
-                  "entity": "switch.tegel_kok_tak",
-                  "hold_action": {
-                    "action": "toggle"
-                  },
-                  "double_tap_action": {
-                    "action": "toggle"
-                  }
-                },
-                {
-                  "show_name": false,
-                  "show_icon": true,
-                  "type": "button",
-                  "name": "Testlampa för popup",
-                  "icon": "",
-                  "grid_options": {
-                    "columns": 2,
-                    "rows": 1
-                  },
-                  "icon_height": "40px",
-                  "entity": "input_boolean.clock_large",
-                  "hold_action": {
-                    "action": "toggle"
-                  },
-                  "double_tap_action": {
-                    "action": "toggle"
-                  },
-                  "tap_action": {
-                    "action": "toggle"
-                  }
-                },
-                {
-                  "type": "custom:mushroom-media-player-card",
-                  "entity": "media_player.living_room_living_room",
-                  "use_media_info": false,
-                  "show_volume_level": false,
-                  "volume_controls": [
-                    "volume_set",
-                    "volume_mute"
-                  ],
-                  "media_controls": [
-                    "play_pause_stop",
-                    "next",
-                    "previous",
-                    "on_off"
-                  ],
-                  "collapsible_controls": true,
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "state_not": "idle"
-                    }
-                  ],
-                  "primary_info": "state",
-                  "secondary_info": "none",
-                  "icon_type": "none",
-                  "grid_options": {
-                    "columns": 6,
-                    "rows": 1
-                  },
-                  "layout": "horizontal"
                 },
                 {
                   "type": "custom:sensor-bar-card-plus",
