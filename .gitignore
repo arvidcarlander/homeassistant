@@ -23,6 +23,10 @@ home-assistant_v2.db*
 /.storage/http.auth
 /.storage/core.config_entries
 /.storage/cloud
+/.storage/home_intercom.pwa_token
+/.storage/application_credentials
+/.storage/backup
+/.storage/bkp*/
 
 # Misc
 custom_icons/*.zip

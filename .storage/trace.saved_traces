@@ -7,12 +7,12 @@
       {
         "extended_dict": {
           "last_step": "action/0",
-          "run_id": "b13dd9b27c0da62e80dd437e3fdd12e3",
+          "run_id": "2c59cac1c3824bcb2521d8d8d52334ea",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:32.130689+00:00",
-            "finish": "2026-11-04T11:06:32.133124+00:00"
+            "start": "2026-11-04T12:29:57.071333+00:00",
+            "finish": "2026-11-04T12:29:57.071863+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
@@ -21,23 +21,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-11-04T11:06:32.130806+00:00",
+                "timestamp": "2026-11-04T12:29:57.071374+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.update_temperature_age",
                     "state": "on",
                     "attributes": {
                       "id": "1793630639524",
-                      "last_triggered": "2026-11-04T11:06:31.131565+00:00",
+                      "last_triggered": "2026-11-04T12:29:56.072342+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "Update temperature age"
                     },
-                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
-                    "last_reported": "2026-11-04T11:06:31.133393+00:00",
-                    "last_updated": "2026-11-04T11:06:31.133393+00:00",
+                    "last_changed": "2026-11-04T12:12:46.464669+00:00",
+                    "last_reported": "2026-11-04T12:29:56.073884+00:00",
+                    "last_updated": "2026-11-04T12:29:56.073884+00:00",
                     "context": {
-                      "id": "01M6K3TCTVX05H680RQNWJ5RSV",
+                      "id": "01M6K8K4F7A68EHWZCKRJB3RPE",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -47,7 +47,7 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-11-04T12:06:32.130414+01:00",
+                    "now": "2026-11-04T13:29:57.071253+01:00",
                     "description": "time pattern"
                   }
                 }
@@ -56,10 +56,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-11-04T11:06:32.131472+00:00",
+                "timestamp": "2026-11-04T12:29:57.071499+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01M6K3TDT2B3VXXC2J472E89G3",
+                    "id": "01M6K8K5EF5MPNVP56929R63EB",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -69,7 +69,7 @@
                     "domain": "input_number",
                     "service": "set_value",
                     "service_data": {
-                      "value": 138,
+                      "value": 1030,
                       "entity_id": [
                         "input_number.test_elapsed_sensor"
                       ]
@@ -109,19 +109,19 @@
           },
           "blueprint_inputs": null,
           "context": {
-            "id": "01M6K3TDT2B3VXXC2J472E89G3",
+            "id": "01M6K8K5EF5MPNVP56929R63EB",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/0",
-          "run_id": "b13dd9b27c0da62e80dd437e3fdd12e3",
+          "run_id": "2c59cac1c3824bcb2521d8d8d52334ea",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:32.130689+00:00",
-            "finish": "2026-11-04T11:06:32.133124+00:00"
+            "start": "2026-11-04T12:29:57.071333+00:00",
+            "finish": "2026-11-04T12:29:57.071863+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
@@ -131,12 +131,12 @@
       {
         "extended_dict": {
           "last_step": "action/0",
-          "run_id": "250ec457ac4944f800d4b41116fa8ff0",
+          "run_id": "5f69e57d993f7cb96838084214159d8f",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:33.130195+00:00",
-            "finish": "2026-11-04T11:06:33.132492+00:00"
+            "start": "2026-11-04T12:29:58.072971+00:00",
+            "finish": "2026-11-04T12:29:58.075015+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
@@ -145,23 +145,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-11-04T11:06:33.130278+00:00",
+                "timestamp": "2026-11-04T12:29:58.073102+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.update_temperature_age",
                     "state": "on",
                     "attributes": {
                       "id": "1793630639524",
-                      "last_triggered": "2026-11-04T11:06:32.130973+00:00",
+                      "last_triggered": "2026-11-04T12:29:57.071418+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "Update temperature age"
                     },
-                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
-                    "last_reported": "2026-11-04T11:06:32.132842+00:00",
-                    "last_updated": "2026-11-04T11:06:32.132842+00:00",
+                    "last_changed": "2026-11-04T12:12:46.464669+00:00",
+                    "last_reported": "2026-11-04T12:29:57.071830+00:00",
+                    "last_updated": "2026-11-04T12:29:57.071830+00:00",
                     "context": {
-                      "id": "01M6K3TDT2B3VXXC2J472E89G3",
+                      "id": "01M6K8K5EF5MPNVP56929R63EB",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -171,7 +171,7 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-11-04T12:06:33.129906+01:00",
+                    "now": "2026-11-04T13:29:58.072740+01:00",
                     "description": "time pattern"
                   }
                 }
@@ -180,10 +180,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-11-04T11:06:33.130865+00:00",
+                "timestamp": "2026-11-04T12:29:58.073598+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01M6K3TESA2AJP931MCV6SVW03",
+                    "id": "01M6K8K6DR99D4A09B9ZG8E7NN",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -193,7 +193,7 @@
                     "domain": "input_number",
                     "service": "set_value",
                     "service_data": {
-                      "value": 139,
+                      "value": 1031,
                       "entity_id": [
                         "input_number.test_elapsed_sensor"
                       ]
@@ -233,19 +233,19 @@
           },
           "blueprint_inputs": null,
           "context": {
-            "id": "01M6K3TESA2AJP931MCV6SVW03",
+            "id": "01M6K8K6DR99D4A09B9ZG8E7NN",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/0",
-          "run_id": "250ec457ac4944f800d4b41116fa8ff0",
+          "run_id": "5f69e57d993f7cb96838084214159d8f",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:33.130195+00:00",
-            "finish": "2026-11-04T11:06:33.132492+00:00"
+            "start": "2026-11-04T12:29:58.072971+00:00",
+            "finish": "2026-11-04T12:29:58.075015+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
@@ -255,12 +255,12 @@
       {
         "extended_dict": {
           "last_step": "action/0",
-          "run_id": "80253c2af5940efb02ced6f3b6ca3214",
+          "run_id": "175c61b06b48737ae3f841e0e9512dcd",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:34.130710+00:00",
-            "finish": "2026-11-04T11:06:34.133003+00:00"
+            "start": "2026-11-04T12:29:59.071919+00:00",
+            "finish": "2026-11-04T12:29:59.072631+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
@@ -269,23 +269,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-11-04T11:06:34.130795+00:00",
+                "timestamp": "2026-11-04T12:29:59.071970+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.update_temperature_age",
                     "state": "on",
                     "attributes": {
                       "id": "1793630639524",
-                      "last_triggered": "2026-11-04T11:06:33.130424+00:00",
+                      "last_triggered": "2026-11-04T12:29:58.073280+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "Update temperature age"
                     },
-                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
-                    "last_reported": "2026-11-04T11:06:33.132235+00:00",
-                    "last_updated": "2026-11-04T11:06:33.132235+00:00",
+                    "last_changed": "2026-11-04T12:12:46.464669+00:00",
+                    "last_reported": "2026-11-04T12:29:58.074861+00:00",
+                    "last_updated": "2026-11-04T12:29:58.074861+00:00",
                     "context": {
-                      "id": "01M6K3TESA2AJP931MCV6SVW03",
+                      "id": "01M6K8K6DR99D4A09B9ZG8E7NN",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -295,7 +295,7 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-11-04T12:06:34.130469+01:00",
+                    "now": "2026-11-04T13:29:59.071825+01:00",
                     "description": "time pattern"
                   }
                 }
@@ -304,10 +304,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-11-04T11:06:34.131420+00:00",
+                "timestamp": "2026-11-04T12:29:59.072146+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01M6K3TFRJF0QT7MEM0DKQNBF0",
+                    "id": "01M6K8K7CZMFN7YEZE9QM9JPDJ",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -317,7 +317,7 @@
                     "domain": "input_number",
                     "service": "set_value",
                     "service_data": {
-                      "value": 140,
+                      "value": 1032,
                       "entity_id": [
                         "input_number.test_elapsed_sensor"
                       ]
@@ -357,19 +357,19 @@
           },
           "blueprint_inputs": null,
           "context": {
-            "id": "01M6K3TFRJF0QT7MEM0DKQNBF0",
+            "id": "01M6K8K7CZMFN7YEZE9QM9JPDJ",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/0",
-          "run_id": "80253c2af5940efb02ced6f3b6ca3214",
+          "run_id": "175c61b06b48737ae3f841e0e9512dcd",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:34.130710+00:00",
-            "finish": "2026-11-04T11:06:34.133003+00:00"
+            "start": "2026-11-04T12:29:59.071919+00:00",
+            "finish": "2026-11-04T12:29:59.072631+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
@@ -379,12 +379,12 @@
       {
         "extended_dict": {
           "last_step": "action/0",
-          "run_id": "428cf508aa343898df3bf1daf768c7b9",
+          "run_id": "4f8cfa555729d6551db74ac18dd01f0c",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:35.130221+00:00",
-            "finish": "2026-11-04T11:06:35.132422+00:00"
+            "start": "2026-11-04T12:30:00.072033+00:00",
+            "finish": "2026-11-04T12:30:00.072735+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
@@ -393,23 +393,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-11-04T11:06:35.130323+00:00",
+                "timestamp": "2026-11-04T12:30:00.072084+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.update_temperature_age",
                     "state": "on",
                     "attributes": {
                       "id": "1793630639524",
-                      "last_triggered": "2026-11-04T11:06:34.130941+00:00",
+                      "last_triggered": "2026-11-04T12:29:59.072022+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "Update temperature age"
                     },
-                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
-                    "last_reported": "2026-11-04T11:06:34.132751+00:00",
-                    "last_updated": "2026-11-04T11:06:34.132751+00:00",
+                    "last_changed": "2026-11-04T12:12:46.464669+00:00",
+                    "last_reported": "2026-11-04T12:29:59.072582+00:00",
+                    "last_updated": "2026-11-04T12:29:59.072582+00:00",
                     "context": {
-                      "id": "01M6K3TFRJF0QT7MEM0DKQNBF0",
+                      "id": "01M6K8K7CZMFN7YEZE9QM9JPDJ",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -419,7 +419,7 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-11-04T12:06:35.129956+01:00",
+                    "now": "2026-11-04T13:30:00.071932+01:00",
                     "description": "time pattern"
                   }
                 }
@@ -428,10 +428,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-11-04T11:06:35.130877+00:00",
+                "timestamp": "2026-11-04T12:30:00.072254+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01M6K3TGQT7S4J69841RH8DNJA",
+                    "id": "01M6K8K8C88CCH1FK3BRFB7MWZ",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -441,7 +441,7 @@
                     "domain": "input_number",
                     "service": "set_value",
                     "service_data": {
-                      "value": 141,
+                      "value": 1033,
                       "entity_id": [
                         "input_number.test_elapsed_sensor"
                       ]
@@ -481,19 +481,19 @@
           },
           "blueprint_inputs": null,
           "context": {
-            "id": "01M6K3TGQT7S4J69841RH8DNJA",
+            "id": "01M6K8K8C88CCH1FK3BRFB7MWZ",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/0",
-          "run_id": "428cf508aa343898df3bf1daf768c7b9",
+          "run_id": "4f8cfa555729d6551db74ac18dd01f0c",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:35.130221+00:00",
-            "finish": "2026-11-04T11:06:35.132422+00:00"
+            "start": "2026-11-04T12:30:00.072033+00:00",
+            "finish": "2026-11-04T12:30:00.072735+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
@@ -503,12 +503,12 @@
       {
         "extended_dict": {
           "last_step": "action/0",
-          "run_id": "c61eec14cec25d1931901034180f5c0a",
+          "run_id": "206d124470a06340aeb1297ac3496ab8",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:36.130451+00:00",
-            "finish": "2026-11-04T11:06:36.132604+00:00"
+            "start": "2026-11-04T12:30:01.071615+00:00",
+            "finish": "2026-11-04T12:30:01.073831+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
@@ -517,23 +517,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-11-04T11:06:36.130535+00:00",
+                "timestamp": "2026-11-04T12:30:01.071761+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.update_temperature_age",
                     "state": "on",
                     "attributes": {
                       "id": "1793630639524",
-                      "last_triggered": "2026-11-04T11:06:35.130466+00:00",
+                      "last_triggered": "2026-11-04T12:30:00.072147+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "Update temperature age"
                     },
-                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
-                    "last_reported": "2026-11-04T11:06:35.132184+00:00",
-                    "last_updated": "2026-11-04T11:06:35.132184+00:00",
+                    "last_changed": "2026-11-04T12:12:46.464669+00:00",
+                    "last_reported": "2026-11-04T12:30:00.072683+00:00",
+                    "last_updated": "2026-11-04T12:30:00.072683+00:00",
                     "context": {
-                      "id": "01M6K3TGQT7S4J69841RH8DNJA",
+                      "id": "01M6K8K8C88CCH1FK3BRFB7MWZ",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -543,7 +543,7 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-11-04T12:06:36.130204+01:00",
+                    "now": "2026-11-04T13:30:01.071367+01:00",
                     "description": "time pattern"
                   }
                 }
@@ -552,10 +552,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-11-04T11:06:36.131139+00:00",
+                "timestamp": "2026-11-04T12:30:01.072303+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01M6K3THQ2DJ42BHA5C66RE0NX",
+                    "id": "01M6K8K9BFHC1Y21809XW9WBB2",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -565,7 +565,7 @@
                     "domain": "input_number",
                     "service": "set_value",
                     "service_data": {
-                      "value": 142,
+                      "value": 1034,
                       "entity_id": [
                         "input_number.test_elapsed_sensor"
                       ]
@@ -605,23 +605,1101 @@
           },
           "blueprint_inputs": null,
           "context": {
-            "id": "01M6K3THQ2DJ42BHA5C66RE0NX",
+            "id": "01M6K8K9BFHC1Y21809XW9WBB2",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/0",
-          "run_id": "c61eec14cec25d1931901034180f5c0a",
+          "run_id": "206d124470a06340aeb1297ac3496ab8",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-11-04T11:06:36.130451+00:00",
-            "finish": "2026-11-04T11:06:36.132604+00:00"
+            "start": "2026-11-04T12:30:01.071615+00:00",
+            "finish": "2026-11-04T12:30:01.073831+00:00"
           },
           "domain": "automation",
           "item_id": "1793630639524",
           "trigger": "time pattern"
+        }
+      }
+    ],
+    "automation.1793792717058": [
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "7024b7e68a690b5c9aba7aa0f3020b9c",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T12:18:00.280905+00:00",
+            "finish": "2026-11-04T12:18:00.281501+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793792717058",
+          "trigger": "state of vacuum.karen",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-11-04T12:18:00.280939+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.clock_large_automation",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1793792717058",
+                      "last_triggered": "2026-11-04T12:06:07.284525+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "clock_large_automation"
+                    },
+                    "last_changed": "2026-11-04T12:12:46.464766+00:00",
+                    "last_reported": "2026-11-04T12:12:46.464766+00:00",
+                    "last_updated": "2026-11-04T12:12:46.464766+00:00",
+                    "context": {
+                      "id": "01M6K7KQ00HHPSSHV2KCFPCRZ8",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "vacuum.karen",
+                    "from_state": {
+                      "entity_id": "vacuum.karen",
+                      "state": "idle",
+                      "attributes": {
+                        "fan_speed_list": [
+                          "silent",
+                          "standard",
+                          "strong",
+                          "turbo"
+                        ],
+                        "fan_speed": "strong",
+                        "timing_clean": 0,
+                        "startup_method": "By Button",
+                        "current_mop_type": 10,
+                        "mop_pad": true,
+                        "mop_pad_humidity": "Moist",
+                        "mop_pad_humidity_list": [],
+                        "self_clean_area": 13,
+                        "self_clean_area_min": 5,
+                        "self_clean_area_max": 15,
+                        "self_clean_area_default": 15,
+                        "previous_self_clean_area": 13,
+                        "self_clean_time_min": 10,
+                        "self_clean_time_max": 50,
+                        "self_clean_time_default": 25,
+                        "previous_self_clean_time": 25,
+                        "status": "sleeping",
+                        "cleaning_mode_list": [
+                          "Sweeping",
+                          "Mopping",
+                          "Sweeping and mopping",
+                          "Mopping after sweeping"
+                        ],
+                        "cleaning_mode": "Sweeping",
+                        "suction_level_list": [
+                          "Quiet",
+                          "Standard",
+                          "Strong",
+                          "Turbo"
+                        ],
+                        "suction_level": "Strong",
+                        "tight_mopping": false,
+                        "error": "No error",
+                        "cleaning_paused": 0,
+                        "relocation_status": "Located",
+                        "low_water_warning": "No warning",
+                        "cleaning_time": 1,
+                        "cleaned_area": 1,
+                        "voice_packet_id": "EN",
+                        "timezone": "Europe/Stockholm",
+                        "main_brush_time_left": 276,
+                        "main_brush_left": 92,
+                        "side_brush_time_left": 176,
+                        "side_brush_left": 88,
+                        "filter_left": 84,
+                        "filter_time_left": 126,
+                        "total_cleaned_area": 6573,
+                        "total_cleaning_time": 14305,
+                        "cleaning_count": 234,
+                        "customized_cleaning": false,
+                        "nation_matched": "matched",
+                        "total_runtime": 0,
+                        "total_cruise_time": 0,
+                        "multi_floor_map": true,
+                        "scheduled_clean": false,
+                        "self_clean": true,
+                        "obstacle_avoidance": true,
+                        "volume": 2,
+                        "child_lock": false,
+                        "resume_cleaning": true,
+                        "carpet_boost": true,
+                        "schedule": [
+                          {
+                            "id": 1,
+                            "enabled": true,
+                            "invalid": false,
+                            "time": "00:30",
+                            "repeats": "1111111",
+                            "once": false,
+                            "map_id": "0",
+                            "suction_level": 0,
+                            "water_volume": 314572869,
+                            "options": null
+                          }
+                        ],
+                        "map_recovery_status": "Idle",
+                        "auto_water_refilling": false,
+                        "auto_empty_mode": "High frequency",
+                        "auto_empty_mode_list": [
+                          "Off",
+                          "Standard",
+                          "High frequency",
+                          "Low frequency"
+                        ],
+                        "auto_dust_collecting": true,
+                        "auto_empty_status": "Idle",
+                        "task_type": 0,
+                        "intelligent_recognition": true,
+                        "wheel_dirty_left": 98,
+                        "wheel_dirty_time_left": 29,
+                        "map_backup_status": "Idle",
+                        "sensor_dirty_left": 98,
+                        "sensor_dirty_time_left": 29,
+                        "carpet_recognition": 1,
+                        "carpet_cleaning_list": [
+                          "Avoidance",
+                          "Adaptation",
+                          "Ignore",
+                          "Cross"
+                        ],
+                        "carpet_cleaning": "Adaptation",
+                        "clean_carpets_first": false,
+                        "dust_bag_status": "Installed",
+                        "drying_time_list": [
+                          2,
+                          3,
+                          4
+                        ],
+                        "drying_time": 2,
+                        "drying_progress": 0,
+                        "clean_water_tank_status": "Installed",
+                        "dirty_water_tank_status": "Installed",
+                        "mop_wash_level_list": [
+                          "Deep",
+                          "Daily",
+                          "Water saving"
+                        ],
+                        "mop_wash_level": "Deep",
+                        "mopping_mode": 2,
+                        "auto_drying": true,
+                        "collision_avoidance": true,
+                        "fill_light": true,
+                        "pet_focused_cleaning": false,
+                        "max_suction_power": false,
+                        "custom_mopping_mode": 1,
+                        "cleaning_route_list": [
+                          "Quick",
+                          "Standard"
+                        ],
+                        "cleaning_route": "Standard",
+                        "cleangenius_list": [
+                          "Off",
+                          "Routine cleaning",
+                          "Deep cleaning"
+                        ],
+                        "cleangenius": "Off",
+                        "cleangenius_mode_list": [],
+                        "cleangenius_mode": "Vacuum and mop",
+                        "water_temperature_list": [
+                          "Normal",
+                          "Mild",
+                          "Warm",
+                          "Hot"
+                        ],
+                        "water_temperature": "Hot",
+                        "self_clean_frequency_list": [
+                          "By area",
+                          "By time",
+                          "By room"
+                        ],
+                        "self_clean_frequency": "By area",
+                        "floor_direction_cleaning": false,
+                        "intensive_carpet_cleaning": false,
+                        "wider_corner_coverage_list": [
+                          "Off",
+                          "Low frequency",
+                          "High frequency"
+                        ],
+                        "wider_corner_coverage": "High frequency",
+                        "dnd": [
+                          {
+                            "id": 0,
+                            "enabled": false,
+                            "start": "22:00",
+                            "end": "08:00",
+                            "repeats": 127,
+                            "ss": 0
+                          }
+                        ],
+                        "off_peak_charging": false,
+                        "off_peak_charging_start": "22:00",
+                        "off_peak_charging_end": "08:00",
+                        "shortcuts": {},
+                        "battery": 68,
+                        "cleaning_sequence": [
+                          2,
+                          1,
+                          3
+                        ],
+                        "charging": false,
+                        "docked": false,
+                        "located": true,
+                        "started": false,
+                        "paused": false,
+                        "running": false,
+                        "returning_paused": false,
+                        "returning": false,
+                        "segment_cleaning": false,
+                        "zone_cleaning": false,
+                        "spot_cleaning": false,
+                        "cruising": false,
+                        "vacuum_state": "idle",
+                        "has_saved_map": true,
+                        "has_temporary_map": false,
+                        "has_error": false,
+                        "faults": {},
+                        "mapping": false,
+                        "mapping_available": false,
+                        "dust_collection_available": false,
+                        "washing": false,
+                        "washing_paused": false,
+                        "drying": false,
+                        "low_water": false,
+                        "washing_available": true,
+                        "returning_to_wash": false,
+                        "returning_to_wash_paused": false,
+                        "drying_available": false,
+                        "draining_available": false,
+                        "drying_left": 0,
+                        "cleangenius_cleaning": false,
+                        "map_count": 4,
+                        "active_segments": null,
+                        "skip_area_available": false,
+                        "skipped_segments": null,
+                        "completed_segments": null,
+                        "current_segment": 1,
+                        "selected_map": "Tegel \u00f6v",
+                        "selected_map_id": 15,
+                        "selected_map_index": 2,
+                        "rooms": {
+                          "Vita": [
+                            {
+                              "id": 2,
+                              "name": "Living Room",
+                              "icon": "mdi:sofa-outline",
+                              "type": 1,
+                              "index": 0
+                            },
+                            {
+                              "id": 3,
+                              "name": "Kitchen",
+                              "icon": "mdi:chef-hat",
+                              "type": 4,
+                              "index": 0
+                            },
+                            {
+                              "id": 6,
+                              "name": "Hallway",
+                              "icon": "mdi:foot-print",
+                              "type": 8,
+                              "index": 0
+                            },
+                            {
+                              "id": 7,
+                              "name": "Dining Room",
+                              "icon": "mdi:room-service-outline",
+                              "type": 5,
+                              "index": 0
+                            }
+                          ],
+                          "Tegel \u00f6v": [
+                            {
+                              "id": 1,
+                              "name": "Room 1",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 2,
+                              "name": "Room 2",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 3,
+                              "name": "Room 3",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            }
+                          ],
+                          "Tegel bv": [
+                            {
+                              "id": 2,
+                              "name": "Room 2",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 4,
+                              "name": "Room 4",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 5,
+                              "name": "Room 5",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 6,
+                              "name": "Room 6",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            }
+                          ],
+                          "Sovrum": [
+                            {
+                              "id": 1,
+                              "name": "Room 1",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 3,
+                              "name": "Room 3",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            }
+                          ]
+                        },
+                        "maps": [
+                          {
+                            "id": 2,
+                            "date": "2026-11-04T13:12:49",
+                            "index": 1,
+                            "name": "Vita",
+                            "custom_name": "Vita",
+                            "recovery_map": [
+                              "06/24/26 23:34:31: Map1 (Original)",
+                              "10/28/26 06:20:11: Map2 (Edited)",
+                              "07/03/26 09:06:13: Map3 (Backup)"
+                            ]
+                          },
+                          {
+                            "id": 15,
+                            "date": "2026-11-04T13:12:49",
+                            "index": 2,
+                            "name": "Tegel \u00f6v",
+                            "custom_name": "Tegel \u00f6v",
+                            "recovery_map": [
+                              "07/28/26 20:46:41: Map1 (Original)",
+                              "07/28/26 20:50:30: Map2 (Edited)"
+                            ]
+                          },
+                          {
+                            "id": 26,
+                            "date": "2026-11-04T13:12:49",
+                            "index": 3,
+                            "name": "Tegel bv",
+                            "custom_name": "Tegel bv",
+                            "recovery_map": [
+                              "07/31/26 15:52:01: Map1 (Original)",
+                              "09/17/26 12:59:32: Map2 (Edited)",
+                              "08/05/26 16:30:24: Map3 (Backup)"
+                            ]
+                          },
+                          {
+                            "id": 133,
+                            "date": "2026-11-04T13:12:49",
+                            "index": 4,
+                            "name": "Sovrum",
+                            "custom_name": "Sovrum",
+                            "recovery_map": [
+                              "10/28/26 12:22:00: Map1 (Original)",
+                              "10/28/26 12:28:48: Map2 (Edited)"
+                            ]
+                          }
+                        ],
+                        "carpet_avoidance": false,
+                        "floor_direction_cleaning_available": false,
+                        "shortcut_task": false,
+                        "firmware_version": "1642",
+                        "ap": {
+                          "ssid": "TheFarm",
+                          "bssid": "d8:b3:70:b4:5c:35",
+                          "rssi": -66,
+                          "ip": "192.168.3.107"
+                        },
+                        "last_updated_time": {
+                          "task_status": 1793794369,
+                          "cleaning_paused": 1793794369,
+                          "faults": 1793794369,
+                          "low_water_warning": 1793794369,
+                          "auto_empty_status": 1793794369
+                        },
+                        "capabilities": [
+                          "lidar_navigation",
+                          "multi_floor_map",
+                          "self_wash_base",
+                          "auto_empty_base",
+                          "mop_pad_lifting",
+                          "mop_pad_lifting_plus",
+                          "customized_cleaning",
+                          "auto_switch_settings",
+                          "mopping_after_sweeping",
+                          "wifi_map",
+                          "backup_map",
+                          "dnd",
+                          "dnd_task",
+                          "shortcuts",
+                          "carpet_recognition",
+                          "off_peak_charging",
+                          "max_suction_power",
+                          "obstacle_image_crop",
+                          "self_clean_frequency",
+                          "auto_empty_mode",
+                          "tight_mopping",
+                          "floor_material",
+                          "floor_material_edit",
+                          "multi_segment_floor_material",
+                          "floor_direction_cleaning",
+                          "segment_visibility",
+                          "cleangenius",
+                          "cleangenius_auto",
+                          "intensive_carpet_cleaning",
+                          "mopping_settings",
+                          "cleaning_route",
+                          "segment_slow_clean_route",
+                          "pet_furniture",
+                          "task_type",
+                          "auto_rename_segment",
+                          "clean_carpets_first",
+                          "saved_furnitures",
+                          "extended_furnitures",
+                          "furnitures_v2",
+                          "wetness",
+                          "auto_carpet_cleaning",
+                          "max_suction_power_extended",
+                          "new_state",
+                          "gen5",
+                          "cleangenius_mode",
+                          "water_temperature",
+                          "washing_mode",
+                          "ramps",
+                          "virtual_tracks",
+                          "wheel",
+                          "station_cleaning",
+                          "area_rotation",
+                          "carpet_crossing",
+                          "laser_obstacle",
+                          "carpet_cleanset_v2",
+                          "carpet_id",
+                          "auto_emptying",
+                          "cleaning_sequence_v2",
+                          "walls_v3",
+                          "no_detergent",
+                          "intelligent_recognition",
+                          "dock_status",
+                          "skip_area",
+                          "custom_cleaning_mode",
+                          "map",
+                          "walls"
+                        ],
+                        "device_class": "dreame_vacuum",
+                        "icon": "mdi:robot-vacuum",
+                        "friendly_name": "Karen  Karen",
+                        "supported_features": 31676
+                      },
+                      "last_changed": "2026-11-04T12:12:50.355117+00:00",
+                      "last_reported": "2026-11-04T12:12:54.762455+00:00",
+                      "last_updated": "2026-11-04T12:12:50.355117+00:00",
+                      "context": {
+                        "id": "01M6K7KTSKTG0SSV3YH28WV2Q0",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "vacuum.karen",
+                      "state": "idle",
+                      "attributes": {
+                        "fan_speed_list": [
+                          "silent",
+                          "standard",
+                          "strong",
+                          "turbo"
+                        ],
+                        "fan_speed": "strong",
+                        "timing_clean": 0,
+                        "startup_method": "By Button",
+                        "current_mop_type": 10,
+                        "mop_pad": true,
+                        "mop_pad_humidity": "Moist",
+                        "mop_pad_humidity_list": [],
+                        "self_clean_area": 13,
+                        "self_clean_area_min": 5,
+                        "self_clean_area_max": 15,
+                        "self_clean_area_default": 15,
+                        "previous_self_clean_area": 13,
+                        "self_clean_time_min": 10,
+                        "self_clean_time_max": 50,
+                        "self_clean_time_default": 25,
+                        "previous_self_clean_time": 25,
+                        "status": "sleeping",
+                        "cleaning_mode_list": [
+                          "Sweeping",
+                          "Mopping",
+                          "Sweeping and mopping",
+                          "Mopping after sweeping"
+                        ],
+                        "cleaning_mode": "Sweeping",
+                        "suction_level_list": [
+                          "Quiet",
+                          "Standard",
+                          "Strong",
+                          "Turbo"
+                        ],
+                        "suction_level": "Strong",
+                        "tight_mopping": false,
+                        "error": "No error",
+                        "cleaning_paused": 0,
+                        "relocation_status": "Located",
+                        "low_water_warning": "No warning",
+                        "cleaning_time": 1,
+                        "cleaned_area": 1,
+                        "voice_packet_id": "EN",
+                        "timezone": "Europe/Stockholm",
+                        "main_brush_time_left": 276,
+                        "main_brush_left": 92,
+                        "side_brush_time_left": 176,
+                        "side_brush_left": 88,
+                        "filter_left": 84,
+                        "filter_time_left": 126,
+                        "total_cleaned_area": 6573,
+                        "total_cleaning_time": 14305,
+                        "cleaning_count": 234,
+                        "customized_cleaning": false,
+                        "nation_matched": "matched",
+                        "total_runtime": 0,
+                        "total_cruise_time": 0,
+                        "multi_floor_map": true,
+                        "scheduled_clean": false,
+                        "self_clean": true,
+                        "obstacle_avoidance": true,
+                        "volume": 2,
+                        "child_lock": false,
+                        "resume_cleaning": true,
+                        "carpet_boost": true,
+                        "schedule": [
+                          {
+                            "id": 1,
+                            "enabled": true,
+                            "invalid": false,
+                            "time": "00:30",
+                            "repeats": "1111111",
+                            "once": false,
+                            "map_id": "0",
+                            "suction_level": 0,
+                            "water_volume": 314572869,
+                            "options": null
+                          }
+                        ],
+                        "map_recovery_status": "Idle",
+                        "auto_water_refilling": false,
+                        "auto_empty_mode": "High frequency",
+                        "auto_empty_mode_list": [
+                          "Off",
+                          "Standard",
+                          "High frequency",
+                          "Low frequency"
+                        ],
+                        "auto_dust_collecting": true,
+                        "auto_empty_status": "Idle",
+                        "task_type": 0,
+                        "intelligent_recognition": true,
+                        "wheel_dirty_left": 98,
+                        "wheel_dirty_time_left": 29,
+                        "map_backup_status": "Idle",
+                        "sensor_dirty_left": 98,
+                        "sensor_dirty_time_left": 29,
+                        "carpet_recognition": 1,
+                        "carpet_cleaning_list": [
+                          "Avoidance",
+                          "Adaptation",
+                          "Ignore",
+                          "Cross"
+                        ],
+                        "carpet_cleaning": "Adaptation",
+                        "clean_carpets_first": false,
+                        "dust_bag_status": "Installed",
+                        "drying_time_list": [
+                          2,
+                          3,
+                          4
+                        ],
+                        "drying_time": 2,
+                        "drying_progress": 0,
+                        "clean_water_tank_status": "Installed",
+                        "dirty_water_tank_status": "Installed",
+                        "mop_wash_level_list": [
+                          "Deep",
+                          "Daily",
+                          "Water saving"
+                        ],
+                        "mop_wash_level": "Deep",
+                        "mopping_mode": 2,
+                        "auto_drying": true,
+                        "collision_avoidance": true,
+                        "fill_light": true,
+                        "pet_focused_cleaning": false,
+                        "max_suction_power": false,
+                        "custom_mopping_mode": 1,
+                        "cleaning_route_list": [
+                          "Quick",
+                          "Standard"
+                        ],
+                        "cleaning_route": "Standard",
+                        "cleangenius_list": [
+                          "Off",
+                          "Routine cleaning",
+                          "Deep cleaning"
+                        ],
+                        "cleangenius": "Off",
+                        "cleangenius_mode_list": [],
+                        "cleangenius_mode": "Vacuum and mop",
+                        "water_temperature_list": [
+                          "Normal",
+                          "Mild",
+                          "Warm",
+                          "Hot"
+                        ],
+                        "water_temperature": "Hot",
+                        "self_clean_frequency_list": [
+                          "By area",
+                          "By time",
+                          "By room"
+                        ],
+                        "self_clean_frequency": "By area",
+                        "floor_direction_cleaning": false,
+                        "intensive_carpet_cleaning": false,
+                        "wider_corner_coverage_list": [
+                          "Off",
+                          "Low frequency",
+                          "High frequency"
+                        ],
+                        "wider_corner_coverage": "High frequency",
+                        "dnd": [
+                          {
+                            "id": 0,
+                            "enabled": false,
+                            "start": "22:00",
+                            "end": "08:00",
+                            "repeats": 127,
+                            "ss": 0
+                          }
+                        ],
+                        "off_peak_charging": false,
+                        "off_peak_charging_start": "22:00",
+                        "off_peak_charging_end": "08:00",
+                        "shortcuts": {},
+                        "battery": 67,
+                        "cleaning_sequence": [
+                          2,
+                          1,
+                          3
+                        ],
+                        "charging": false,
+                        "docked": false,
+                        "located": true,
+                        "started": false,
+                        "paused": false,
+                        "running": false,
+                        "returning_paused": false,
+                        "returning": false,
+                        "segment_cleaning": false,
+                        "zone_cleaning": false,
+                        "spot_cleaning": false,
+                        "cruising": false,
+                        "vacuum_state": "idle",
+                        "has_saved_map": true,
+                        "has_temporary_map": false,
+                        "has_error": false,
+                        "faults": {},
+                        "mapping": false,
+                        "mapping_available": false,
+                        "dust_collection_available": false,
+                        "washing": false,
+                        "washing_paused": false,
+                        "drying": false,
+                        "low_water": false,
+                        "washing_available": true,
+                        "returning_to_wash": false,
+                        "returning_to_wash_paused": false,
+                        "drying_available": false,
+                        "draining_available": false,
+                        "drying_left": 0,
+                        "cleangenius_cleaning": false,
+                        "map_count": 4,
+                        "active_segments": null,
+                        "skip_area_available": false,
+                        "skipped_segments": null,
+                        "completed_segments": null,
+                        "current_segment": 1,
+                        "selected_map": "Tegel \u00f6v",
+                        "selected_map_id": 15,
+                        "selected_map_index": 2,
+                        "rooms": {
+                          "Vita": [
+                            {
+                              "id": 2,
+                              "name": "Living Room",
+                              "icon": "mdi:sofa-outline",
+                              "type": 1,
+                              "index": 0
+                            },
+                            {
+                              "id": 3,
+                              "name": "Kitchen",
+                              "icon": "mdi:chef-hat",
+                              "type": 4,
+                              "index": 0
+                            },
+                            {
+                              "id": 6,
+                              "name": "Hallway",
+                              "icon": "mdi:foot-print",
+                              "type": 8,
+                              "index": 0
+                            },
+                            {
+                              "id": 7,
+                              "name": "Dining Room",
+                              "icon": "mdi:room-service-outline",
+                              "type": 5,
+                              "index": 0
+                            }
+                          ],
+                          "Tegel \u00f6v": [
+                            {
+                              "id": 1,
+                              "name": "Room 1",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 2,
+                              "name": "Room 2",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 3,
+                              "name": "Room 3",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            }
+                          ],
+                          "Tegel bv": [
+                            {
+                              "id": 2,
+                              "name": "Room 2",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 4,
+                              "name": "Room 4",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 5,
+                              "name": "Room 5",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 6,
+                              "name": "Room 6",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            }
+                          ],
+                          "Sovrum": [
+                            {
+                              "id": 1,
+                              "name": "Room 1",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            },
+                            {
+                              "id": 3,
+                              "name": "Room 3",
+                              "icon": "mdi:home-outline",
+                              "type": 0,
+                              "index": 0
+                            }
+                          ]
+                        },
+                        "maps": [
+                          {
+                            "id": 2,
+                            "date": "2026-11-04T13:12:49",
+                            "index": 1,
+                            "name": "Vita",
+                            "custom_name": "Vita",
+                            "recovery_map": [
+                              "06/24/26 23:34:31: Map1 (Original)",
+                              "10/28/26 06:20:11: Map2 (Edited)",
+                              "07/03/26 09:06:13: Map3 (Backup)"
+                            ]
+                          },
+                          {
+                            "id": 15,
+                            "date": "2026-11-04T13:12:49",
+                            "index": 2,
+                            "name": "Tegel \u00f6v",
+                            "custom_name": "Tegel \u00f6v",
+                            "recovery_map": [
+                              "07/28/26 20:46:41: Map1 (Original)",
+                              "07/28/26 20:50:30: Map2 (Edited)"
+                            ]
+                          },
+                          {
+                            "id": 26,
+                            "date": "2026-11-04T13:12:49",
+                            "index": 3,
+                            "name": "Tegel bv",
+                            "custom_name": "Tegel bv",
+                            "recovery_map": [
+                              "07/31/26 15:52:01: Map1 (Original)",
+                              "09/17/26 12:59:32: Map2 (Edited)",
+                              "08/05/26 16:30:24: Map3 (Backup)"
+                            ]
+                          },
+                          {
+                            "id": 133,
+                            "date": "2026-11-04T13:12:49",
+                            "index": 4,
+                            "name": "Sovrum",
+                            "custom_name": "Sovrum",
+                            "recovery_map": [
+                              "10/28/26 12:22:00: Map1 (Original)",
+                              "10/28/26 12:28:48: Map2 (Edited)"
+                            ]
+                          }
+                        ],
+                        "carpet_avoidance": false,
+                        "floor_direction_cleaning_available": false,
+                        "shortcut_task": false,
+                        "firmware_version": "1642",
+                        "ap": {
+                          "ssid": "TheFarm",
+                          "bssid": "d8:b3:70:b4:5c:35",
+                          "rssi": -66,
+                          "ip": "192.168.3.107"
+                        },
+                        "last_updated_time": {
+                          "task_status": 1793794369,
+                          "cleaning_paused": 1793794369,
+                          "faults": 1793794369,
+                          "low_water_warning": 1793794369,
+                          "auto_empty_status": 1793794369
+                        },
+                        "capabilities": [
+                          "lidar_navigation",
+                          "multi_floor_map",
+                          "self_wash_base",
+                          "auto_empty_base",
+                          "mop_pad_lifting",
+                          "mop_pad_lifting_plus",
+                          "customized_cleaning",
+                          "auto_switch_settings",
+                          "mopping_after_sweeping",
+                          "wifi_map",
+                          "backup_map",
+                          "dnd",
+                          "dnd_task",
+                          "shortcuts",
+                          "carpet_recognition",
+                          "off_peak_charging",
+                          "max_suction_power",
+                          "obstacle_image_crop",
+                          "self_clean_frequency",
+                          "auto_empty_mode",
+                          "tight_mopping",
+                          "floor_material",
+                          "floor_material_edit",
+                          "multi_segment_floor_material",
+                          "floor_direction_cleaning",
+                          "segment_visibility",
+                          "cleangenius",
+                          "cleangenius_auto",
+                          "intensive_carpet_cleaning",
+                          "mopping_settings",
+                          "cleaning_route",
+                          "segment_slow_clean_route",
+                          "pet_furniture",
+                          "task_type",
+                          "auto_rename_segment",
+                          "clean_carpets_first",
+                          "saved_furnitures",
+                          "extended_furnitures",
+                          "furnitures_v2",
+                          "wetness",
+                          "auto_carpet_cleaning",
+                          "max_suction_power_extended",
+                          "new_state",
+                          "gen5",
+                          "cleangenius_mode",
+                          "water_temperature",
+                          "washing_mode",
+                          "ramps",
+                          "virtual_tracks",
+                          "wheel",
+                          "station_cleaning",
+                          "area_rotation",
+                          "carpet_crossing",
+                          "laser_obstacle",
+                          "carpet_cleanset_v2",
+                          "carpet_id",
+                          "auto_emptying",
+                          "cleaning_sequence_v2",
+                          "walls_v3",
+                          "no_detergent",
+                          "intelligent_recognition",
+                          "dock_status",
+                          "skip_area",
+                          "custom_cleaning_mode",
+                          "map",
+                          "walls"
+                        ],
+                        "device_class": "dreame_vacuum",
+                        "icon": "mdi:robot-vacuum",
+                        "friendly_name": "Karen  Karen",
+                        "supported_features": 31676
+                      },
+                      "last_changed": "2026-11-04T12:12:50.355117+00:00",
+                      "last_reported": "2026-11-04T12:18:00.280775+00:00",
+                      "last_updated": "2026-11-04T12:18:00.280775+00:00",
+                      "context": {
+                        "id": "01M6K7X9ER846CXRGF1VA55D82",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of vacuum.karen"
+                  }
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-11-04T12:18:00.281066+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01M6K7X9ERG7FRMPHSY3RZFG9T",
+                    "parent_id": "01M6K7X9ER846CXRGF1VA55D82",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "input_boolean",
+                    "service": "toggle",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "input_boolean.clock_large"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1793792717058",
+            "alias": "clock_large_automation",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": "vacuum.karen"
+              }
+            ],
+            "conditions": [],
+            "actions": [
+              {
+                "action": "input_boolean.toggle",
+                "metadata": {},
+                "target": {
+                  "entity_id": "input_boolean.clock_large"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01M6K7X9ERG7FRMPHSY3RZFG9T",
+            "parent_id": "01M6K7X9ER846CXRGF1VA55D82",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "7024b7e68a690b5c9aba7aa0f3020b9c",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T12:18:00.280905+00:00",
+            "finish": "2026-11-04T12:18:00.281501+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793792717058",
+          "trigger": "state of vacuum.karen"
         }
       }
     ]

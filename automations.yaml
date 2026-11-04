@@ -44,6 +44,9 @@
     entity_id: input_button.button_pause_karem
   conditions: []
   actions:
+  - action: input_boolean.toggle
+    target:
+      entity_id: input_boolean.clock_large
   - choose:
     - conditions:
       - condition: state
@@ -198,9 +201,22 @@
     entity_id: vacuum.karen
   conditions: []
   actions:
-  - action: input_boolean.toggle
-    metadata: {}
-    target:
-      entity_id: input_boolean.clock_large
-    data: {}
+  - choose:
+    - conditions:
+      - condition: or
+        conditions:
+        - condition: state
+          entity_id: vacuum.karen
+          state: docked
+        - condition: state
+          entity_id: vacuum.karen
+          state: idle
+      sequence:
+      - action: input_boolean.turn_on
+        target:
+          entity_id: input_boolean.clock_large
+    default:
+    - action: input_boolean.turn_off
+      target:
+        entity_id: input_boolean.clock_large
   mode: single
