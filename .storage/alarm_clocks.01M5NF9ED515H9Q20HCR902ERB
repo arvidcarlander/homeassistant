@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "alarm_clocks.01M5NF9ED515H9Q20HCR902ERB",
+  "data": {
+    "ringing": false,
+    "ringing_since": null,
+    "snooze_until": null,
+    "post_due_at": null,
+    "pre_until": null,
+    "post_active": false
+  }
+}

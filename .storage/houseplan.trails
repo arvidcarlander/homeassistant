@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "houseplan.trails",
+  "data": {
+    "39be5a188b4f6aa1897d1433256450d7": {
+      "_policy": {
+        "vacuum": "vacuum.karen",
+        "enabled": false,
+        "armed": false,
+        "pending": false,
+        "rebind": false
+      }
+    }
+  }
+}

@@ -16,30 +16,191 @@
       title: Nord Pool test
       message: '{{ nordpool_prices }}'
   mode: single
-- id: '1789560440549'
-  alias: ttt
+- id: '1791144058347'
+  alias: Gårdskamera Motion
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id: switch.gardskamera_motion_detection
+    to: 'on'
+  conditions: []
+  actions:
+  - action: switch.turn_off
+    metadata: {}
+    target:
+      entity_id: switch.tegel_kok_tak
+    data: {}
+  - action: light.turn_on
+    metadata: {}
+    target:
+      device_id: 8e0c18fb451fe547495203c7baa6f2c7
+    data: {}
+  mode: single
+- id: '1792570624422'
+  alias: Toggle Karen
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id: input_button.button_pause_karem
+  conditions: []
+  actions:
+  - choose:
+    - conditions:
+      - condition: state
+        entity_id: vacuum.karen
+        state: cleaning
+      sequence:
+      - action: vacuum.pause
+        target:
+          entity_id: vacuum.karen
+    - conditions:
+      - condition: state
+        entity_id: vacuum.karen
+        state: paused
+      sequence:
+      - action: vacuum.start
+        target:
+          entity_id: vacuum.karen
+  mode: single
+- id: '1792798905175'
+  alias: Show camera on arvidsphone
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id: switch.gardskamera_motion_detection
+    to: 'on'
+  conditions: []
+  actions:
+  - action: notify.mobile_app_arvidsphone
+    metadata: {}
+    data:
+      message: kiosk_show_camera
+      data:
+        entity_id: camera.gardskamera_live_view
+  mode: single
+- id: '1792799514858'
+  alias: Hide camera on arvidsphone
   description: ''
   triggers: []
   conditions: []
   actions:
-  - action: notify.send_message
+  - action: notify.mobile_app_arvidsphone
+    metadata: {}
+    data:
+      message: kiosk_hide_camera
+      data:
+        entity_id: camera.gardskamera_live_view
+  mode: single
+- id: '1792799615325'
+  alias: Show screensaver on arvidsphone
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id: light.arvids_kontor_arvids_kontorslampa
+    to: 'off'
+  conditions: []
+  actions:
+  - action: notify.mobile_app_arvidsphone
     metadata: {}
     data:
       message: kiosk_show_screensaver
-    target:
-      entity_id: notify.arvidsphoneold
   mode: single
-- id: '1789560624523'
-  alias: Increase brightness kiosk
+- id: '1792799963480'
+  alias: arvidsphone hide screensaver
   description: ''
-  triggers: []
+  triggers:
+  - trigger: state
+    entity_id: light.arvids_kontor_arvids_kontorslampa
+    to: 'on'
   conditions: []
   actions:
-  - action: notify.send_message
+  - action: notify.mobile_app_arvidsphone
+    metadata: {}
+    data:
+      message: kiosk_hide_screensaver
+  mode: single
+- id: '1792800293809'
+  alias: arvidsphoneold hide screensaver
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id: light.tegel_kok_tak
+    to: 'on'
+  conditions: []
+  actions:
+  - action: notify.mobile_app_arvidsphoneold
+    metadata: {}
+    data:
+      message: kiosk_hide_screensaver
+  mode: single
+- id: '1792800403589'
+  alias: arvidsphoneold show screensaver
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id: light.tegel_kok_tak
+    to: 'off'
+  conditions: []
+  actions:
+  - action: notify.mobile_app_arvidsphoneold
+    metadata: {}
+    data:
+      message: kiosk_show_screensaver
+  mode: single
+- id: '1792800630835'
+  alias: arvidsphoneold show camera
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id: switch.gardskamera_motion_detection
+    to: 'on'
+  conditions: []
+  actions:
+  - action: notify.mobile_app_arvidsphoneold
+    metadata: {}
+    data:
+      message: kiosk_show_camera
+      data:
+        entity_id: camera.gardskamera_live_view
+  mode: single
+- id: '1793027802684'
+  alias: arbetsdag ringer
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id: binary_sensor.arbetsdag_ringing
+  conditions: []
+  actions:
+  - action: input_boolean.toggle
     metadata: {}
     target:
-      device_id: f54ede4a8f5e53134f485bbcd427afd2
+      entity_id: input_boolean.clock_large
+    data: {}
+  mode: single
+- id: '1793630639524'
+  alias: Update temperature age
+  triggers:
+  - trigger: time_pattern
+    seconds: /1
+  actions:
+  - action: input_number.set_value
+    target:
+      entity_id: input_number.test_elapsed_sensor
     data:
-      message: kiosk_set_brightness
-      level: 0.5
+      value: "{{ [\n  (as_timestamp(now()) -\n   as_timestamp(states.sensor.test_template_sensor.last_changed))
+        | int,\n  3600\n] | min }}\n"
+  mode: single
+- id: '1793792717058'
+  alias: clock_large_automation
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id: vacuum.karen
+  conditions: []
+  actions:
+  - action: input_boolean.toggle
+    metadata: {}
+    target:
+      entity_id: input_boolean.clock_large
+    data: {}
   mode: single

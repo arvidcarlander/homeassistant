@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "image",
+  "data": {
+    "items": [
+      {
+        "id": "33dac7321c65ce150f697280d863a1c9",
+        "filesize": 8511,
+        "content_type": "image/png",
+        "name": "vita.png",
+        "uploaded_at": "2026-10-09T13:07:21.070025+00:00"
+      },
+      {
+        "id": "8d7ddbd5f735e79446d7a5f43fb2ecb8",
+        "filesize": 8511,
+        "content_type": "image/png",
+        "name": "vita.png",
+        "uploaded_at": "2026-10-09T13:08:03.570914+00:00"
+      }
+    ]
+  }
+}

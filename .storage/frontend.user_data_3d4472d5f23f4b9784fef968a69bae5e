@@ -6,10 +6,14 @@
     "core": {
       "apps_info_dismissed": true,
       "default_panel": "dashboard-mobil",
-      "showEntityIdPicker": true
+      "showEntityIdPicker": true,
+      "dashboard_favorite_card_types": [
+        "custom:auto-entities"
+      ]
     },
     "theme": {
-      "dark": true
+      "dark": true,
+      "primaryColor": "#cccccc"
     },
     "language": {
       "language": "en",
@@ -25,10 +29,15 @@
         "liten-kiosk",
         "arvids-dashboard",
         "energy",
-        "dashboard-auto",
-        "map",
+        "houseplan",
+        "home-plan",
+        "dashboard-weather",
+        "alarm-clock",
+        "dashboard-thermostats",
+        "dashboard-karen",
         "logbook",
         "history",
+        "dashboard-auto",
         "home",
         "light",
         "maintenance",

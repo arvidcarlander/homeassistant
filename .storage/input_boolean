@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "input_boolean",
+  "data": {
+    "items": [
+      {
+        "id": "visa_tanda_lampor",
+        "name": "Visa tända lampor"
+      },
+      {
+        "id": "clock_large",
+        "name": "clock_large",
+        "icon": "fa6-regular:clock"
+      }
+    ]
+  }
+}

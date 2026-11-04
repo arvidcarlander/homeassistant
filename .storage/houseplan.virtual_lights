@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "minor_version": 2,
+  "key": "houseplan.virtual_lights",
+  "data": {
+    "rev": 0,
+    "config_rev": 116,
+    "off": []
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.dashboard_karen",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "tile",
+                  "entity": "vacuum.karen",
+                  "features": [
+                    {
+                      "type": "vacuum-commands"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": "full"
+                  }
+                },
+                {
+                  "type": "custom:entity-progress-multi-card",
+                  "entities": [
+                    {
+                      "entity": "sensor.karen_battery_level",
+                      "name": "Battery"
+                    },
+                    {
+                      "entity": "number.karen_volume",
+                      "name": "Volume"
+                    },
+                    {
+                      "entity": "sensor.karen_cleaned_area",
+                      "name": "Area"
+                    },
+                    {
+                      "entity": "sensor.karen_cleaning_time",
+                      "max_value": 60,
+                      "name": "Time"
+                    }
+                  ],
+                  "bar_aligned": false,
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": 3
+                  }
+                },
+                {
+                  "type": "history-graph",
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": 3
+                  },
+                  "entities": [
+                    {
+                      "entity": "sensor.karen_battery_level"
+                    }
+                  ],
+                  "hours_to_show": 4,
+                  "show_names": true,
+                  "logarithmic_scale": false,
+                  "expand_legend": false,
+                  "min_y_axis": 0,
+                  "max_y_axis": 10,
+                  "fit_y_data": true
+                },
+                {
+                  "type": "history-graph",
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": 3
+                  },
+                  "entities": [
+                    {
+                      "entity": "sensor.karen_cleaned_area"
+                    }
+                  ],
+                  "hours_to_show": 4,
+                  "show_names": true,
+                  "logarithmic_scale": false,
+                  "expand_legend": false,
+                  "min_y_axis": 0,
+                  "max_y_axis": 10,
+                  "fit_y_data": true
+                },
+                {
+                  "type": "history-graph",
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": 3
+                  },
+                  "entities": [
+                    {
+                      "entity": "sensor.karen_cleaning_time"
+                    }
+                  ],
+                  "hours_to_show": 4,
+                  "show_names": true,
+                  "logarithmic_scale": false,
+                  "expand_legend": false,
+                  "min_y_axis": 0,
+                  "max_y_axis": 10,
+                  "fit_y_data": true
+                },
+                {
+                  "type": "custom:sensor-bar-card-plus",
+                  "entities": [
+                    {
+                      "entity": "sensor.karen_cleaned_area"
+                    }
+                  ],
+                  "scale": {
+                    "min": {
+                      "fixed": 0
+                    },
+                    "max": {
+                      "fixed": 40
+                    }
+                  },
+                  "bar": {
+                    "fill_style": "gradient",
+                    "needle": {
+                      "show": true,
+                      "color": "#f4f0f0"
+                    }
+                  },
+                  "grid_options": {
+                    "columns": 9,
+                    "rows": 2
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

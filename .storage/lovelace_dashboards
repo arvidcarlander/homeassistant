@@ -10,7 +10,7 @@
         "title": "Map",
         "url_path": "map",
         "mode": "storage",
-        "show_in_sidebar": true,
+        "show_in_sidebar": false,
         "require_admin": false
       },
       {
@@ -43,6 +43,54 @@
         "show_in_sidebar": true,
         "title": "Mobil",
         "url_path": "dashboard-mobil",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_karen",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Karen",
+        "url_path": "dashboard-karen",
+        "mode": "storage"
+      },
+      {
+        "id": "alarm_clock",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Alarm clock",
+        "url_path": "alarm-clock",
+        "mode": "storage"
+      },
+      {
+        "id": "karen_default",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Karen default",
+        "url_path": "karen-default",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_thermostats",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Thermostats",
+        "url_path": "dashboard-thermostats",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_weather",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Weather",
+        "url_path": "dashboard-weather",
+        "mode": "storage"
+      },
+      {
+        "id": "home_plan",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "House plan",
+        "url_path": "home-plan",
         "mode": "storage"
       }
     ]

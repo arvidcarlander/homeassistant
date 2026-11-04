@@ -16,104 +16,7 @@
                   "heading_style": "title"
                 },
                 {
-                  "type": "custom:apexcharts-card",
-                  "show": {
-                    "last_updated": true
-                  },
-                  "header": {
-                    "show": false,
-                    "show_states": false,
-                    "colorize_states": true
-                  },
-                  "now": {
-                    "show": false,
-                    "color": "black"
-                  },
-                  "all_series_config": {
-                    "type": "area",
-                    "stroke_width": 1,
-                    "curve": "smooth",
-                    "opacity": 0.09,
-                    "show": {
-                      "legend_value": false,
-                      "extremas": true
-                    }
-                  },
-                  "grid_options": {
-                    "columns": 6,
-                    "header": null,
-                    "show": true,
-                    "title": "Nord Pool SE2 – Future prices"
-                  },
-                  "graph_span": "48h",
-                  "span": {
-                    "start": "day"
-                  },
-                  "series": [
-                    {
-                      "entity": "sensor.nord_pool_se2_tomorrow",
-                      "name": "Today",
-                      "color": "magenta",
-                      "extend_to": false,
-                      "data_generator": "const now = Date.now();\nreturn entity.attributes.today_prices\n  .map(p => [\n    new Date(p.start).getTime(),\n    p.price / 1000\n  ]);\n"
-                    },
-                    {
-                      "entity": "sensor.nord_pool_se2_tomorrow",
-                      "name": "Tomorrow",
-                      "color": "orange",
-                      "data_generator": "const now = Date.now();\nreturn entity.attributes.prices \n  .map(p => [\n    new Date(p.start).getTime(),\n    p.price / 1000\n  ]);\n"
-                    }
-                  ],
-                  "apex_config": {
-                    "xaxis": {
-                      "type": "datetime",
-                      "tickAmount": 8,
-                      "labels": {
-                        "datetimeUTC": false,
-                        "formatter": "EVAL:function(value, timestamp) {\n  const d = new Date(timestamp);\n  return d.toLocaleTimeString([], {\n    hour: '2-digit',\n  \n    hour12: false\n  });\n}\n"
-                      }
-                    },
-                    "grid": {
-                      "xaxis": {
-                        "lines": {
-                          "show": true
-                        }
-                      }
-                    },
-                    "annotations": {
-                      "xaxis": [
-                        {
-                          "x": "EVAL:Date.now()",
-                          "borderColor": "blue",
-                          "strokeDashArray": 0,
-                          "borderWidth": 2
-                        }
-                      ]
-                    }
-                  }
-                },
-                {
-                  "type": "clock",
-                  "clock_style": "analog",
-                  "clock_size": "medium",
-                  "show_seconds": false,
-                  "no_background": false,
-                  "border": true,
-                  "ticks": "hour",
-                  "date_format": [
-                    "year-numeric",
-                    "separator-dash",
-                    "month-2-digit",
-                    "separator-dash",
-                    "day-2-digit"
-                  ],
-                  "grid_options": {
-                    "rows": "auto"
-                  },
-                  "face_style": "markers"
-                },
-                {
-                  "show_name": false,
+                  "show_name": true,
                   "show_icon": true,
                   "show_state": false,
                   "color": "state",
@@ -129,36 +32,139 @@
                     },
                     {
                       "entity": "cover.ute_vattenkran",
-                      "name": {
-                        "type": "device"
-                      },
+                      "name": "Kran",
                       "show_state": true,
                       "hold_action": {
                         "action": "toggle"
                       }
                     },
                     {
-                      "entity": "switch.tegel_kok_tak_2",
-                      "show_state": true,
-                      "icon": "",
-                      "show_last_changed": false,
+                      "entity": "light.vinterhagen_el",
+                      "name": "Elstaket",
+                      "card_mod": {
+                        "style": ":host {\n  --state-icon-color: red;\n}\n"
+                      },
                       "hold_action": {
                         "action": "toggle"
                       },
-                      "name": "Tak",
-                      "color": "state"
+                      "double_tap_action": {
+                        "action": "toggle"
+                      }
                     },
                     {
-                      "entity": "light.vinterhagenel",
+                      "entity": "switch.tegel_kok_tak_2",
                       "hold_action": {
                         "action": "toggle"
-                      },
-                      "icon": "mdi:fence-electric"
+                      }
                     }
                   ],
                   "grid_options": {
-                    "columns": "full"
+                    "rows": "auto",
+                    "columns": 12
                   }
+                },
+                {
+                  "show_name": true,
+                  "show_icon": true,
+                  "show_state": false,
+                  "type": "glance",
+                  "entities": [
+                    {
+                      "entity": "light.test",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "name": "Alla"
+                    },
+                    {
+                      "entity": "light.stora_utelampor",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "name": "Stora"
+                    },
+                    {
+                      "entity": "light.vita_lampor",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "name": "Vita"
+                    },
+                    {
+                      "entity": "light.tegel",
+                      "icon": "mdi:lamp"
+                    }
+                  ]
+                },
+                {
+                  "type": "clock",
+                  "clock_style": "analog",
+                  "clock_size": "large",
+                  "show_seconds": false,
+                  "no_background": false,
+                  "border": false,
+                  "ticks": "hour",
+                  "face_style": "markers",
+                  "date_format": [
+                    "year-numeric",
+                    "separator-dash",
+                    "month-2-digit",
+                    "separator-dash",
+                    "day-2-digit"
+                  ],
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": 5
+                  },
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "light.tegel_kok_tak",
+                      "state": "on"
+                    }
+                  ],
+                  "card_mod": {
+                    "style": {
+                      "hui-clock-card-analog": {
+                        "$": ".tick .line { background: red !important; opacity: 1 !important; } .hand.hour, .hand.minute { background: blue !important; }"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "clock",
+                  "clock_style": "analog",
+                  "clock_size": "medium",
+                  "show_seconds": false,
+                  "no_background": false,
+                  "border": false,
+                  "ticks": "hour",
+                  "face_style": "markers",
+                  "card_mod": {
+                    "style": {
+                      "hui-clock-card-analog": {
+                        "$": ".tick .line { background: red !important; opacity: 1 !important; } .hand.hour, .hand.minute { background: blue !important; }"
+                      }
+                    }
+                  },
+                  "date_format": [
+                    "year-numeric",
+                    "separator-dash",
+                    "month-2-digit",
+                    "separator-dash",
+                    "day-2-digit"
+                  ],
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": 3
+                  },
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "light.tegel_kok_tak",
+                      "state": "off"
+                    }
+                  ]
                 },
                 {
                   "type": "statistics-graph",
@@ -216,35 +222,6 @@
                   "entity": "sensor.nord_pool_se2_current_price"
                 },
                 {
-                  "type": "heading",
-                  "heading": "AVSTÄNGDA  (normalt på)",
-                  "heading_style": "title"
-                },
-                {
-                  "type": "custom:auto-entities",
-                  "filter": {
-                    "include": [
-                      {
-                        "options": {},
-                        "label": "warn_when_off",
-                        "state": "/^(off|closed)$/"
-                      }
-                    ]
-                  },
-                  "card": {
-                    "type": "entities"
-                  },
-                  "grid_options": {
-                    "columns": 9,
-                    "rows": "auto"
-                  }
-                },
-                {
-                  "type": "heading",
-                  "heading": "PÅ (normalt avstängda)",
-                  "heading_style": "title"
-                },
-                {
                   "type": "custom:auto-entities",
                   "filter": {
                     "include": [
@@ -268,14 +245,132 @@
                         }
                       }
                     }
+                  },
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": "auto"
+                  }
+                },
+                {
+                  "type": "custom:apexcharts-card",
+                  "show": {
+                    "last_updated": true
+                  },
+                  "header": {
+                    "show": false,
+                    "show_states": false,
+                    "colorize_states": true
+                  },
+                  "now": {
+                    "show": false,
+                    "color": "black"
+                  },
+                  "all_series_config": {
+                    "type": "area",
+                    "stroke_width": 1,
+                    "curve": "smooth",
+                    "opacity": 0.09,
+                    "show": {
+                      "legend_value": false,
+                      "extremas": true
+                    }
+                  },
+                  "grid_options": {
+                    "columns": 12,
+                    "header": null,
+                    "show": true,
+                    "title": "Nord Pool SE2 – Future prices"
+                  },
+                  "graph_span": "48h",
+                  "span": {
+                    "start": "day"
+                  },
+                  "series": [
+                    {
+                      "entity": "sensor.nord_pool_se2_tomorrow",
+                      "name": "Today",
+                      "color": "magenta",
+                      "extend_to": false,
+                      "data_generator": "const now = Date.now();\nreturn entity.attributes.today_prices\n  .map(p => [\n    new Date(p.start).getTime(),\n    p.price / 1000\n  ]);\n"
+                    },
+                    {
+                      "entity": "sensor.nord_pool_se2_tomorrow",
+                      "name": "Tomorrow",
+                      "color": "orange",
+                      "data_generator": "const now = Date.now();\nreturn entity.attributes.prices \n  .map(p => [\n    new Date(p.start).getTime(),\n    p.price / 1000\n  ]);\n"
+                    }
+                  ],
+                  "apex_config": {
+                    "legend": {
+                      "show": false
+                    },
+                    "xaxis": {
+                      "type": "datetime",
+                      "tickAmount": 8,
+                      "labels": {
+                        "datetimeUTC": false,
+                        "formatter": "EVAL:function(value, timestamp) {\n  const d = new Date(timestamp);\n  return d.toLocaleTimeString([], {\n    hour: '2-digit',\n  \n    hour12: false\n  });\n}\n"
+                      }
+                    },
+                    "grid": {
+                      "strokeDashArray": 0,
+                      "borderColor": "#888",
+                      "xaxis": {
+                        "lines": {
+                          "show": true
+                        }
+                      }
+                    },
+                    "annotations": {
+                      "xaxis": [
+                        {
+                          "x": "EVAL:Date.now()",
+                          "borderColor": "blue",
+                          "strokeDashArray": 0,
+                          "borderWidth": 2
+                        }
+                      ]
+                    }
                   }
                 }
-
-
               ],
               "column_span": 1
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                }
+              ]
             }
-          ]
+          ],
+          "footer": {
+            "card": {
+              "type": "custom:auto-entities",
+              "show_empty": false,
+              "filter": {
+                "include": [
+                  {
+                    "options": {},
+                    "label": "warn_when_off",
+                    "state": "/^(off|closed)$/"
+                  }
+                ]
+              },
+              "card": {
+                "type": "entities",
+                "card_mod": {
+                  "style": "ha-card {\n  border: 4px solid red;\n}\n"
+                }
+              },
+              "grid_options": {
+                "columns": 9,
+                "rows": "auto"
+              }
+            }
+          }
         }
       ]
     }

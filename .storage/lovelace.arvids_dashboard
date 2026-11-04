@@ -13,132 +13,213 @@
               "cards": [
                 {
                   "type": "heading",
-                  "heading": "nordpool spotpris",
-                  "heading_style": "title",
-                  "grid_options": {
-                    "columns": 9,
-                    "rows": "auto"
-                  }
+                  "heading": "New section"
                 },
                 {
-                  "type": "custom:apexcharts-card",
-                  "show": {
-                    "last_updated": true
-                  },
-                  "header": {
-                    "show": true,
-                    "show_states": false,
-                    "colorize_states": true
-                  },
-                  "now": {
-                    "show": false,
-                    "color": "black"
-                  },
-                  "all_series_config": {
-                    "type": "area",
-                    "stroke_width": 1,
-                    "curve": "smooth",
-                    "opacity": 0.09,
-                    "show": {
-                      "legend_value": false,
-                      "extremas": true
-                    }
-                  },
-                  "grid_options": {
-                    "columns": "full",
-                    "header": null,
-                    "show": true,
-                    "title": "Nord Pool SE2 – Future prices"
-                  },
-                  "graph_span": "48h",
-                  "span": {
-                    "start": "day"
-                  },
-                  "series": [
+                  "type": "picture-elements",
+                  "elements": [
                     {
-                      "entity": "sensor.nord_pool_se2_tomorrow",
-                      "name": "Today",
-                      "color": "magenta",
-                      "extend_to": false,
-                      "data_generator": "const now = Date.now();\nreturn entity.attributes.today_prices\n  .map(p => [\n    new Date(p.start).getTime(),\n    p.price / 1000\n  ]);\n"
+                      "type": "state-icon",
+                      "style": {
+                        "left": "32%",
+                        "top": "86%"
+                      },
+                      "entity": "light.vita_soffa_a",
+                      "tap_action": {
+                        "action": "toggle"
+                      }
                     },
                     {
-                      "entity": "sensor.nord_pool_se2_tomorrow",
-                      "name": "Tomorrow",
-                      "color": "orange",
-                      "data_generator": "const now = Date.now();\nreturn entity.attributes.prices \n  .map(p => [\n    new Date(p.start).getTime(),\n    p.price / 1000\n  ]);\n"
+                      "type": "state-icon",
+                      "style": {
+                        "left": "90%",
+                        "top": "23%"
+                      },
+                      "entity": "light.vita_lampor",
+                      "tap_action": {
+                        "action": "toggle"
+                      },
+                      "title": "Alla"
+                    },
+                    {
+                      "type": "state-icon",
+                      "style": {
+                        "left": "15%",
+                        "top": "71%"
+                      },
+                      "entity": "light.vita_soffa_b",
+                      "tap_action": {
+                        "action": "toggle"
+                      }
+                    },
+                    {
+                      "type": "state-icon",
+                      "style": {
+                        "left": "75%",
+                        "top": "58%"
+                      },
+                      "entity": "light.vita_hall_tak",
+                      "tap_action": {
+                        "action": "toggle"
+                      }
+                    },
+                    {
+                      "type": "state-icon",
+                      "style": {
+                        "left": "50%",
+                        "top": "50%"
+                      },
+                      "entity": "sensor.sun_next_dawn"
                     }
                   ],
-                  "apex_config": {
-                    "xaxis": {
-                      "type": "datetime",
-                      "tickAmount": 8,
-                      "labels": {
-                        "datetimeUTC": false,
-                        "formatter": "EVAL:function(value, timestamp) {\n  const d = new Date(timestamp);\n  return d.toLocaleTimeString([], {\n    hour: '2-digit',\n  \n    hour12: false\n  });\n}\n"
-                      }
-                    },
-                    "yaxis": {
-                      "min": -1,
-                      "max": "EVAL:function(max) { return max > 2 ? max : 2; }",
-                      "forceNiceScale": true,
-                      "decimalsInFloat": 0
-                    },
-                    "grid": {
-                      "xaxis": {
-                        "lines": {
-                          "show": true
-                        }
-                      }
-                    },
-                    "annotations": {
-                      "xaxis": [
+                  "image": {
+                    "media_content_id": "https://demo.home-assistant.io/stub_config/floorplan.png"
+                  },
+                  "dark_mode_image": {
+                    "media_content_id": "media-source://image_upload/8d7ddbd5f735e79446d7a5f43fb2ecb8",
+                    "media_content_type": "image/png",
+                    "metadata": {
+                      "title": "vita.png",
+                      "thumbnail": "/api/image/serve/8d7ddbd5f735e79446d7a5f43fb2ecb8/256x256",
+                      "media_class": "image",
+                      "navigateIds": [
+                        {},
                         {
-                          "x": "EVAL:Date.now()",
-                          "borderColor": "blue",
-                          "strokeDashArray": 0,
-                          "borderWidth": 2
+                          "media_content_type": "app",
+                          "media_content_id": "media-source://image_upload"
                         }
                       ]
                     }
                   }
-                }
-              ],
-              "column_span": 1,
-              "background": {
-                "color": "amber",
-                "opacity": 21
-              }
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "Musik",
-                  "heading_style": "title"
                 },
                 {
-                  "show_name": true,
-                  "show_icon": true,
-                  "show_state": true,
-                  "color": "state",
-                  "type": "glance",
-                  "entities": [
+                  "type": "vertical-stack",
+                  "cards": [
                     {
-                      "entity": "switch.pump",
-                      "show_last_changed": false,
-                      "tap_action": {
-                        "action": "toggle"
-                      },
-                      "show_state": false
-                    },
-                    {
-                      "entity": "cover.ute_vattenkran"
+                      "type": "entity-filter",
+                      "entities": [
+                        "sensor.backup_backup_manager_state",
+                        "sensor.backup_last_attempted_automatic_backup",
+                        "light.stora_utelampor"
+                      ],
+                      "conditions": [
+                        {
+                          "condition": "state",
+                          "state": "idle"
+                        }
+                      ],
+                      "card": {
+                        "type": "entities"
+                      }
                     }
                   ]
+                },
+                {
+                  "type": "custom:floor3d-card",
+                  "path": "/local/community/floor3d-card/",
+                  "name": "Home",
+                  "objfile": "home.glb",
+                  "lock_camera": "no",
+                  "header": "yes",
+                  "click": "no",
+                  "overlay": "no",
+                  "backgroundColor": "#aaaaaa",
+                  "hideLevelsMenu": "no",
+                  "globalLightPower": "0.8",
+                  "shadow": "no",
+                  "extralightmode": "no",
+                  "show_axes": "no",
+                  "sky": "no",
+                  "overlay_bgcolor": "transparent",
+                  "overlay_fgcolor": "black",
+                  "overlay_alignment": "top-left",
+                  "overlay_width": "33",
+                  "overlay_height": "20",
+                  "north": {
+                    "x": 0,
+                    "z": -1
+                  },
+                  "camera_position": {
+                    "x": 609.3072605703628,
+                    "y": 905.5330092468828,
+                    "z": 376.66437610591277
+                  },
+                  "camera_rotate": {
+                    "x": -1.0930244719682243,
+                    "y": 0.5200808414019678,
+                    "z": 0.7648717152512469
+                  },
+                  "camera_target": {
+                    "x": 37.36890424945437,
+                    "y": 18.64464320782064,
+                    "z": -82.55051697031719
+                  },
+                  "object_groups": [
+                    {
+                      "object_group": "RoundTable",
+                      "objects": [
+                        {
+                          "object_id": "Round_table_1"
+                        },
+                        {
+                          "object_id": "Round_table_2"
+                        },
+                        {
+                          "object_id": "Round_table_3"
+                        }
+                      ]
+                    },
+                    {
+                      "object_group": "EntranceDoor",
+                      "objects": [
+                        {
+                          "object_id": "Door_9"
+                        },
+                        {
+                          "object_id": "Door_7"
+                        },
+                        {
+                          "object_id": "Door_5"
+                        }
+                      ]
+                    }
+                  ],
+                  "entities": [
+                    {
+                      "entity": "binary_sensor.remote_ui",
+                      "type3d": "door",
+                      "object_id": "<EntranceDoor>",
+                      "door": {
+                        "doortype": "swing",
+                        "direction": "inner",
+                        "hinge": "Door_3",
+                        "percentage": "90"
+                      }
+                    },
+                    {
+                      "entity": "binary_sensor.arvidsphone_kiosk_mode",
+                      "type3d": "hide",
+                      "object_id": "<RoundTable>",
+                      "hide": {
+                        "state": "off"
+                      }
+                    },
+                    {
+                      "entity": "light.test",
+                      "type3d": "light",
+                      "object_id": "Bowl_2",
+                      "light": {
+                        "lumens": "800"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "thermostat",
+                  "entity": "climate.arvids_kontor_arvids_kontorslampa_testthermostat"
                 }
-              ]
+              ],
+              "column_span": 3
             },
             {
               "type": "grid",
@@ -197,121 +278,47 @@
               "cards": [
                 {
                   "type": "heading",
-                  "heading": "New section"
-                },
-                {
-                  "type": "picture-elements",
-                  "elements": [
-                    {
-                      "type": "state-badge",
-                      "entity": "switch.shellyplusplugs_80646fd1c78c",
-                      "style": {
-                        "top": "25%",
-                        "left": "49%"
-                      },
-                      "tap_action": {
-                        "action": "toggle"
-                      }
-                    }
-                  ],
-                  "image": "https://demo.home-assistant.io/stub_config/floorplan.png"
-                },
-                {
-                  "type": "media-control",
-                  "entity": "media_player.living_room_living_room",
-                  "name": "Högtalare"
-                },
-                {
-                  "type": "custom:wall-clock-card",
-                  "layout": {
-                    "zones": {
-                      "center": {
-                        "widgets": [
-                          {
-                            "type": "clock",
-                            "id": "clock"
-                          },
-                          {
-                            "type": "date",
-                            "id": "date"
-                          }
-                        ]
-                      }
-                    }
-                  },
-                  "appearance": {
-                    "fontColor": "#79c4ff",
-                    "size": "small",
-                    "fontWeight": 500,
-                    "contentScale": 50
-                  },
-                  "background": {
-                    "objectFit": "contain"
-                  },
-                  "grid_options": {
-                    "rows": "auto"
-                  }
-                },
-                {
-                  "type": "entities",
-                  "entities": [
-                    {
-                      "entity": "light.stora_gardslampan"
-                    },
-                    {
-                      "entity": "sensor.backup_next_scheduled_automatic_backup"
-                    },
-                    {
-                      "entity": "sensor.backup_last_successful_automatic_backup"
-                    }
-                  ],
-                  "show_header_toggle": true,
-                  "header": {
-                    "type": "buttons",
-                    "entities": []
-                  }
-                },
-                {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "entity-filter",
-                      "entities": [
-                        "sensor.backup_backup_manager_state",
-                        "sensor.backup_last_attempted_automatic_backup",
-                        "light.stora_utelampor"
-                      ],
-                      "conditions": [
-                        {
-                          "condition": "state",
-                          "state": "idle"
-                        }
-                      ],
-                      "card": {
-                        "type": "entities"
-                      }
-                    }
-                  ]
-                }
-              ],
-              "column_span": 3
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "arvidsphone"
+                  "heading": "Gårdskamera"
                 },
                 {
                   "type": "tile",
-                  "entity": "notify.arvidsphone"
+                  "entity": "switch.gardskamera_led"
                 },
                 {
                   "type": "tile",
-                  "entity": "sensor.arvids_kontor_media",
-                  "vertical": false,
-                  "features_position": "bottom"
+                  "entity": "switch.gardskamera_motion_detection"
+                },
+                {
+                  "type": "tile",
+                  "entity": "number.gardskamera_pan_degrees"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.gardskamera_pan_left"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.gardskamera_pan_right"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.gardskamera_person_detection"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.gardskamera_tamper_detection"
+                },
+                {
+                  "type": "tile",
+                  "entity": "number.gardskamera_tilt_degrees"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.gardskamera_tilt_down"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.gardskamera_tilt_up"
                 }
               ]
             },
@@ -320,22 +327,312 @@
               "cards": [
                 {
                   "type": "heading",
-                  "heading": "Arvidsphoneoldvideostream"
+                  "heading": "Karen"
                 },
                 {
-                  "type": "picture-entity",
-                  "entity": "camera.arvidsphoneoldvideostream",
-                  "camera_view": "live",
-                  "show_name": false,
-                  "show_state": false,
-                  "aspect_ratio": "16:9",
-                  "grid_options": {
-                    "columns": 24,
-                    "rows": 3
-                  }
+                  "type": "tile",
+                  "entity": "vacuum.karen"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.karen_auto_drying"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_auto_empty_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_cleangenius"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_cleangenius_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_cleaning_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_2_cleaning_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_1_cleaning_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_3_cleaning_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_4_cleaning_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_5_cleaning_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_6_cleaning_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_7_cleaning_mode"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_2_cleaning_times"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_1_cleaning_times"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_3_cleaning_times"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_4_cleaning_times"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_5_cleaning_times"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_6_cleaning_times"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_7_cleaning_times"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.karen_customized_cleaning"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_drying_time"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.karen_manual_drying"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.karen_max_suction_power"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_mop_pad_humidity"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_2_mop_pad_humidity"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_1_mop_pad_humidity"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_3_mop_pad_humidity"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_4_mop_pad_humidity"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_5_mop_pad_humidity"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_6_mop_pad_humidity"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_7_mop_pad_humidity"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_mop_wash_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_2_order"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_1_order"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_3_order"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_4_order"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_5_order"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_6_order"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_7_order"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_cleaning_route"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_2_cleaning_route"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_1_cleaning_route"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_3_cleaning_route"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_4_cleaning_route"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_5_cleaning_route"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_6_cleaning_route"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_7_cleaning_route"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_selected_map"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.karen_self_clean"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.karen_self_clean"
+                },
+                {
+                  "type": "tile",
+                  "entity": "number.karen_self_clean_area"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_self_clean_frequency"
+                },
+                {
+                  "type": "tile",
+                  "entity": "number.karen_self_clean_time"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.karen_shortcut_1"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.karen_start_auto_empty"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_suction_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_2_suction_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_1_suction_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_3_suction_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_4_suction_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_5_suction_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_6_suction_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_room_7_suction_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "select.karen_water_temperature"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Vita golvlampa"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.vita_golvlampa"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "tile",
+                  "entity": "sensor.ockelbo_air_temperature"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.ockelbo_dew_point"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.ockelbo_precipitation_intensity"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.ockelbo_road_temperature"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.ockelbo_wind_direction"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.ockelbo_wind_speed"
                 }
               ],
-              "column_span": 2
+              "title": "Ockelbo"
             }
           ],
           "footer": {}

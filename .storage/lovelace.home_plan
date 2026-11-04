@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.home_plan",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "custom:houseplan-card",
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": 1
+                  },
+                  "rotation": 0,
+                  "kiosk": true,
+                  "icon_size": 5,
+                  "live_states": true
+                }
+              ],
+              "column_span": 4
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "path": "kiosk",
+          "title": "Kiosk",
+          "cards": [
+            {
+              "type": "custom:houseplan-card"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "path": "dfg",
+          "title": "dfg",
+          "cards": [
+            {
+              "type": "custom:houseplan-space-card",
+              "space": "smw0jhysp",
+              "show_button": true,
+              "fit": "content",
+              "live_states": true,
+              "show_temperature": true,
+              "show_signal": true,
+              "light_pools": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

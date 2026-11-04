@@ -47,104 +47,74 @@
         "issue_id": "restart_required_300358676_tags/7.1.27"
       },
       {
-        "created": "2026-09-21T14:03:46.901225+00:00",
+        "created": "2026-09-25T19:08:46.425542+00:00",
         "dismissed_version": null,
         "domain": "homeassistant",
-        "is_persistent": true,
-        "issue_id": "storage_corruption_lovelace.arvids_dashboard_2026-09-21T14:03:46.900086+00:00",
-        "breaks_in_ha_version": null,
-        "data": null,
-        "is_fixable": true,
-        "issue_domain": "lovelace",
-        "learn_more_url": null,
-        "severity": "critical",
-        "translation_key": "storage_corruption",
-        "translation_placeholders": {
-          "storage_key": "lovelace.arvids_dashboard",
-          "original_path": "/config/.storage/lovelace.arvids_dashboard",
-          "corrupt_path": "/config/.storage/lovelace.arvids_dashboard.corrupt.2026-09-21T14:03:46.900086+00:00",
-          "error": "Error while loading /config/.storage/lovelace.arvids_dashboard: unexpected character: line 85 column 21 (char 3215)"
-        }
+        "is_persistent": false,
+        "issue_id": "config_entry_reauth_tapo_control_01KYWAAR8JAH5T9CSFJKA3B7FM"
       },
       {
-        "created": "2026-09-21T14:04:38.639788+00:00",
+        "created": "2026-09-30T20:55:20.649355+00:00",
         "dismissed_version": null,
-        "domain": "homeassistant",
-        "is_persistent": true,
-        "issue_id": "storage_corruption_lovelace.arvids_dashboard_2026-09-21T14:04:38.638768+00:00",
-        "breaks_in_ha_version": null,
-        "data": null,
-        "is_fixable": true,
-        "issue_domain": "lovelace",
-        "learn_more_url": null,
-        "severity": "critical",
-        "translation_key": "storage_corruption",
-        "translation_placeholders": {
-          "storage_key": "lovelace.arvids_dashboard",
-          "original_path": "/config/.storage/lovelace.arvids_dashboard",
-          "corrupt_path": "/config/.storage/lovelace.arvids_dashboard.corrupt.2026-09-21T14:04:38.638768+00:00",
-          "error": "Error while loading /config/.storage/lovelace.arvids_dashboard: unexpected character: line 84 column 41 (char 3196)"
-        }
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_605635573_tags/v5.6.1"
       },
       {
-        "created": "2026-09-22T09:49:34.662985+00:00",
+        "created": "2026-10-01T21:14:17.445837+00:00",
         "dismissed_version": null,
-        "domain": "homeassistant",
-        "is_persistent": true,
-        "issue_id": "storage_corruption_lovelace.dashboard_mobil_2026-09-22T09:49:34.637992+00:00",
-        "breaks_in_ha_version": null,
-        "data": null,
-        "is_fixable": true,
-        "issue_domain": "lovelace",
-        "learn_more_url": null,
-        "severity": "critical",
-        "translation_key": "storage_corruption",
-        "translation_placeholders": {
-          "storage_key": "lovelace.dashboard_mobil",
-          "original_path": "/config/.storage/lovelace.dashboard_mobil",
-          "corrupt_path": "/config/.storage/lovelace.dashboard_mobil.corrupt.2026-09-22T09:49:34.637992+00:00",
-          "error": "Error while loading /config/.storage/lovelace.dashboard_mobil: trailing comma is not allowed: line 290 column 36 (char 10150)"
-        }
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_544426802_tags/v2.0.0"
       },
       {
-        "created": "2026-09-22T10:10:16.970423+00:00",
+        "created": "2026-10-01T21:14:55.468242+00:00",
         "dismissed_version": null,
-        "domain": "homeassistant",
-        "is_persistent": true,
-        "issue_id": "storage_corruption_lovelace.dashboard_mobil_2026-09-22T10:10:16.968720+00:00",
-        "breaks_in_ha_version": null,
-        "data": null,
-        "is_fixable": true,
-        "issue_domain": "lovelace",
-        "learn_more_url": null,
-        "severity": "critical",
-        "translation_key": "storage_corruption",
-        "translation_placeholders": {
-          "storage_key": "lovelace.dashboard_mobil",
-          "original_path": "/config/.storage/lovelace.dashboard_mobil",
-          "corrupt_path": "/config/.storage/lovelace.dashboard_mobil.corrupt.2026-09-22T10:10:16.968720+00:00",
-          "error": "Error while loading /config/.storage/lovelace.dashboard_mobil: unexpected character: line 313 column 21 (char 10875)"
-        }
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_605635573_tags/v5.7.0"
       },
       {
-        "created": "2026-09-22T10:11:26.835098+00:00",
+        "created": "2026-10-02T15:14:37.637567+00:00",
         "dismissed_version": null,
-        "domain": "homeassistant",
-        "is_persistent": true,
-        "issue_id": "storage_corruption_lovelace.dashboard_mobil_2026-09-22T10:11:26.829052+00:00",
-        "breaks_in_ha_version": null,
-        "data": null,
-        "is_fixable": true,
-        "issue_domain": "lovelace",
-        "learn_more_url": null,
-        "severity": "critical",
-        "translation_key": "storage_corruption",
-        "translation_placeholders": {
-          "storage_key": "lovelace.dashboard_mobil",
-          "original_path": "/config/.storage/lovelace.dashboard_mobil",
-          "corrupt_path": "/config/.storage/lovelace.dashboard_mobil.corrupt.2026-09-22T10:11:26.829052+00:00",
-          "error": "Error while loading /config/.storage/lovelace.dashboard_mobil: unexpected character: line 313 column 21 (char 10875)"
-        }
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_544426802_tags/v2.0.1"
+      },
+      {
+        "created": "2026-10-23T19:49:18.986212+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1353337175_tags/v3.0.0"
+      },
+      {
+        "created": "2026-10-24T19:03:37.515193+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_300358676_tags/7.2.13"
+      },
+      {
+        "created": "2026-11-03T10:04:07.738828+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_356778495_tags/v3.6.1"
+      },
+      {
+        "created": "2026-11-03T10:04:55.923308+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1290210112_tags/v1.83.1"
+      },
+      {
+        "created": "2026-11-03T10:05:20.427600+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1338565308_tags/v0.7.22"
       }
     ]
   }

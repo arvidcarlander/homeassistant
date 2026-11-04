@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.karen_default",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "entities",
+                  "entities": [
+                    "vacuum.karen",
+                    "sensor.karen_auto_empty_status",
+                    "sensor.karen_battery_level",
+                    "binary_sensor.karen_charging_state",
+                    "sensor.karen_charging_status",
+                    "sensor.karen_cleaned_area",
+                    "sensor.karen_cleaning_time",
+                    "camera.karen_map"
+                  ],
+                  "show_entity_picture": "true -  sensor.karen_current_room -  sensor.karen_drying_left -  sensor.karen_drying_progress -  sensor.karen_dust_collection -  sensor.karen_error -  sensor.karen_low_water_warning -  sensor.karen_mapping_time -  sensor.karen_mop_pad -  sensor.karen_relocation_status -  sensor.karen_self_wash_base_status -  sensor.karen_state -  sensor.karen_status -  sensor.karen_task_status"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "entities",
+                  "entities": [
+                    "vacuum.karen",
+                    "button.karen_backup_saved_map",
+                    "button.karen_base_station_cleaning",
+                    "button.karen_base_station_self_repair",
+                    "sensor.karen_clean_water_tank_status",
+                    "sensor.karen_cleaning_count",
+                    "sensor.karen_cleaning_history",
+                    "button.karen_clear_warning",
+                    "sensor.karen_dirty_water_tank_status",
+                    "sensor.karen_dust_bag_status",
+                    "sensor.karen_filter_left",
+                    "sensor.karen_filter_time_left",
+                    "sensor.karen_firmware_version",
+                    "sensor.karen_first_cleaning_date",
+                    "sensor.karen_main_brush_left",
+                    "sensor.karen_main_brush_time_left",
+                    "binary_sensor.karen_maintenance",
+                    "binary_sensor.karen_problem",
+                    "button.karen_reload_shortcuts",
+                    "button.karen_reset_filter",
+                    "button.karen_reset_main_brush",
+                    "button.karen_reset_sensor",
+                    "button.karen_reset_side_brush",
+                    "button.karen_reset_wheel",
+                    "sensor.karen_sensor_dirty_left",
+                    "sensor.karen_sensor_dirty_time_left",
+                    "sensor.karen_side_brush_left",
+                    "sensor.karen_side_brush_time_left",
+                    "sensor.karen_total_cleaned_area",
+                    "sensor.karen_total_cleaning_time",
+                    "sensor.karen_wheel_dirty_left",
+                    "sensor.karen_wheel_dirty_time_left"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "entities",
+                  "entities": [
+                    "switch.karen_carpet_boost",
+                    "select.karen_carpet_cleaning",
+                    "switch.karen_child_lock",
+                    "switch.karen_clean_carpets_first",
+                    "switch.karen_collision_avoidance",
+                    "switch.karen_dnd",
+                    "time.karen_dnd_end",
+                    "time.karen_dnd_start",
+                    "switch.karen_floor_direction_cleaning",
+                    "select.karen_room_2_floor_material_direction",
+                    "select.karen_room_1_floor_material_direction",
+                    "select.karen_room_3_floor_material_direction",
+                    "select.karen_room_4_floor_material_direction",
+                    "select.karen_room_5_floor_material_direction",
+                    "select.karen_room_6_floor_material_direction",
+                    "select.karen_room_7_floor_material_direction",
+                    "select.karen_room_2_floor_material",
+                    "select.karen_room_1_floor_material",
+                    "select.karen_room_3_floor_material",
+                    "select.karen_room_4_floor_material",
+                    "select.karen_room_5_floor_material",
+                    "select.karen_room_6_floor_material",
+                    "select.karen_room_7_floor_material",
+                    "switch.karen_intelligent_recognition",
+                    "switch.karen_intensive_carpet_cleaning",
+                    "select.karen_map_rotation",
+                    "switch.karen_multi_floor_map",
+                    "switch.karen_obstacle_avoidance",
+                    "switch.karen_off_peak_charging",
+                    "time.karen_off_peak_charging_end",
+                    "time.karen_off_peak_charging_start",
+                    "switch.karen_resume_cleaning",
+                    "select.karen_room_1_name",
+                    "select.karen_room_2_name",
+                    "select.karen_room_3_name",
+                    "select.karen_room_4_name",
+                    "select.karen_room_5_name",
+                    "select.karen_room_6_name",
+                    "select.karen_room_7_name",
+                    "camera.karen_map_4"
+                  ],
+                  "show_entity_picture": "true -  camera.karen_map_3\n-  camera.karen_map_2\n-  camera.karen_map_1\n-  button.karen_start_fast_mapping -  select.karen_room_2_visibility -  select.karen_room_1_visibility -  select.karen_room_3_visibility -  select.karen_room_4_visibility -  select.karen_room_5_visibility -  select.karen_room_6_visibility -  select.karen_room_7_visibility -  number.karen_volume -  select.karen_wider_corner_coverage"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "entities",
+                  "entities": [
+                    "vacuum.karen",
+                    "switch.karen_auto_drying",
+                    "select.karen_auto_empty_mode",
+                    "select.karen_cleangenius",
+                    "select.karen_cleangenius_mode",
+                    "select.karen_cleaning_mode",
+                    "select.karen_room_2_cleaning_mode",
+                    "select.karen_room_1_cleaning_mode",
+                    "select.karen_room_3_cleaning_mode",
+                    "select.karen_room_4_cleaning_mode",
+                    "select.karen_room_5_cleaning_mode",
+                    "select.karen_room_6_cleaning_mode",
+                    "select.karen_room_7_cleaning_mode",
+                    "select.karen_room_2_cleaning_times",
+                    "select.karen_room_1_cleaning_times",
+                    "select.karen_room_3_cleaning_times",
+                    "select.karen_room_4_cleaning_times",
+                    "select.karen_room_5_cleaning_times",
+                    "select.karen_room_6_cleaning_times",
+                    "select.karen_room_7_cleaning_times",
+                    "switch.karen_customized_cleaning",
+                    "select.karen_drying_time",
+                    "button.karen_manual_drying",
+                    "switch.karen_max_suction_power",
+                    "select.karen_mop_pad_humidity",
+                    "select.karen_room_2_mop_pad_humidity",
+                    "select.karen_room_1_mop_pad_humidity",
+                    "select.karen_room_3_mop_pad_humidity",
+                    "select.karen_room_4_mop_pad_humidity",
+                    "select.karen_room_5_mop_pad_humidity",
+                    "select.karen_room_6_mop_pad_humidity",
+                    "select.karen_room_7_mop_pad_humidity",
+                    "select.karen_mop_wash_level",
+                    "select.karen_room_2_order",
+                    "select.karen_room_1_order",
+                    "select.karen_room_3_order",
+                    "select.karen_room_4_order",
+                    "select.karen_room_5_order",
+                    "select.karen_room_6_order",
+                    "select.karen_room_7_order",
+                    "select.karen_cleaning_route",
+                    "select.karen_room_2_cleaning_route",
+                    "select.karen_room_1_cleaning_route",
+                    "select.karen_room_3_cleaning_route",
+                    "select.karen_room_4_cleaning_route",
+                    "select.karen_room_5_cleaning_route",
+                    "select.karen_room_6_cleaning_route",
+                    "select.karen_room_7_cleaning_route",
+                    "select.karen_selected_map",
+                    "button.karen_self_clean",
+                    "switch.karen_self_clean",
+                    "number.karen_self_clean_area",
+                    "select.karen_self_clean_frequency",
+                    "number.karen_self_clean_time",
+                    "button.karen_shortcut_1",
+                    "button.karen_start_auto_empty",
+                    "select.karen_suction_level",
+                    "select.karen_room_2_suction_level",
+                    "select.karen_room_1_suction_level",
+                    "select.karen_room_3_suction_level",
+                    "select.karen_room_4_suction_level",
+                    "select.karen_room_5_suction_level",
+                    "select.karen_room_6_suction_level",
+                    "select.karen_room_7_suction_level"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

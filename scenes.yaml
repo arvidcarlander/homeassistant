@@ -1,0 +1,124 @@
+- id: '1792272992168'
+  name: Mys
+  entities:
+    light.vita_hall_tak:
+      supported_color_modes:
+      - onoff
+      color_mode:
+      friendly_name: Vita hall tak
+      supported_features: 0
+      state: 'off'
+    light.vita_golvlampa:
+      min_color_temp_kelvin: 3000
+      max_color_temp_kelvin: 6500
+      effect_list:
+      - 'Off'
+      - Meteor Shower
+      - Gradual Change
+      - Flash
+      supported_color_modes:
+      - color_temp
+      - rgb
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      hs_color:
+      rgb_color:
+      xy_color:
+      friendly_name: Vita golvlampa
+      supported_features: 36
+      state: 'off'
+    light.vita_soffa_a:
+      supported_color_modes:
+      - onoff
+      color_mode:
+      friendly_name: Vita soffa a
+      supported_features: 0
+      state: 'off'
+    light.vita_soffa_b:
+      supported_color_modes:
+      - onoff
+      color_mode:
+      friendly_name: Vita soffa B
+      supported_features: 0
+      state: 'off'
+    light.stora_utelampor:
+      supported_color_modes:
+      - onoff
+      icon: mdi:light-flood-down
+      friendly_name: Stora ute
+      supported_features: 0
+      color_mode:
+      entity_id:
+      - light.stora_hons_output_1
+      - light.stora_gardslampan
+      - light.tiundaland_stora_tiundaland
+      - light.stora_tegel
+      - light.stor_lada_m_tegel
+      - light.ute_stora_far
+      state: 'off'
+    light.tegel:
+      supported_color_modes:
+      - onoff
+      friendly_name: Tegel
+      supported_features: 0
+      color_mode:
+      entity_id:
+      - light.sovrumslampa
+      - light.arvids_kontor_tak
+      - light.arvids_kontor_arvids_kontorslampa
+      - light.tegel_kok_tak
+      - light.vardagsrum_taklampa
+      - light.vardagsrum_taklampa_b
+      state: 'off'
+    light.ladugard_korr_och_loft:
+      supported_color_modes:
+      - onoff
+      friendly_name: Ladugård korr och loft
+      supported_features: 0
+      color_mode:
+      entity_id:
+      - light.korridor
+      - light.ladugarden_loft_mittenlampa
+      state: 'off'
+    switch.pump:
+      friendly_name: Pump
+      state: 'off'
+    cover.ute_vattenkran:
+      is_closed: true
+      current_position: 0
+      device_class: window
+      icon: mdi:faucet
+      friendly_name: Vattenkran
+      supported_features: 15
+      state: closed
+    light.vinterhagen_el:
+      supported_color_modes:
+      - onoff
+      color_mode: onoff
+      icon: mdi:fence-electric
+      friendly_name: Vinterhagen EL
+      supported_features: 0
+      state: 'on'
+  metadata:
+    light.vita_hall_tak:
+      entity_only: true
+    light.vita_golvlampa:
+      entity_only: true
+    light.vita_soffa_a:
+      entity_only: true
+    light.vita_soffa_b:
+      entity_only: true
+    light.stora_utelampor:
+      entity_only: true
+    light.tegel:
+      entity_only: true
+    light.ladugard_korr_och_loft:
+      entity_only: true
+    switch.pump:
+      entity_only: true
+    cover.ute_vattenkran:
+      entity_only: true
+    light.vinterhagen_el:
+      entity_only: true

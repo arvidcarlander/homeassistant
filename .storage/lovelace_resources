@@ -31,7 +31,7 @@
       },
       {
         "id": "7e0ec2b5d095450ba20da751915d88db",
-        "url": "/hacsfiles/ha-dockhand-cards/ha-dockhand-cards.js?hacstag=1298830892110",
+        "url": "/hacsfiles/ha-dockhand-cards/ha-dockhand-cards.js?hacstag=1298830892150",
         "type": "module"
       },
       {
@@ -41,7 +41,7 @@
       },
       {
         "id": "b66797f4bd244863bb8f32544fd6ce91",
-        "url": "/hacsfiles/ha-wall-clock-card/wall-clock-card.js?hacstag=10141155223170",
+        "url": "/hacsfiles/ha-wall-clock-card/wall-clock-card.js?hacstag=10141155223180",
         "type": "module"
       },
       {
@@ -57,6 +57,51 @@
       {
         "id": "c72a5a4189894725b59f6c02cad4f4a4",
         "url": "/hacsfiles/lovelace-card-mod/card-mod.js?hacstag=190927524421",
+        "type": "module"
+      },
+      {
+        "id": "ef3322aaa1d942c38e72440ba7ca6392",
+        "url": "/hacsfiles/Switch-and-Timer-Bar-Card/switch-and-timer-bar-card.js?hacstag=1013376180202",
+        "type": "module"
+      },
+      {
+        "id": "602f90e3b44443e7a24260ea44dd0c7c",
+        "url": "/hacsfiles/lovelace-entity-progress-card/entity-progress-card.js?hacstag=908868522163",
+        "type": "module"
+      },
+      {
+        "id": "48f6326c3c1442a787f0ca926ab74cf7",
+        "url": "/hacsfiles/sensor-bar-card-plus/sensor-bar-card-plus.js?hacstag=1183027678191",
+        "type": "module"
+      },
+      {
+        "id": "32af3445ff034d408936afbab456be58",
+        "url": "/dreame_vacuum/frontend.js?v=86844026d96639dfe5c43b520c8de747",
+        "type": "module"
+      },
+      {
+        "id": "6e5dcb6d2e154b2e88fdbb730b58b990",
+        "url": "/alarm_clocks/alarm-clocks-card.js?v=3.0.0",
+        "type": "module"
+      },
+      {
+        "id": "c2c7dc80f4d94388b76121480d92fbe7",
+        "url": "/hacsfiles/lovelace-layout-card/layout-card.js?hacstag=156434866247",
+        "type": "module"
+      },
+      {
+        "id": "03695768fb3141278dcac10906628d3f",
+        "url": "/hacsfiles/weather-station-flex-card/weather-station-flex-card.js?hacstag=142483592846135",
+        "type": "module"
+      },
+      {
+        "id": "108b0d64a5494de3afaf17ed27059437",
+        "url": "/hacsfiles/kiosk-mode/kiosk-mode.js?hacstag=4973191281500",
+        "type": "module"
+      },
+      {
+        "id": "9dff1530c4094a0a9a2e6900345dd4f4",
+        "url": "/houseplan_files/houseplan-card.js?v=1.83.1&b=f33ee2dc",
         "type": "module"
       }
     ]

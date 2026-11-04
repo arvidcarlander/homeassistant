@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.dashboard_weather",
+  "data": {
+    "config": {
+      "kiosk_mode": {
+        "hide_header": true,
+        "hide_sidebar": true
+      },
+      "views": [
+        {
+          "kiosk_mode": {
+            "hide_header": true,
+            "hide_sidebar": true
+          },
+          "type": "panel",
+          "path": "",
+          "cards": [
+            {
+              "type": "custom:weather-station-flex-card",
+              "entity": "weather.forecast_home",
+              "metric_sources": {
+                "sources": [
+                  {
+                    "ref": "weather.forecast_home"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

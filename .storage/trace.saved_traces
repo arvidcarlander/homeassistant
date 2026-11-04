@@ -2,5 +2,628 @@
   "version": 1,
   "minor_version": 1,
   "key": "trace.saved_traces",
-  "data": {}
+  "data": {
+    "automation.1793630639524": [
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "b13dd9b27c0da62e80dd437e3fdd12e3",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:32.130689+00:00",
+            "finish": "2026-11-04T11:06:32.133124+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-11-04T11:06:32.130806+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.update_temperature_age",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1793630639524",
+                      "last_triggered": "2026-11-04T11:06:31.131565+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "Update temperature age"
+                    },
+                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
+                    "last_reported": "2026-11-04T11:06:31.133393+00:00",
+                    "last_updated": "2026-11-04T11:06:31.133393+00:00",
+                    "context": {
+                      "id": "01M6K3TCTVX05H680RQNWJ5RSV",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "time_pattern",
+                    "now": "2026-11-04T12:06:32.130414+01:00",
+                    "description": "time pattern"
+                  }
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-11-04T11:06:32.131472+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01M6K3TDT2B3VXXC2J472E89G3",
+                    "parent_id": null,
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "input_number",
+                    "service": "set_value",
+                    "service_data": {
+                      "value": 138,
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    },
+                    "target": {
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1793630639524",
+            "alias": "Update temperature age",
+            "triggers": [
+              {
+                "trigger": "time_pattern",
+                "seconds": "/1"
+              }
+            ],
+            "actions": [
+              {
+                "action": "input_number.set_value",
+                "target": {
+                  "entity_id": "input_number.test_elapsed_sensor"
+                },
+                "data": {
+                  "value": "{{ [\n  (as_timestamp(now()) -\n   as_timestamp(states.sensor.test_template_sensor.last_changed)) | int,\n  3600\n] | min }}\n"
+                }
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01M6K3TDT2B3VXXC2J472E89G3",
+            "parent_id": null,
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "b13dd9b27c0da62e80dd437e3fdd12e3",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:32.130689+00:00",
+            "finish": "2026-11-04T11:06:32.133124+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "250ec457ac4944f800d4b41116fa8ff0",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:33.130195+00:00",
+            "finish": "2026-11-04T11:06:33.132492+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-11-04T11:06:33.130278+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.update_temperature_age",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1793630639524",
+                      "last_triggered": "2026-11-04T11:06:32.130973+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "Update temperature age"
+                    },
+                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
+                    "last_reported": "2026-11-04T11:06:32.132842+00:00",
+                    "last_updated": "2026-11-04T11:06:32.132842+00:00",
+                    "context": {
+                      "id": "01M6K3TDT2B3VXXC2J472E89G3",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "time_pattern",
+                    "now": "2026-11-04T12:06:33.129906+01:00",
+                    "description": "time pattern"
+                  }
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-11-04T11:06:33.130865+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01M6K3TESA2AJP931MCV6SVW03",
+                    "parent_id": null,
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "input_number",
+                    "service": "set_value",
+                    "service_data": {
+                      "value": 139,
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    },
+                    "target": {
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1793630639524",
+            "alias": "Update temperature age",
+            "triggers": [
+              {
+                "trigger": "time_pattern",
+                "seconds": "/1"
+              }
+            ],
+            "actions": [
+              {
+                "action": "input_number.set_value",
+                "target": {
+                  "entity_id": "input_number.test_elapsed_sensor"
+                },
+                "data": {
+                  "value": "{{ [\n  (as_timestamp(now()) -\n   as_timestamp(states.sensor.test_template_sensor.last_changed)) | int,\n  3600\n] | min }}\n"
+                }
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01M6K3TESA2AJP931MCV6SVW03",
+            "parent_id": null,
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "250ec457ac4944f800d4b41116fa8ff0",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:33.130195+00:00",
+            "finish": "2026-11-04T11:06:33.132492+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "80253c2af5940efb02ced6f3b6ca3214",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:34.130710+00:00",
+            "finish": "2026-11-04T11:06:34.133003+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-11-04T11:06:34.130795+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.update_temperature_age",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1793630639524",
+                      "last_triggered": "2026-11-04T11:06:33.130424+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "Update temperature age"
+                    },
+                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
+                    "last_reported": "2026-11-04T11:06:33.132235+00:00",
+                    "last_updated": "2026-11-04T11:06:33.132235+00:00",
+                    "context": {
+                      "id": "01M6K3TESA2AJP931MCV6SVW03",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "time_pattern",
+                    "now": "2026-11-04T12:06:34.130469+01:00",
+                    "description": "time pattern"
+                  }
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-11-04T11:06:34.131420+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01M6K3TFRJF0QT7MEM0DKQNBF0",
+                    "parent_id": null,
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "input_number",
+                    "service": "set_value",
+                    "service_data": {
+                      "value": 140,
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    },
+                    "target": {
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1793630639524",
+            "alias": "Update temperature age",
+            "triggers": [
+              {
+                "trigger": "time_pattern",
+                "seconds": "/1"
+              }
+            ],
+            "actions": [
+              {
+                "action": "input_number.set_value",
+                "target": {
+                  "entity_id": "input_number.test_elapsed_sensor"
+                },
+                "data": {
+                  "value": "{{ [\n  (as_timestamp(now()) -\n   as_timestamp(states.sensor.test_template_sensor.last_changed)) | int,\n  3600\n] | min }}\n"
+                }
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01M6K3TFRJF0QT7MEM0DKQNBF0",
+            "parent_id": null,
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "80253c2af5940efb02ced6f3b6ca3214",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:34.130710+00:00",
+            "finish": "2026-11-04T11:06:34.133003+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "428cf508aa343898df3bf1daf768c7b9",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:35.130221+00:00",
+            "finish": "2026-11-04T11:06:35.132422+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-11-04T11:06:35.130323+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.update_temperature_age",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1793630639524",
+                      "last_triggered": "2026-11-04T11:06:34.130941+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "Update temperature age"
+                    },
+                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
+                    "last_reported": "2026-11-04T11:06:34.132751+00:00",
+                    "last_updated": "2026-11-04T11:06:34.132751+00:00",
+                    "context": {
+                      "id": "01M6K3TFRJF0QT7MEM0DKQNBF0",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "time_pattern",
+                    "now": "2026-11-04T12:06:35.129956+01:00",
+                    "description": "time pattern"
+                  }
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-11-04T11:06:35.130877+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01M6K3TGQT7S4J69841RH8DNJA",
+                    "parent_id": null,
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "input_number",
+                    "service": "set_value",
+                    "service_data": {
+                      "value": 141,
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    },
+                    "target": {
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1793630639524",
+            "alias": "Update temperature age",
+            "triggers": [
+              {
+                "trigger": "time_pattern",
+                "seconds": "/1"
+              }
+            ],
+            "actions": [
+              {
+                "action": "input_number.set_value",
+                "target": {
+                  "entity_id": "input_number.test_elapsed_sensor"
+                },
+                "data": {
+                  "value": "{{ [\n  (as_timestamp(now()) -\n   as_timestamp(states.sensor.test_template_sensor.last_changed)) | int,\n  3600\n] | min }}\n"
+                }
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01M6K3TGQT7S4J69841RH8DNJA",
+            "parent_id": null,
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "428cf508aa343898df3bf1daf768c7b9",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:35.130221+00:00",
+            "finish": "2026-11-04T11:06:35.132422+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "c61eec14cec25d1931901034180f5c0a",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:36.130451+00:00",
+            "finish": "2026-11-04T11:06:36.132604+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-11-04T11:06:36.130535+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.update_temperature_age",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1793630639524",
+                      "last_triggered": "2026-11-04T11:06:35.130466+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "Update temperature age"
+                    },
+                    "last_changed": "2026-11-04T11:04:13.453936+00:00",
+                    "last_reported": "2026-11-04T11:06:35.132184+00:00",
+                    "last_updated": "2026-11-04T11:06:35.132184+00:00",
+                    "context": {
+                      "id": "01M6K3TGQT7S4J69841RH8DNJA",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "time_pattern",
+                    "now": "2026-11-04T12:06:36.130204+01:00",
+                    "description": "time pattern"
+                  }
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-11-04T11:06:36.131139+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01M6K3THQ2DJ42BHA5C66RE0NX",
+                    "parent_id": null,
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "input_number",
+                    "service": "set_value",
+                    "service_data": {
+                      "value": 142,
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    },
+                    "target": {
+                      "entity_id": [
+                        "input_number.test_elapsed_sensor"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1793630639524",
+            "alias": "Update temperature age",
+            "triggers": [
+              {
+                "trigger": "time_pattern",
+                "seconds": "/1"
+              }
+            ],
+            "actions": [
+              {
+                "action": "input_number.set_value",
+                "target": {
+                  "entity_id": "input_number.test_elapsed_sensor"
+                },
+                "data": {
+                  "value": "{{ [\n  (as_timestamp(now()) -\n   as_timestamp(states.sensor.test_template_sensor.last_changed)) | int,\n  3600\n] | min }}\n"
+                }
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01M6K3THQ2DJ42BHA5C66RE0NX",
+            "parent_id": null,
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "c61eec14cec25d1931901034180f5c0a",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-11-04T11:06:36.130451+00:00",
+            "finish": "2026-11-04T11:06:36.132604+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1793630639524",
+          "trigger": "time pattern"
+        }
+      }
+    ]
+  }
 }
