@@ -40,12 +40,13 @@
                     },
                     {
                       "entity": "sensor.karen_cleaned_area",
-                      "name": "Area"
+                      "name": "Area",
+                      "max_value": 50
                     },
                     {
                       "entity": "sensor.karen_cleaning_time",
-                      "max_value": 60,
-                      "name": "Time"
+                      "name": "Time",
+                      "max_value": 300
                     }
                   ],
                   "bar_aligned": false,
@@ -70,7 +71,7 @@
                   "logarithmic_scale": false,
                   "expand_legend": false,
                   "min_y_axis": 0,
-                  "max_y_axis": 10,
+                  "max_y_axis": 100,
                   "fit_y_data": true
                 },
                 {
@@ -89,7 +90,7 @@
                   "logarithmic_scale": false,
                   "expand_legend": false,
                   "min_y_axis": 0,
-                  "max_y_axis": 10,
+                  "max_y_axis": 50,
                   "fit_y_data": true
                 },
                 {
@@ -108,35 +109,8 @@
                   "logarithmic_scale": false,
                   "expand_legend": false,
                   "min_y_axis": 0,
-                  "max_y_axis": 10,
+                  "max_y_axis": 300,
                   "fit_y_data": true
-                },
-                {
-                  "type": "custom:sensor-bar-card-plus",
-                  "entities": [
-                    {
-                      "entity": "sensor.karen_cleaned_area"
-                    }
-                  ],
-                  "scale": {
-                    "min": {
-                      "fixed": 0
-                    },
-                    "max": {
-                      "fixed": 40
-                    }
-                  },
-                  "bar": {
-                    "fill_style": "gradient",
-                    "needle": {
-                      "show": true,
-                      "color": "#f4f0f0"
-                    }
-                  },
-                  "grid_options": {
-                    "columns": 9,
-                    "rows": 2
-                  }
                 }
               ]
             }

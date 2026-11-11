@@ -31,7 +31,7 @@
       },
       {
         "id": "7e0ec2b5d095450ba20da751915d88db",
-        "url": "/hacsfiles/ha-dockhand-cards/ha-dockhand-cards.js?hacstag=1298830892150",
+        "url": "/hacsfiles/ha-dockhand-cards/ha-dockhand-cards.js?hacstag=1298830892151",
         "type": "module"
       },
       {
@@ -71,12 +71,7 @@
       },
       {
         "id": "48f6326c3c1442a787f0ca926ab74cf7",
-        "url": "/hacsfiles/sensor-bar-card-plus/sensor-bar-card-plus.js?hacstag=1183027678191",
-        "type": "module"
-      },
-      {
-        "id": "32af3445ff034d408936afbab456be58",
-        "url": "/dreame_vacuum/frontend.js?v=86844026d96639dfe5c43b520c8de747",
+        "url": "/hacsfiles/sensor-bar-card-plus/sensor-bar-card-plus.js?hacstag=11830276781100",
         "type": "module"
       },
       {
@@ -91,7 +86,7 @@
       },
       {
         "id": "03695768fb3141278dcac10906628d3f",
-        "url": "/hacsfiles/weather-station-flex-card/weather-station-flex-card.js?hacstag=142483592846135",
+        "url": "/hacsfiles/weather-station-flex-card/weather-station-flex-card.js?hacstag=142483592889426",
         "type": "module"
       },
       {
@@ -101,7 +96,22 @@
       },
       {
         "id": "9dff1530c4094a0a9a2e6900345dd4f4",
-        "url": "/houseplan_files/houseplan-card.js?v=1.83.1&b=f33ee2dc",
+        "url": "/houseplan_files/houseplan-card.js?v=1.85.1&b=7ad2b499",
+        "type": "module"
+      },
+      {
+        "id": "96de7522612f4becb6d16cbe5c6f6503",
+        "url": "/dreame_vacuum/frontend.js?v=da9f7c2bf8d2d9d7e5c43b520c8de747",
+        "type": "module"
+      },
+      {
+        "id": "a46031a8d90e46078b058f2d8d577e5a",
+        "url": "/webrtc/webrtc-camera.js?v=v3.6.1",
+        "type": "module"
+      },
+      {
+        "id": "35f77adad1b44cdc92acafebb174f1cb",
+        "url": "/hacsfiles/advanced-camera-card/advanced-camera-card.js?hacstag=394082552820",
         "type": "module"
       }
     ]

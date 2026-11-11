@@ -19,36 +19,40 @@
       supported_color_modes:
       - color_temp
       - rgb
-      effect:
-      color_mode:
-      brightness:
-      color_temp_kelvin:
+      effect: 'Off'
+      color_mode: color_temp
+      brightness: 38
+      color_temp_kelvin: 3105
       hs_color:
+      - 27.661
+      - 54.116
       rgb_color:
+      - 255
+      - 181
+      - 117
       xy_color:
+      - 0.486
+      - 0.382
       friendly_name: Vita golvlampa
       supported_features: 36
-      state: 'off'
+      state: 'on'
     light.vita_soffa_a:
       supported_color_modes:
       - onoff
-      color_mode:
+      color_mode: onoff
       friendly_name: Vita soffa a
       supported_features: 0
-      state: 'off'
+      state: 'on'
     light.vita_soffa_b:
       supported_color_modes:
       - onoff
-      color_mode:
+      color_mode: onoff
       friendly_name: Vita soffa B
       supported_features: 0
-      state: 'off'
+      state: 'on'
     light.stora_utelampor:
       supported_color_modes:
       - onoff
-      icon: mdi:light-flood-down
-      friendly_name: Stora ute
-      supported_features: 0
       color_mode:
       entity_id:
       - light.stora_hons_output_1
@@ -57,12 +61,13 @@
       - light.stora_tegel
       - light.stor_lada_m_tegel
       - light.ute_stora_far
+      icon: mdi:light-flood-down
+      friendly_name: Stora ute
+      supported_features: 0
       state: 'off'
     light.tegel:
       supported_color_modes:
       - onoff
-      friendly_name: Tegel
-      supported_features: 0
       color_mode:
       entity_id:
       - light.sovrumslampa
@@ -71,16 +76,26 @@
       - light.tegel_kok_tak
       - light.vardagsrum_taklampa
       - light.vardagsrum_taklampa_b
+      - light.tegel_tegel_hall
+      - light.arvids_kontor_arvids_bedside_lamp
+      friendly_name: Tegel
+      supported_features: 0
       state: 'off'
     light.ladugard_korr_och_loft:
       supported_color_modes:
       - onoff
-      friendly_name: Ladugård korr och loft
-      supported_features: 0
       color_mode:
       entity_id:
       - light.korridor
       - light.ladugarden_loft_mittenlampa
+      - light.ladugarden_ankrum_arbetsbord
+      - light.ladugarden_kyckling_korridor_hoger
+      - light.ladugarden_svinstian
+      - light.ladugarden_svinkorridoren
+      - light.ladugarden_svetskorridoren
+      - light.ladugarden_svets_tak
+      friendly_name: Ladugård korr och loft
+      supported_features: 0
       state: 'off'
     switch.pump:
       friendly_name: Pump
@@ -101,6 +116,14 @@
       friendly_name: Vinterhagen EL
       supported_features: 0
       state: 'on'
+    light.vita_hall_tak_2:
+      supported_color_modes:
+      - onoff
+      color_mode:
+      icon: Hall
+      friendly_name: Vita hall tak
+      supported_features: 0
+      state: 'off'
   metadata:
     light.vita_hall_tak:
       entity_only: true
@@ -121,4 +144,6 @@
     cover.ute_vattenkran:
       entity_only: true
     light.vinterhagen_el:
+      entity_only: true
+    light.vita_hall_tak_2:
       entity_only: true

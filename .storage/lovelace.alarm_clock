@@ -17,12 +17,18 @@
                 },
                 {
                   "type": "custom:alarm-clocks-card",
-                  "devices": [
-                    {
-                      "device_id": "e5c63e4654a6d7651a4510d7d62e97f6",
-                      "expanded": true
-                    }
-                  ]
+                  "devices": [],
+                  "show_test_button": false,
+                  "accordion": true
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
                 }
               ]
             }

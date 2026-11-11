@@ -8,7 +8,9 @@
       "default_panel": "dashboard-mobil",
       "showEntityIdPicker": true,
       "dashboard_favorite_card_types": [
-        "custom:auto-entities"
+        "custom:auto-entities",
+        "custom:houseplan-space-card",
+        "custom:houseplan-card"
       ]
     },
     "theme": {
@@ -27,23 +29,24 @@
       "panelOrder": [
         "dashboard-mobil",
         "liten-kiosk",
+        "alarm-clock",
         "arvids-dashboard",
         "energy",
         "houseplan",
         "home-plan",
-        "dashboard-weather",
-        "alarm-clock",
-        "dashboard-thermostats",
         "dashboard-karen",
-        "logbook",
+        "dashboard-thermostats",
+        "dashboard-weather",
+        "hacs",
         "history",
         "dashboard-auto",
+        "logbook",
         "home",
         "light",
         "maintenance",
         "media-browser",
         "todo",
-        "hacs"
+        "karen-default"
       ],
       "hiddenPanels": []
     }

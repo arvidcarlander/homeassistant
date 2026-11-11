@@ -92,6 +92,46 @@
         "title": "House plan",
         "url_path": "home-plan",
         "mode": "storage"
+      },
+      {
+        "id": "dashboard_cameras",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Gårdskamera picture entity",
+        "url_path": "dashboard-cameras",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_cameras2",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Gårdskamera acvanced camera card",
+        "url_path": "dashboard-cameras2",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_cameras3",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Gårdskamera TP-Link Smart Home",
+        "url_path": "dashboard-cameras3",
+        "mode": "storage"
+      },
+      {
+        "id": "cameras_entity_picture_card",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Cameras - entity picture card",
+        "url_path": "cameras-entity-picture-card",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_ptt",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Ptt",
+        "url_path": "dashboard-ptt",
+        "mode": "storage"
       }
     ]
   }

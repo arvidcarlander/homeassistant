@@ -115,6 +115,20 @@
         "domain": "hacs",
         "is_persistent": false,
         "issue_id": "restart_required_1338565308_tags/v0.7.22"
+      },
+      {
+        "created": "2026-11-08T22:59:58.475377+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1290210112_tags/v1.85.0"
+      },
+      {
+        "created": "2026-11-10T22:27:09.389457+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1290210112_tags/v1.85.1"
       }
     ]
   }

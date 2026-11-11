@@ -12,74 +12,101 @@
               "type": "grid",
               "cards": [
                 {
-                  "type": "thermostat",
-                  "entity": "climate.arvids_kontor_arvids_kontorslampa_testthermostat",
-                  "features": [
-                    {
-                      "style": "icons",
-                      "type": "climate-hvac-modes",
-                      "hvac_modes": [
-                        "heat",
-                        "off"
-                      ]
-                    },
-                    {
-                      "type": "custom:sensor-bar-card-plus-feature",
-                      "entity": "input_number.test_elapsed_sensor",
-                      "bar": {
-                        "needle": {
-                          "show": true
-                        },
-                        "fill_style": "gradient"
-                      },
-                      "scale": {
-                        "max": {
-                          "fixed": 60
-                        },
-                        "min": {
-                          "fixed": 0
-                        }
-                      }
-                    }
-                  ],
-                  "show_current_as_primary": true,
-                  "name": "Test termostat"
+                  "type": "heading",
+                  "heading": "Combined",
+                  "heading_style": "title"
                 },
                 {
-                  "type": "entities",
+                  "type": "statistics-graph",
                   "entities": [
                     {
-                      "entity": "input_text.test_text_helper",
-                      "name": " "
-                    }
+                      "entity": "sensor.ladugarden_shelly_blu_h_t_4066_t_h_kyckling_temperature",
+                      "name": "Kyckling",
+                      "color": "pink"
+                    },
+                    {
+                      "entity": "sensor.ladugarden_shelly_blu_h_t_d8c3_t_h_stora_hons_temperature",
+                      "name": "Stora höns"
+                    },
+                    "sensor.tasmota_ute",
+                    "sensor.ockelbo_air_temperature",
+                    "sensor.ockelbo_road_temperature"
                   ],
-                  "title": "Simulerad temperatur",
-                  "show_header_toggle": true
+                  "days_to_show": 1,
+                  "period": "5minute",
+                  "chart_type": "line",
+                  "stat_types": [
+                    "min"
+                  ],
+                  "hide_legend": false,
+                  "expand_legend": false,
+                  "logarithmic_scale": false,
+                  "min_y_axis": -2,
+                  "max_y_axis": 20,
+                  "fit_y_data": true
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading_style": "title",
+                  "heading": "Sensors - Shelly"
                 },
                 {
                   "type": "tile",
-                  "entity": "sensor.test_template_sensor",
-                  "hide_state": true,
-                  "vertical": false,
-                  "features": [
-                    {
-                      "type": "trend-graph"
-                    }
-                  ],
-                  "features_position": "bottom"
+                  "entity": "sensor.ladugarden_shelly_blu_h_t_4066_t_h_kyckling_temperature",
+                  "grid_options": {
+                    "columns": "full"
+                  }
                 },
                 {
                   "type": "tile",
-                  "entity": "input_number.test_elapsed_sensor",
-                  "name": "Ålder",
-                  "hide_state": true,
-                  "vertical": false,
-                  "features": [
-                    {
-                      "type": "numeric-input"
-                    }
-                  ],
-                  "features_position": "bottom"
+                  "entity": "sensor.ladugarden_shelly_blu_h_t_d8c3_t_h_stora_hons_temperature",
+                  "grid_options": {
+                    "columns": "full"
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.ladugarden_shelly_blu_h_t_4066_t_h_kyckling_humidity",
+                  "grid_options": {
+                    "columns": "full"
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.ladugarden_shelly_blu_h_t_d8c3_t_h_stora_hons_humidity",
+                  "grid_options": {
+                    "columns": "full"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "TasmotaTegel"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.tasmota_ds18b20_1_id"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.tasmota_ds18b20_2_id"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.tasmota_inne"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.tasmota_ute"
                 }
               ]
             },
@@ -169,23 +196,76 @@
               "type": "grid",
               "cards": [
                 {
-                  "type": "tile",
-                  "entity": "sensor.tasmota_ds18b20_1_id"
+                  "type": "thermostat",
+                  "entity": "climate.arvids_kontor_arvids_kontorslampa_testthermostat",
+                  "features": [
+                    {
+                      "style": "icons",
+                      "type": "climate-hvac-modes",
+                      "hvac_modes": [
+                        "heat",
+                        "off"
+                      ]
+                    },
+                    {
+                      "type": "custom:sensor-bar-card-plus-feature",
+                      "entity": "input_number.test_elapsed_sensor",
+                      "bar": {
+                        "needle": {
+                          "show": true
+                        },
+                        "fill_style": "gradient"
+                      },
+                      "scale": {
+                        "max": {
+                          "fixed": 60
+                        },
+                        "min": {
+                          "fixed": 0
+                        }
+                      }
+                    }
+                  ],
+                  "show_current_as_primary": true,
+                  "name": "Test termostat"
+                },
+                {
+                  "type": "entities",
+                  "entities": [
+                    {
+                      "entity": "input_text.test_text_helper",
+                      "name": " "
+                    }
+                  ],
+                  "title": "Simulerad temperatur",
+                  "show_header_toggle": true
                 },
                 {
                   "type": "tile",
-                  "entity": "sensor.tasmota_ds18b20_2_id"
+                  "entity": "sensor.test_template_sensor",
+                  "hide_state": true,
+                  "vertical": false,
+                  "features": [
+                    {
+                      "type": "trend-graph"
+                    }
+                  ],
+                  "features_position": "bottom"
                 },
                 {
                   "type": "tile",
-                  "entity": "sensor.tasmota_inne"
-                },
-                {
-                  "type": "tile",
-                  "entity": "sensor.tasmota_ute"
+                  "entity": "input_number.test_elapsed_sensor",
+                  "name": "Ålder",
+                  "hide_state": true,
+                  "vertical": false,
+                  "features": [
+                    {
+                      "type": "numeric-input"
+                    }
+                  ],
+                  "features_position": "bottom"
                 }
-              ],
-              "title": "TasmotaTegel"
+              ]
             }
           ]
         }

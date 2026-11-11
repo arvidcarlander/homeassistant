@@ -179,6 +179,11 @@
     target:
       entity_id: input_boolean.clock_large
     data: {}
+  - action: light.turn_on
+    metadata: {}
+    target:
+      device_id: aa010fe431963a8291244e75f518d9eb
+    data: {}
   mode: single
 - id: '1793630639524'
   alias: Update temperature age

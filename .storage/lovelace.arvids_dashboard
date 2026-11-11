@@ -93,28 +93,6 @@
                   }
                 },
                 {
-                  "type": "vertical-stack",
-                  "cards": [
-                    {
-                      "type": "entity-filter",
-                      "entities": [
-                        "sensor.backup_backup_manager_state",
-                        "sensor.backup_last_attempted_automatic_backup",
-                        "light.stora_utelampor"
-                      ],
-                      "conditions": [
-                        {
-                          "condition": "state",
-                          "state": "idle"
-                        }
-                      ],
-                      "card": {
-                        "type": "entities"
-                      }
-                    }
-                  ]
-                },
-                {
                   "type": "custom:floor3d-card",
                   "path": "/local/community/floor3d-card/",
                   "name": "Home",
@@ -278,335 +256,8 @@
               "cards": [
                 {
                   "type": "heading",
-                  "heading": "Gårdskamera"
+                  "heading": "Ockelbo"
                 },
-                {
-                  "type": "tile",
-                  "entity": "switch.gardskamera_led"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.gardskamera_motion_detection"
-                },
-                {
-                  "type": "tile",
-                  "entity": "number.gardskamera_pan_degrees"
-                },
-                {
-                  "type": "tile",
-                  "entity": "button.gardskamera_pan_left"
-                },
-                {
-                  "type": "tile",
-                  "entity": "button.gardskamera_pan_right"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.gardskamera_person_detection"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.gardskamera_tamper_detection"
-                },
-                {
-                  "type": "tile",
-                  "entity": "number.gardskamera_tilt_degrees"
-                },
-                {
-                  "type": "tile",
-                  "entity": "button.gardskamera_tilt_down"
-                },
-                {
-                  "type": "tile",
-                  "entity": "button.gardskamera_tilt_up"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "Karen"
-                },
-                {
-                  "type": "tile",
-                  "entity": "vacuum.karen"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.karen_auto_drying"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_auto_empty_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_cleangenius"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_cleangenius_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_cleaning_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_2_cleaning_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_1_cleaning_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_3_cleaning_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_4_cleaning_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_5_cleaning_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_6_cleaning_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_7_cleaning_mode"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_2_cleaning_times"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_1_cleaning_times"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_3_cleaning_times"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_4_cleaning_times"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_5_cleaning_times"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_6_cleaning_times"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_7_cleaning_times"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.karen_customized_cleaning"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_drying_time"
-                },
-                {
-                  "type": "tile",
-                  "entity": "button.karen_manual_drying"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.karen_max_suction_power"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_mop_pad_humidity"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_2_mop_pad_humidity"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_1_mop_pad_humidity"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_3_mop_pad_humidity"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_4_mop_pad_humidity"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_5_mop_pad_humidity"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_6_mop_pad_humidity"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_7_mop_pad_humidity"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_mop_wash_level"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_2_order"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_1_order"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_3_order"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_4_order"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_5_order"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_6_order"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_7_order"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_cleaning_route"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_2_cleaning_route"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_1_cleaning_route"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_3_cleaning_route"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_4_cleaning_route"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_5_cleaning_route"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_6_cleaning_route"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_7_cleaning_route"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_selected_map"
-                },
-                {
-                  "type": "tile",
-                  "entity": "button.karen_self_clean"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.karen_self_clean"
-                },
-                {
-                  "type": "tile",
-                  "entity": "number.karen_self_clean_area"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_self_clean_frequency"
-                },
-                {
-                  "type": "tile",
-                  "entity": "number.karen_self_clean_time"
-                },
-                {
-                  "type": "tile",
-                  "entity": "button.karen_shortcut_1"
-                },
-                {
-                  "type": "tile",
-                  "entity": "button.karen_start_auto_empty"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_suction_level"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_2_suction_level"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_1_suction_level"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_3_suction_level"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_4_suction_level"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_5_suction_level"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_6_suction_level"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_room_7_suction_level"
-                },
-                {
-                  "type": "tile",
-                  "entity": "select.karen_water_temperature"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "Vita golvlampa"
-                },
-                {
-                  "type": "tile",
-                  "entity": "light.vita_golvlampa"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
                 {
                   "type": "tile",
                   "entity": "sensor.ockelbo_air_temperature"
@@ -631,8 +282,25 @@
                   "type": "tile",
                   "entity": "sensor.ockelbo_wind_speed"
                 }
-              ],
-              "title": "Ockelbo"
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                }
+              ]
             }
           ],
           "footer": {}

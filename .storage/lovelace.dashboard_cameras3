@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.dashboard_cameras3",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "tile",
+                  "entity": "switch.gardskamera_led"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.gardskamera_motion_detection"
+                },
+                {
+                  "type": "tile",
+                  "entity": "number.gardskamera_pan_degrees"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.gardskamera_pan_left"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.gardskamera_pan_right"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.gardskamera_person_detection"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.gardskamera_tamper_detection"
+                },
+                {
+                  "type": "tile",
+                  "entity": "number.gardskamera_tilt_degrees"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.gardskamera_tilt_down"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.gardskamera_tilt_up"
+                }
+              ],
+              "title": "Gårdskamera"
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "tile",
+                  "entity": "sensor.gardskamera_signal_level"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.gardskamera_signal_strength"
+                }
+              ],
+              "title": "Gårdskamera"
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "tile",
+                  "entity": "camera.gardskamera_live_view",
+                  "show_entity_picture": true
+                }
+              ],
+              "title": "Gårdskamera"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

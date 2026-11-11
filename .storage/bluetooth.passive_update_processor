@@ -2,5 +2,244 @@
   "version": 1,
   "minor_version": 1,
   "key": "bluetooth.passive_update_processor",
-  "data": {}
+  "data": {
+    "01M73T60AHVV7FS3PGVEYGEF8N": {
+      "binary_sensor": {
+        "devices": {
+          "": {
+            "name": "Shelly BLU Button1 9C93",
+            "manufacturer": "Shelly",
+            "model": "BLU Button1"
+          }
+        },
+        "entity_descriptions": {},
+        "entity_names": {},
+        "entity_data": {}
+      },
+      "sensor": {
+        "devices": {
+          "": {
+            "name": "Shelly BLU Button1 9C93",
+            "manufacturer": "Shelly",
+            "model": "BLU Button1"
+          }
+        },
+        "entity_descriptions": {
+          "packet_id___": {
+            "key": "packet_id",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "translation_key": "packet_id",
+            "state_class": "measurement"
+          },
+          "battery___": {
+            "key": "battery_%",
+            "device_class": "battery",
+            "entity_category": "diagnostic",
+            "native_unit_of_measurement": "%",
+            "state_class": "measurement"
+          },
+          "signal_strength___": {
+            "key": "signal_strength_dBm",
+            "device_class": "signal_strength",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "native_unit_of_measurement": "dBm",
+            "state_class": "measurement"
+          }
+        },
+        "entity_names": {},
+        "entity_data": {
+          "packet_id___": 212,
+          "battery___": 82,
+          "signal_strength___": -93
+        }
+      }
+    },
+    "01M73VZN45JS21AH7N3G4RAVJN": {
+      "binary_sensor": {
+        "devices": {
+          "": {
+            "name": "Shelly BLU H&T D8C3",
+            "manufacturer": "Shelly",
+            "model": "BLU H&T"
+          }
+        },
+        "entity_descriptions": {},
+        "entity_names": {},
+        "entity_data": {}
+      },
+      "sensor": {
+        "devices": {
+          "": {
+            "name": "Shelly BLU H&T D8C3",
+            "manufacturer": "Shelly",
+            "model": "BLU H&T"
+          }
+        },
+        "entity_descriptions": {
+          "packet_id___": {
+            "key": "packet_id",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "translation_key": "packet_id",
+            "state_class": "measurement"
+          },
+          "battery___": {
+            "key": "battery_%",
+            "device_class": "battery",
+            "entity_category": "diagnostic",
+            "native_unit_of_measurement": "%",
+            "state_class": "measurement"
+          },
+          "humidity___": {
+            "key": "humidity_%",
+            "device_class": "humidity",
+            "native_unit_of_measurement": "%",
+            "state_class": "measurement"
+          },
+          "temperature___": {
+            "key": "temperature_°C",
+            "device_class": "temperature",
+            "native_unit_of_measurement": "°C",
+            "state_class": "measurement"
+          },
+          "signal_strength___": {
+            "key": "signal_strength_dBm",
+            "device_class": "signal_strength",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "native_unit_of_measurement": "dBm",
+            "state_class": "measurement"
+          }
+        },
+        "entity_names": {},
+        "entity_data": {
+          "packet_id___": 15,
+          "battery___": 100,
+          "humidity___": 84,
+          "temperature___": 12.2,
+          "signal_strength___": -88
+        }
+      }
+    },
+    "01M73STZP7KXR8EJGS7M82HA2J": {
+      "binary_sensor": {
+        "devices": {
+          "": {
+            "name": "SBBT-EUf00b F00B",
+            "model": "BTHome sensor"
+          }
+        },
+        "entity_descriptions": {},
+        "entity_names": {},
+        "entity_data": {}
+      },
+      "sensor": {
+        "devices": {
+          "": {
+            "name": "SBBT-EUf00b F00B",
+            "model": "BTHome sensor"
+          }
+        },
+        "entity_descriptions": {
+          "packet_id___": {
+            "key": "packet_id",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "translation_key": "packet_id",
+            "state_class": "measurement"
+          },
+          "battery___": {
+            "key": "battery_%",
+            "device_class": "battery",
+            "entity_category": "diagnostic",
+            "native_unit_of_measurement": "%",
+            "state_class": "measurement"
+          },
+          "signal_strength___": {
+            "key": "signal_strength_dBm",
+            "device_class": "signal_strength",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "native_unit_of_measurement": "dBm",
+            "state_class": "measurement"
+          }
+        },
+        "entity_names": {},
+        "entity_data": {
+          "packet_id___": 68,
+          "battery___": 100,
+          "signal_strength___": -89
+        }
+      }
+    },
+    "01M73W1CVYMC4JEKC1NSVF3T91": {
+      "binary_sensor": {
+        "devices": {
+          "": {
+            "name": "Shelly BLU H&T 4066",
+            "manufacturer": "Shelly",
+            "model": "BLU H&T"
+          }
+        },
+        "entity_descriptions": {},
+        "entity_names": {},
+        "entity_data": {}
+      },
+      "sensor": {
+        "devices": {
+          "": {
+            "name": "Shelly BLU H&T 4066",
+            "manufacturer": "Shelly",
+            "model": "BLU H&T"
+          }
+        },
+        "entity_descriptions": {
+          "packet_id___": {
+            "key": "packet_id",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "translation_key": "packet_id",
+            "state_class": "measurement"
+          },
+          "battery___": {
+            "key": "battery_%",
+            "device_class": "battery",
+            "entity_category": "diagnostic",
+            "native_unit_of_measurement": "%",
+            "state_class": "measurement"
+          },
+          "humidity___": {
+            "key": "humidity_%",
+            "device_class": "humidity",
+            "native_unit_of_measurement": "%",
+            "state_class": "measurement"
+          },
+          "temperature___": {
+            "key": "temperature_°C",
+            "device_class": "temperature",
+            "native_unit_of_measurement": "°C",
+            "state_class": "measurement"
+          },
+          "signal_strength___": {
+            "key": "signal_strength_dBm",
+            "device_class": "signal_strength",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "native_unit_of_measurement": "dBm",
+            "state_class": "measurement"
+          }
+        },
+        "entity_names": {},
+        "entity_data": {
+          "packet_id___": 242,
+          "battery___": 100,
+          "humidity___": 88,
+          "temperature___": 4.3,
+          "signal_strength___": -86
+        }
+      }
+    }
+  }
 }

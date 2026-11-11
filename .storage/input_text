@@ -10,6 +10,13 @@
         "min": 0,
         "max": 100,
         "mode": "text"
+      },
+      {
+        "id": "flexutrymme_a",
+        "name": "Flexutrymme A",
+        "min": 0,
+        "max": 100,
+        "mode": "text"
       }
     ]
   }
