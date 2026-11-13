@@ -50,9 +50,9 @@
         },
         "entity_names": {},
         "entity_data": {
-          "packet_id___": 212,
-          "battery___": 82,
-          "signal_strength___": -93
+          "packet_id___": 245,
+          "battery___": 6,
+          "signal_strength___": -97
         }
       }
     },
@@ -115,11 +115,11 @@
         },
         "entity_names": {},
         "entity_data": {
-          "packet_id___": 15,
+          "packet_id___": 155,
           "battery___": 100,
-          "humidity___": 84,
-          "temperature___": 12.2,
-          "signal_strength___": -88
+          "humidity___": 82,
+          "temperature___": 11.3,
+          "signal_strength___": -85
         }
       }
     },
@@ -168,9 +168,9 @@
         },
         "entity_names": {},
         "entity_data": {
-          "packet_id___": 68,
+          "packet_id___": 92,
           "battery___": 100,
-          "signal_strength___": -89
+          "signal_strength___": -88
         }
       }
     },
@@ -233,10 +233,10 @@
         },
         "entity_names": {},
         "entity_data": {
-          "packet_id___": 242,
+          "packet_id___": 126,
           "battery___": 100,
-          "humidity___": 88,
-          "temperature___": 4.3,
+          "humidity___": 89,
+          "temperature___": 4.2,
           "signal_strength___": -86
         }
       }
