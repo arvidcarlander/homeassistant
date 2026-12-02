@@ -12,8 +12,75 @@
               "type": "grid",
               "cards": [
                 {
-                  "type": "heading",
-                  "heading": "New section"
+                  "show_state": true,
+                  "show_name": true,
+                  "camera_view": "live",
+                  "fit_mode": "cover",
+                  "type": "picture-entity",
+                  "entity": "camera.gardskamera_live_view",
+                  "camera_image": "camera.gardskamera_live_view",
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": "auto"
+                  }
+                },
+                {
+                  "type": "tile",
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": "auto"
+                  },
+                  "entity": "light.stora_gardslampan",
+                  "show_entity_picture": false,
+                  "hide_state": true,
+                  "vertical": false,
+                  "tap_action": {
+                    "action": "toggle"
+                  },
+                  "features": [
+                    {
+                      "type": "toggle"
+                    }
+                  ],
+                  "features_position": "bottom"
+                },
+                {
+                  "type": "tile",
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": "auto"
+                  },
+                  "entity": "light.stora_tegel",
+                  "show_entity_picture": false,
+                  "hide_state": true,
+                  "vertical": false,
+                  "tap_action": {
+                    "action": "toggle"
+                  },
+                  "features": [
+                    {
+                      "type": "toggle"
+                    }
+                  ],
+                  "features_position": "bottom"
+                }
+              ],
+              "column_span": 1
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "show_state": true,
+                  "show_name": true,
+                  "camera_view": "live",
+                  "fit_mode": "contain",
+                  "type": "picture-entity",
+                  "entity": "camera.fast_farkamera_live_view",
+                  "camera_image": "camera.fast_farkamera_live_view",
+                  "grid_options": {
+                    "columns": "full"
+                  }
                 }
               ]
             },
@@ -21,20 +88,8 @@
               "type": "grid",
               "cards": [
                 {
-                  "type": "tile",
-                  "entity": "switch.gardskamera_led"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.gardskamera_motion_detection"
-                },
-                {
-                  "type": "tile",
-                  "entity": "number.gardskamera_pan_degrees"
-                },
-                {
-                  "type": "tile",
-                  "entity": "button.gardskamera_pan_left"
+                  "type": "heading",
+                  "heading": "Gårdskamera"
                 },
                 {
                   "type": "tile",
@@ -42,15 +97,7 @@
                 },
                 {
                   "type": "tile",
-                  "entity": "switch.gardskamera_person_detection"
-                },
-                {
-                  "type": "tile",
-                  "entity": "switch.gardskamera_tamper_detection"
-                },
-                {
-                  "type": "tile",
-                  "entity": "number.gardskamera_tilt_degrees"
+                  "entity": "button.gardskamera_pan_left"
                 },
                 {
                   "type": "tile",
@@ -59,34 +106,32 @@
                 {
                   "type": "tile",
                   "entity": "button.gardskamera_tilt_up"
-                }
-              ],
-              "title": "Gårdskamera"
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "tile",
-                  "entity": "sensor.gardskamera_signal_level"
                 },
                 {
                   "type": "tile",
-                  "entity": "sensor.gardskamera_signal_strength"
+                  "entity": "number.gardskamera_pan_degrees"
+                },
+                {
+                  "type": "tile",
+                  "entity": "number.gardskamera_tilt_degrees"
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "type": "button",
+                  "entity": "light.stora_utelampor",
+                  "show_state": false
                 }
-              ],
-              "title": "Gårdskamera"
+              ]
             },
             {
               "type": "grid",
               "cards": [
                 {
-                  "type": "tile",
-                  "entity": "camera.gardskamera_live_view",
-                  "show_entity_picture": true
+                  "type": "heading",
+                  "heading": "New section"
                 }
-              ],
-              "title": "Gårdskamera"
+              ]
             }
           ]
         }

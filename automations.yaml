@@ -16,26 +16,6 @@
       title: Nord Pool test
       message: '{{ nordpool_prices }}'
   mode: single
-- id: '1791144058347'
-  alias: Gårdskamera Motion
-  description: ''
-  triggers:
-  - trigger: state
-    entity_id: switch.gardskamera_motion_detection
-    to: 'on'
-  conditions: []
-  actions:
-  - action: switch.turn_off
-    metadata: {}
-    target:
-      entity_id: switch.tegel_kok_tak
-    data: {}
-  - action: light.turn_on
-    metadata: {}
-    target:
-      device_id: 8e0c18fb451fe547495203c7baa6f2c7
-    data: {}
-  mode: single
 - id: '1792570624422'
   alias: Toggle Karen
   description: ''
@@ -64,22 +44,6 @@
       - action: vacuum.start
         target:
           entity_id: vacuum.karen
-  mode: single
-- id: '1792798905175'
-  alias: Show camera on arvidsphone
-  description: ''
-  triggers:
-  - trigger: state
-    entity_id: switch.gardskamera_motion_detection
-    to: 'on'
-  conditions: []
-  actions:
-  - action: notify.mobile_app_arvidsphone
-    metadata: {}
-    data:
-      message: kiosk_show_camera
-      data:
-        entity_id: camera.gardskamera_live_view
   mode: single
 - id: '1792799514858'
   alias: Hide camera on arvidsphone
@@ -150,22 +114,6 @@
     data:
       message: kiosk_show_screensaver
   mode: single
-- id: '1792800630835'
-  alias: arvidsphoneold show camera
-  description: ''
-  triggers:
-  - trigger: state
-    entity_id: switch.gardskamera_motion_detection
-    to: 'on'
-  conditions: []
-  actions:
-  - action: notify.mobile_app_arvidsphoneold
-    metadata: {}
-    data:
-      message: kiosk_show_camera
-      data:
-        entity_id: camera.gardskamera_live_view
-  mode: single
 - id: '1793027802684'
   alias: arbetsdag ringer
   description: ''
@@ -189,7 +137,7 @@
   alias: Update temperature age
   triggers:
   - trigger: time_pattern
-    seconds: /1
+    seconds: /10
   actions:
   - action: input_number.set_value
     target:

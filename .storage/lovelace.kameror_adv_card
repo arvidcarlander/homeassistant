@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.kameror_adv_card",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "custom:advanced-camera-card",
+                  "cameras": [
+                    {
+                      "camera_entity": "camera.gardskamera_live_view"
+                    },
+                    {
+                      "camera_entity": "camera.fast_farkamera_live_view",
+                      "live_provider": "auto"
+                    }
+                  ],
+                  "view": {
+                    "default": "live"
+                  },
+                  "editor": {
+                    "mode": "full"
+                  },
+                  "grid_options": {
+                    "columns": "full"
+                  },
+                  "dimensions": {
+                    "aspect_ratio_mode": "unconstrained"
+                  },
+                  "live": {
+                    "controls": {
+                      "thumbnails": {
+                        "show_timeline_control": false
+                      },
+                      "timeline": {
+                        "mode": "below"
+                      },
+                      "ptz": {
+                        "type": "gestures",
+                        "orientation": "vertical",
+                        "hide_type": false
+                      }
+                    },
+                    "display": {
+                      "mode": "grid"
+                    }
+                  },
+                  "menu": {
+                    "buttons": {
+                      "ptz_controls": {
+                        "enabled": true,
+                        "permanent": true
+                      },
+                      "set_review": {
+                        "permanent": false
+                      },
+                      "ptz_home": {
+                        "enabled": true
+                      }
+                    },
+                    "style": "hover"
+                  }
+                }
+              ],
+              "column_span": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

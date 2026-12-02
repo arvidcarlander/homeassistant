@@ -16,7 +16,7 @@
       },
       {
         "id": "374dc3d035344589a45c39d2ec4ef0e9",
-        "url": "/hacsfiles/button-card/button-card.js?hacstag=146194325701",
+        "url": "/hacsfiles/button-card/button-card.js?hacstag=146194325711",
         "type": "module"
       },
       {
@@ -31,7 +31,7 @@
       },
       {
         "id": "7e0ec2b5d095450ba20da751915d88db",
-        "url": "/hacsfiles/ha-dockhand-cards/ha-dockhand-cards.js?hacstag=1298830892151",
+        "url": "/hacsfiles/ha-dockhand-cards/ha-dockhand-cards.js?hacstag=1298830892210",
         "type": "module"
       },
       {
@@ -41,12 +41,12 @@
       },
       {
         "id": "b66797f4bd244863bb8f32544fd6ce91",
-        "url": "/hacsfiles/ha-wall-clock-card/wall-clock-card.js?hacstag=10141155223180",
+        "url": "/hacsfiles/ha-wall-clock-card/wall-clock-card.js?hacstag=10141155223182",
         "type": "module"
       },
       {
         "id": "04cfc9ccf9e04eaa894b6487d686598c",
-        "url": "/hacsfiles/lovelace-mushroom/mushroom.js?hacstag=444350375523",
+        "url": "/hacsfiles/lovelace-mushroom/mushroom.js?hacstag=444350375530",
         "type": "module"
       },
       {
@@ -66,17 +66,17 @@
       },
       {
         "id": "602f90e3b44443e7a24260ea44dd0c7c",
-        "url": "/hacsfiles/lovelace-entity-progress-card/entity-progress-card.js?hacstag=908868522163",
+        "url": "/hacsfiles/lovelace-entity-progress-card/entity-progress-card.js?hacstag=908868522164",
         "type": "module"
       },
       {
         "id": "48f6326c3c1442a787f0ca926ab74cf7",
-        "url": "/hacsfiles/sensor-bar-card-plus/sensor-bar-card-plus.js?hacstag=11830276781100",
+        "url": "/hacsfiles/sensor-bar-card-plus/sensor-bar-card-plus.js?hacstag=11830276781111",
         "type": "module"
       },
       {
         "id": "6e5dcb6d2e154b2e88fdbb730b58b990",
-        "url": "/alarm_clocks/alarm-clocks-card.js?v=3.0.0",
+        "url": "/alarm_clocks/alarm-clocks-card.js?v=3.1.0",
         "type": "module"
       },
       {
@@ -86,17 +86,17 @@
       },
       {
         "id": "03695768fb3141278dcac10906628d3f",
-        "url": "/hacsfiles/weather-station-flex-card/weather-station-flex-card.js?hacstag=142483592889426",
+        "url": "/hacsfiles/weather-station-flex-card/weather-station-flex-card.js?hacstag=142483592806955",
         "type": "module"
       },
       {
         "id": "108b0d64a5494de3afaf17ed27059437",
-        "url": "/hacsfiles/kiosk-mode/kiosk-mode.js?hacstag=4973191281500",
+        "url": "/hacsfiles/kiosk-mode/kiosk-mode.js?hacstag=4973191281600",
         "type": "module"
       },
       {
         "id": "9dff1530c4094a0a9a2e6900345dd4f4",
-        "url": "/houseplan_files/houseplan-card.js?v=1.85.1&b=7ad2b499",
+        "url": "/houseplan_files/houseplan-card.js?v=2.0.0&b=e50bfb84",
         "type": "module"
       },
       {
@@ -110,8 +110,18 @@
         "type": "module"
       },
       {
-        "id": "35f77adad1b44cdc92acafebb174f1cb",
+        "id": "45333a457929485da31140c9f057c7b3",
         "url": "/hacsfiles/advanced-camera-card/advanced-camera-card.js?hacstag=394082552820",
+        "type": "module"
+      },
+      {
+        "id": "0b6187d2129f471d967bdb54f9eca87e",
+        "url": "/hacsfiles/lovelace-windrose-card/windrose-card.js?hacstag=591270696281",
+        "type": "module"
+      },
+      {
+        "id": "4ce4b3cf31f747a49f77591274c06536",
+        "url": "/hacsfiles/lovelace-windy-card/windy-card.js?hacstag=11612358781170",
         "type": "module"
       }
     ]

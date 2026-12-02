@@ -19,29 +19,6 @@
                   "type": "entities",
                   "entities": [
                     "vacuum.karen",
-                    "sensor.karen_auto_empty_status",
-                    "sensor.karen_battery_level",
-                    "binary_sensor.karen_charging_state",
-                    "sensor.karen_charging_status",
-                    "sensor.karen_cleaned_area",
-                    "sensor.karen_cleaning_time",
-                    "camera.karen_map"
-                  ],
-                  "show_entity_picture": "true -  sensor.karen_current_room -  sensor.karen_drying_left -  sensor.karen_drying_progress -  sensor.karen_dust_collection -  sensor.karen_error -  sensor.karen_low_water_warning -  sensor.karen_mapping_time -  sensor.karen_mop_pad -  sensor.karen_relocation_status -  sensor.karen_self_wash_base_status -  sensor.karen_state -  sensor.karen_status -  sensor.karen_task_status"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "New section"
-                },
-                {
-                  "type": "entities",
-                  "entities": [
-                    "vacuum.karen",
                     "button.karen_backup_saved_map",
                     "button.karen_base_station_cleaning",
                     "button.karen_base_station_self_repair",
@@ -74,6 +51,24 @@
                     "sensor.karen_wheel_dirty_left",
                     "sensor.karen_wheel_dirty_time_left"
                   ]
+                },
+                {
+                  "type": "entities",
+                  "entities": [
+                    "vacuum.karen",
+                    "sensor.karen_auto_empty_status",
+                    "sensor.karen_battery_level",
+                    "binary_sensor.karen_charging_state",
+                    "sensor.karen_charging_status",
+                    "sensor.karen_cleaned_area",
+                    "sensor.karen_cleaning_time",
+                    "camera.karen_map"
+                  ],
+                  "show_entity_picture": "true -  sensor.karen_current_room -  sensor.karen_drying_left -  sensor.karen_drying_progress -  sensor.karen_dust_collection -  sensor.karen_error -  sensor.karen_low_water_warning -  sensor.karen_mapping_time -  sensor.karen_mop_pad -  sensor.karen_relocation_status -  sensor.karen_self_wash_base_status -  sensor.karen_state -  sensor.karen_status -  sensor.karen_task_status"
+                },
+                {
+                  "type": "tile",
+                  "entity": "input_button.button_pause_karem"
                 }
               ]
             },

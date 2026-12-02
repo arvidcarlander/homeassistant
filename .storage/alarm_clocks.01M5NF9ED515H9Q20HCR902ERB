@@ -8,6 +8,7 @@
     "snooze_until": null,
     "post_due_at": null,
     "pre_until": null,
-    "post_active": false
+    "post_active": false,
+    "sound_restore_volume": null
   }
 }

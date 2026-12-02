@@ -14,6 +14,31 @@
                 {
                   "type": "heading",
                   "heading": "New section"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.arvidsphone_audio_output"
+                },
+                {
+                  "type": "tile",
+                  "entity": "conversation.home_assistant"
+                },
+                {
+                  "type": "media-control",
+                  "entity": "media_player.living_room_living_room"
+                },
+                {
+                  "type": "iframe",
+                  "url": "/home-intercom",
+                  "aspect_ratio": "50%"
+                },
+                {
+                  "type": "tile",
+                  "entity": "tts.google_translate_en_com"
+                },
+                {
+                  "type": "tile",
+                  "entity": "tts.google_translate_en_com"
                 }
               ]
             }

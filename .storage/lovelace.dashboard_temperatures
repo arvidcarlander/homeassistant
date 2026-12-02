@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.dashboard_temperatures",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Combined",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "statistics-graph",
+                  "entities": [
+                    {
+                      "entity": "sensor.ladugarden_shelly_blu_h_t_4066_t_h_kyckling_temperature",
+                      "name": "Kyckling",
+                      "color": "pink"
+                    },
+                    {
+                      "entity": "sensor.ladugarden_shelly_blu_h_t_d8c3_t_h_stora_hons_temperature",
+                      "name": "Stora höns"
+                    },
+                    "sensor.tasmota_ute",
+                    "sensor.ockelbo_air_temperature",
+                    "sensor.ockelbo_road_temperature"
+                  ],
+                  "days_to_show": 1,
+                  "period": "5minute",
+                  "chart_type": "line",
+                  "stat_types": [
+                    "min"
+                  ],
+                  "hide_legend": false,
+                  "expand_legend": false,
+                  "logarithmic_scale": false,
+                  "min_y_axis": -2,
+                  "max_y_axis": 20,
+                  "fit_y_data": true
+                },
+                {
+                  "type": "custom:auto-entities",
+                  "card": {
+                    "type": "entities",
+                    "title": null,
+                    "show_header_toggle": false
+                  },
+                  "filter": {
+                    "template": "{{ label_entities('temp') | select('match', 'sensor\\.') | list }}\n"
+                  }
+                },
+                {
+                  "type": "statistics-graph",
+                  "entities": [
+                    "sensor.tasmota_ds18b20_1_temperature_2",
+                    {
+                      "entity": "sensor.shellyplusuni_a0dd6c4b7068_stafrys_temperature",
+                      "name": "Ståfrys",
+                      "color": "indigo"
+                    },
+                    {
+                      "entity": "sensor.lillafrysen_lilla_frysen_temperature",
+                      "name": "Lilla frysen",
+                      "color": "red"
+                    },
+                    {
+                      "entity": "sensor.stora_frysen_stora_frysen_temperature",
+                      "name": "Stora frysen",
+                      "color": "deep-purple"
+                    },
+                    {
+                      "entity": "sensor.tasmota_ds18b20_temperature",
+                      "name": "Stora frysen",
+                      "color": "deep-purple"
+                    },
+                    {
+                      "entity": "sensor.butiksfrysen",
+                      "color": "green"
+                    },
+                    {
+                      "entity": "sensor.stora_frysen",
+                      "color": "deep-purple"
+                    }
+                  ],
+                  "days_to_show": 1,
+                  "period": "5minute",
+                  "chart_type": "line",
+                  "stat_types": [
+                    "mean"
+                  ]
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.stora_frysen"
+                },
+                {
+                  "type": "custom:auto-entities",
+                  "card": {
+                    "type": "entities",
+                    "title": null,
+                    "show_header_toggle": false
+                  },
+                  "filter": {
+                    "template": "{{ label_entities('freezer') | select('match', 'sensor\\.') | list }}\n"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "custom:weather-station-flex-card",
+                  "entity": "weather.forecast_home",
+                  "metric_sources": {
+                    "sources": [
+                      {
+                        "ref": "weather.forecast_home"
+                      }
+                    ]
+                  },
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": "auto"
+                  },
+                  "panels": [
+                    {
+                      "type": "hero",
+                      "span": 8,
+                      "show": false
+                    },
+                    {
+                      "type": "bulletin",
+                      "show": false
+                    },
+                    {
+                      "type": "sky_tracker",
+                      "span": 12,
+                      "rows": 0,
+                      "show": false
+                    },
+                    {
+                      "type": "heading",
+                      "title": "Local measurements",
+                      "show_status": true,
+                      "show_bar": true,
+                      "show": false
+                    },
+                    {
+                      "type": "wind"
+                    },
+                    {
+                      "type": "metric",
+                      "metric": "temperature",
+                      "show": false
+                    },
+                    {
+                      "type": "metric",
+                      "metric": "rain_today",
+                      "show": false
+                    },
+                    {
+                      "type": "metric",
+                      "metric": "humidity",
+                      "show": false
+                    },
+                    {
+                      "type": "metric",
+                      "metric": "uv_index",
+                      "show": false
+                    },
+                    {
+                      "type": "metric",
+                      "metric": "solar_radiation",
+                      "show": false
+                    },
+                    {
+                      "type": "metric",
+                      "metric": "pressure",
+                      "show": false
+                    },
+                    {
+                      "type": "hourly",
+                      "show": false
+                    },
+                    {
+                      "type": "day",
+                      "show": false
+                    },
+                    {
+                      "type": "daily",
+                      "show": false
+                    },
+                    {
+                      "type": "temp_humidity",
+                      "show": false
+                    },
+                    {
+                      "type": "uv_solar",
+                      "show": false
+                    },
+                    {
+                      "type": "moon",
+                      "show": false
+                    },
+                    {
+                      "type": "astronomy",
+                      "show": false
+                    },
+                    {
+                      "type": "health",
+                      "show": false
+                    },
+                    {
+                      "type": "pollen",
+                      "show": false
+                    },
+                    {
+                      "type": "air_quality",
+                      "show": false
+                    },
+                    {
+                      "type": "rainviewer",
+                      "display": "popup",
+                      "show": false
+                    },
+                    {
+                      "type": "windy_map",
+                      "display": "popup",
+                      "show": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

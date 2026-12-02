@@ -30,17 +30,6 @@
                       }
                     },
                     {
-                      "entity": "cover.ute_vattenkran",
-                      "name": "Kran",
-                      "show_state": true,
-                      "hold_action": {
-                        "action": "toggle"
-                      },
-                      "double_tap_action": {
-                        "action": "toggle"
-                      }
-                    },
-                    {
                       "entity": "light.vinterhagen_el",
                       "name": "El vh",
                       "color": "green",
@@ -49,9 +38,6 @@
                       },
                       "double_tap_action": {
                         "action": "toggle"
-                      },
-                      "card_mod": {
-                        "style": ":host {\n  --state-icon-color: red;\n}\n"
                       }
                     },
                     {

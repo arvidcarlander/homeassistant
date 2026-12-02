@@ -1,0 +1,716 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.dashboard_fullscreen",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "markdown",
+                  "content": "\n**U** {{ states('sensor.ockelbo_air_temperature') | round(0)}}&nbsp;&nbsp;**V** {{ states('sensor.ockelbo_road_temperature') | round(0)}}&nbsp;&nbsp;**Vi** {{ states('sensor.ockelbo_wind_speed') | round(0)}}/{{\n  states('sensor.ockelbo_wind_direction_cardinal') }}&nbsp; **R** {{\n  states('sensor.ockelbo_precipitation_intensity') |round(0)}}&nbsp; **N** {{\n  '-' if states('sensor.ockelbo_precipitation_intensity') | float(0) == 0 else\n  states('sensor.ockelbo_precipitation_type')~'/'~states('sensor.ockelbo_water_equivalent_depth_on_road')\n  }} &nbsp;**V** {{ '∞' if states('sensor.ockelbo_visible_distance') | float(0)\n  > 100 else (states('sensor.ockelbo_visible_distance') | float(0) | round(0) |\n  int ~ ' m') }}&nbsp;**SP** {{ (states('sensor.nord_pool_se2_current_price')|float(0)*100) |int }}&nbsp;\n\n"
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "show_state": false,
+                  "type": "glance",
+                  "entities": [
+                    {
+                      "entity": "light.vinterhagen_el",
+                      "name": "El vh",
+                      "color": "green",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "double_tap_action": {
+                        "action": "toggle"
+                      },
+                      "card_mod": {
+                        "style": ":host {\n  --state-icon-color: red;\n}\n"
+                      }
+                    },
+                    {
+                      "entity": "light.sovrumslampa",
+                      "name": "Sov",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "double_tap_action": {
+                        "action": "toggle"
+                      }
+                    },
+                    {
+                      "entity": "light.tegel_kok_tak",
+                      "name": "T kök",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "double_tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:egg"
+                    },
+                    {
+                      "entity": "light.arvids_kontor_arvids_kontorslampa",
+                      "icon": "mdi:chair-rolling"
+                    }
+                  ],
+                  "grid_options": {
+                    "rows": "auto",
+                    "columns": 12
+                  },
+                  "columns": 4,
+                  "card_mod": {
+                    "style": "ha-card {\n  padding: 0px !important;\n}\n.entities {\n  padding: 0 !important;\n}\nstate-badge {\n  --mdc-icon-size: 20px;\n  margin: 0 !important;\n}\ndiv.entity {\n  padding: 0 !important;\n  margin: 0 !important;\n}\n"
+                  }
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "show_state": false,
+                  "type": "glance",
+                  "entities": [
+                    {
+                      "entity": "light.all",
+                      "hold_action": {
+                        "action": "more-info"
+                      },
+                      "name": "Alla",
+                      "double_tap_action": {
+                        "action": "toggle"
+                      }
+                    },
+                    {
+                      "entity": "light.stora_utelampor",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "name": "Stora",
+                      "double_tap_action": {
+                        "action": "toggle"
+                      }
+                    },
+                    {
+                      "entity": "light.vita_lampor",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "name": "Vita",
+                      "double_tap_action": {
+                        "action": "toggle"
+                      },
+                      "icon": "mdi:home-lightbulb"
+                    },
+                    {
+                      "entity": "light.tegel",
+                      "icon": "mdi:wall",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "double_tap_action": {
+                        "action": "toggle"
+                      }
+                    },
+                    {
+                      "entity": "light.ladugard_korr_och_loft",
+                      "name": "Loft",
+                      "show_state": false,
+                      "icon": "mdi:barn",
+                      "double_tap_action": {
+                        "action": "toggle"
+                      },
+                      "hold_action": {
+                        "action": "toggle"
+                      }
+                    }
+                  ],
+                  "card_mod": {
+                    "style": "ha-card {\n  padding: 0px !important;\n}\n.entities {\n  padding: 0 !important;\n}\nstate-badge {\n  --mdc-icon-size: 20px;\n  margin: 0 !important;\n}\ndiv.entity {\n  padding: 0 !important;\n  margin: 0 !important;\n}\n"
+                  },
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": "auto"
+                  }
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "type": "button",
+                  "name": "Starta om Home Assistant",
+                  "icon": "mdi:restart",
+                  "tap_action": {
+                    "action": "call-service",
+                    "service": "homeassistant.restart"
+                  },
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  },
+                  "icon_height": "40px"
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "type": "button",
+                  "name": "Testlampa för popup",
+                  "icon": "mdi:test-tube",
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  },
+                  "icon_height": "40px",
+                  "entity": "switch.tegel_kok_tak",
+                  "hold_action": {
+                    "action": "toggle"
+                  },
+                  "double_tap_action": {
+                    "action": "toggle"
+                  }
+                },
+                {
+                  "type": "custom:mushroom-media-player-card",
+                  "entity": "media_player.living_room_living_room",
+                  "use_media_info": false,
+                  "show_volume_level": false,
+                  "volume_controls": [
+                    "volume_set",
+                    "volume_mute"
+                  ],
+                  "media_controls": [
+                    "play_pause_stop",
+                    "next",
+                    "previous",
+                    "on_off"
+                  ],
+                  "collapsible_controls": true,
+                  "primary_info": "none",
+                  "secondary_info": "none",
+                  "icon_type": "none",
+                  "grid_options": {
+                    "columns": 4,
+                    "rows": 1
+                  },
+                  "layout": "vertical",
+                  "double_tap_action": {
+                    "action": "more-info"
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  }
+                },
+                {
+                  "type": "button",
+                  "name": "Kiosk mode",
+                  "icon": "mdi:fullscreen",
+                  "show_name": false,
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  },
+                  "icon_height": "40px",
+                  "tap_action": {
+                    "action": "javascript",
+                    "javascript": "[[[\n  const url = new URL(window.location.href);\n  url.searchParams.set('kiosk', '');\n  window.location.href = url.toString();\n]]]\n"
+                  }
+                },
+                {
+                  "show_name": false,
+                  "show_icon": true,
+                  "type": "button",
+                  "name": "Mys",
+                  "icon": "mdi:sofa-outline",
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  },
+                  "icon_height": "40px",
+                  "entity": "scene.mys",
+                  "double_tap_action": {
+                    "action": "toggle"
+                  },
+                  "hold_action": {
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.mys"
+                    }
+                  }
+                },
+                {
+                  "type": "clock",
+                  "clock_style": "analog",
+                  "show_seconds": true,
+                  "no_background": false,
+                  "border": false,
+                  "ticks": "hour",
+                  "face_style": "markers",
+                  "date_format": [
+                    "year-numeric",
+                    "separator-dash",
+                    "month-2-digit",
+                    "separator-dash",
+                    "day-2-digit"
+                  ],
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": "auto"
+                  },
+                  "clock_size": "medium",
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_boolean.clock_large",
+                      "state": "on"
+                    }
+                  ],
+                  "seconds_motion": "continuous",
+                  "card_mod": {
+                    "style": {
+                      "hui-clock-card-analog": {
+                        "$": ".tick .line {\n  background: red !important;\n}\n\n{% if is_state('switch.tegel_kok_tak', 'off')\n   or is_state('light.vinterhagen_el', 'off') %}\n.tick .line {\n  background: red !important;\n  animation: blink-red 1s linear infinite !important;\n}\n{% else %}\n.tick .line {\n  animation: none !important;\n  opacity: 1;\n}\n{% endif %}\n\n@keyframes blink-red {\n  0%, 100% { opacity: 1; }\n  50% { opacity: 0.1; }\n}\n\n.hand.hour {\n  background: blue !important;\n  width: 5px !important;\n}\n\n.hand.minute {\n  background: blue !important;\n  width: 5px !important;\n}\n"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "statistics-graph",
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": 3
+                  },
+                  "entities": [
+                    "sensor.tasmota_ds18b20_1_temperature_2",
+                    {
+                      "entity": "sensor.shellyplusuni_a0dd6c4b7068_stafrys_temperature",
+                      "name": "Ståfrys",
+                      "color": "indigo"
+                    },
+                    {
+                      "entity": "sensor.lillafrysen_lilla_frysen_temperature",
+                      "name": "Lilla frysen",
+                      "color": "red"
+                    },
+                    {
+                      "entity": "sensor.stora_frysen_stora_frysen_temperature",
+                      "name": "Stora frysen",
+                      "color": "deep-purple"
+                    },
+                    {
+                      "entity": "sensor.tasmota_ds18b20_temperature",
+                      "name": "Stora frysen",
+                      "color": "deep-purple"
+                    },
+                    {
+                      "entity": "sensor.butiksfrysen",
+                      "color": "green"
+                    },
+                    {
+                      "entity": "sensor.stora_frysen",
+                      "color": "deep-purple"
+                    }
+                  ],
+                  "days_to_show": 1,
+                  "period": "hour",
+                  "chart_type": "line",
+                  "stat_types": [
+                    "mean"
+                  ],
+                  "hide_legend": true,
+                  "expand_legend": false,
+                  "energy_date_selection": false
+                },
+                {
+                  "type": "statistics-graph",
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": 3
+                  },
+                  "entities": [
+                    {
+                      "entity": "sensor.ladugarden_shelly_blu_h_t_4066_t_h_kyckling_temperature",
+                      "name": "Kyckling",
+                      "color": "pink"
+                    },
+                    {
+                      "entity": "sensor.ladugarden_shelly_blu_h_t_d8c3_t_h_stora_hons_temperature",
+                      "name": "Stora höns"
+                    },
+                    "sensor.tasmota_ute",
+                    "sensor.ockelbo_air_temperature",
+                    "sensor.ockelbo_road_temperature"
+                  ],
+                  "days_to_show": 1,
+                  "period": "5minute",
+                  "chart_type": "line",
+                  "stat_types": [
+                    "min",
+                    "mean"
+                  ],
+                  "hide_legend": true,
+                  "expand_legend": false,
+                  "logarithmic_scale": false,
+                  "min_y_axis": -2,
+                  "max_y_axis": 20,
+                  "fit_y_data": true
+                }
+              ],
+              "column_span": 1
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "show_state": false,
+                  "show_name": false,
+                  "camera_view": "auto",
+                  "fit_mode": "cover",
+                  "type": "picture-entity",
+                  "entity": "camera.karen_map",
+                  "camera_image": "camera.karen_map",
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": 7
+                  }
+                },
+                {
+                  "type": "tile",
+                  "grid_options": {
+                    "columns": 3,
+                    "rows": 1
+                  },
+                  "entity": "vacuum.karen",
+                  "name": " ",
+                  "hide_state": false,
+                  "vertical": false,
+                  "features": [
+                    {
+                      "type": "vacuum-commands"
+                    }
+                  ],
+                  "features_position": "inline"
+                },
+                {
+                  "type": "button",
+                  "show_icon": false,
+                  "entity": "button.karen_shortcut_1",
+                  "name": "Hall",
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  }
+                },
+                {
+                  "type": "button",
+                  "show_name": false,
+                  "entity": "button.karen_reload_shortcuts",
+                  "name": "Hall",
+                  "grid_options": {
+                    "columns": 2,
+                    "rows": 1
+                  }
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "location",
+                  "locations": [
+                    "not_home"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "custom:houseplan-card",
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": 7
+                  },
+                  "rotation": 0,
+                  "kiosk": true,
+                  "icon_size": 5,
+                  "live_states": true,
+                  "fit": "house",
+                  "view": "iso",
+                  "plan_rotation": 315
+                }
+              ],
+              "column_span": 1
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "PÅ (normalt avstängda)",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "custom:auto-entities",
+                  "show_empty": false,
+                  "filter": {
+                    "include": [
+                      {
+                        "options": {},
+                        "label": "warn_if_on",
+                        "state": "/^(on|open|opening|closing)$/"
+                      }
+                    ]
+                  },
+                  "card": {
+                    "type": "entities",
+                    "card_mod": {
+                      "style": {
+                        "hui-generic-entity-row": {
+                          "$": {
+                            "state-badge": {
+                              "$": "ha-icon { color: yellow !important; }"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "heading",
+                  "heading": "Tända lampor",
+                  "heading_style": "title"
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "state",
+                  "entity": "input_text.flexutrymme_a",
+                  "state": "Lampor"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "custom:windrose-card",
+                  "title": "Wind direction",
+                  "data_period": {
+                    "period_back": "-12h"
+                  },
+                  "rose_config": {
+                    "windrose_draw_north_offset": 0,
+                    "center_calm_percentage": true
+                  },
+                  "refresh_interval": 300,
+                  "windspeed_bar_location": "right",
+                  "wind_direction_entity": {
+                    "entity": "sensor.ockelbo_wind_direction",
+                    "use_statistics": true,
+                    "direction_compensation": 0
+                  },
+                  "windspeed_entities": [
+                    {
+                      "entity": "sensor.ockelbo_wind_speed",
+                      "name": "Wind speed",
+                      "speed_unit": "mps",
+                      "use_statistics": false,
+                      "windspeed_bar_full": true,
+                      "output_speed_unit": "mps",
+                      "speed_range_beaufort": false,
+                      "current_speed_arrow": true
+                    }
+                  ],
+                  "buttons_config": {
+                    "location": "bottom",
+                    "buttons": [
+                      {
+                        "type": "period_selector",
+                        "button_text": "Today",
+                        "preset_period": "today"
+                      },
+                      {
+                        "type": "period_selector",
+                        "button_text": "Last 7 days",
+                        "preset_period": "last_7_days"
+                      },
+                      {
+                        "type": "period_selector",
+                        "button_text": "Last 30 days",
+                        "preset_period": "last_30_days",
+                        "use_analytics": true,
+                        "analytics_period": "hour"
+                      }
+                    ]
+                  },
+                  "direction_labels": {
+                    "cardinal_direction_letters": "NESW"
+                  },
+                  "current_direction": {
+                    "show_arrow": true
+                  },
+                  "matching_strategy": {
+                    "name": "direction-first"
+                  },
+                  "corner_info": {
+                    "top_left": {
+                      "label": "Wind direction",
+                      "unit": " °",
+                      "entity": "sensor.ockelbo_wind_direction"
+                    },
+                    "top_right": {
+                      "label": "Wind speed",
+                      "unit": " m/s",
+                      "entity": "sensor.ockelbo_wind_speed"
+                    }
+                  },
+                  "text_blocks": {
+                    "top": {
+                      "text": "      <table>\n          <tr>\n              <td>Period:</td><td>${start-date}, ${start-time} - ${end-date}, ${end-time}</td>\n          </tr>\n      </table>"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "custom:windy-card",
+                  "aspect_ratio": "16:9",
+                  "location": "zone.home",
+                  "show_marker": true,
+                  "show_spot": false,
+                  "allow_geolocation": true,
+                  "grid_options": {
+                    "rows": "auto",
+                    "columns": "full"
+                  },
+                  "show_pressure": true,
+                  "hide_message": true
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "custom:apexcharts-card",
+                  "show": {
+                    "last_updated": true
+                  },
+                  "header": {
+                    "show": false,
+                    "show_states": false,
+                    "colorize_states": true
+                  },
+                  "now": {
+                    "show": false,
+                    "color": "black"
+                  },
+                  "all_series_config": {
+                    "type": "area",
+                    "stroke_width": 1,
+                    "curve": "smooth",
+                    "opacity": 0.09,
+                    "show": {
+                      "legend_value": false,
+                      "extremas": true
+                    }
+                  },
+                  "grid_options": {
+                    "columns": 12,
+                    "header": null,
+                    "show": true,
+                    "title": "Nord Pool SE2 - Today and Tomorrow"
+                  },
+                  "graph_span": "48h",
+                  "span": {
+                    "start": "day"
+                  },
+                  "series": [
+                    {
+                      "entity": "sensor.nord_pool_se2_tomorrow",
+                      "name": "Today",
+                      "color": "magenta",
+                      "extend_to": false,
+                      "data_generator": "const now = Date.now();\nreturn entity.attributes.today_prices\n  .map(p => [\n    new Date(p.start).getTime(),\n    p.price / 1000\n  ]);\n"
+                    },
+                    {
+                      "entity": "sensor.nord_pool_se2_tomorrow",
+                      "name": "Tomorrow",
+                      "color": "orange",
+                      "data_generator": "const now = Date.now();\nreturn entity.attributes.prices \n  .map(p => [\n    new Date(p.start).getTime(),\n    p.price / 1000\n  ]);\n"
+                    }
+                  ],
+                  "apex_config": {
+                    "legend": {
+                      "show": false
+                    },
+                    "xaxis": {
+                      "type": "datetime",
+                      "tickAmount": 8,
+                      "labels": {
+                        "datetimeUTC": false,
+                        "formatter": "EVAL:function(value, timestamp) {\n  const d = new Date(timestamp);\n  return d.toLocaleTimeString([], {\n    hour: '2-digit',\n  \n    hour12: false\n  });\n}\n"
+                      }
+                    },
+                    "grid": {
+                      "strokeDashArray": 0,
+                      "borderColor": "#888",
+                      "xaxis": {
+                        "lines": {
+                          "show": true
+                        }
+                      }
+                    },
+                    "annotations": {
+                      "xaxis": [
+                        {
+                          "x": "EVAL:Date.now()",
+                          "borderColor": "blue",
+                          "strokeDashArray": 0,
+                          "borderWidth": 2
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "footer": {
+            "card": {
+              "type": "custom:auto-entities",
+              "show_empty": false,
+              "filter": {
+                "include": [
+                  {
+                    "options": {},
+                    "label": "warn_when_off",
+                    "state": "/^(off|closed)$/"
+                  }
+                ]
+              },
+              "card": {
+                "type": "entities",
+                "card_mod": {
+                  "style": "ha-card {\n  border: 4px solid red;\n}\n"
+                }
+              },
+              "grid_options": {
+                "columns": 9,
+                "rows": "auto"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

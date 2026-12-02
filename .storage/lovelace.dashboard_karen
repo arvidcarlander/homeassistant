@@ -111,6 +111,28 @@
                   "min_y_axis": 0,
                   "max_y_axis": 300,
                   "fit_y_data": true
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.karen_start_auto_empty",
+                  "name": "Töm damm",
+                  "vertical": false,
+                  "features_position": "bottom"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.karen_self_clean",
+                  "name": "Tvätta mopp",
+                  "vertical": false,
+                  "features_position": "bottom"
+                },
+                {
+                  "type": "tile",
+                  "entity": "button.karen_manual_drying",
+                  "name": "Torka mopp",
+                  "hide_state": false,
+                  "vertical": false,
+                  "features_position": "bottom"
                 }
               ]
             }

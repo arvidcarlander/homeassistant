@@ -17,7 +17,12 @@
         "cost_adjustment_day": 0.0
       }
     ],
-    "device_consumption": [],
+    "device_consumption": [
+      {
+        "stat_consumption": "sensor.stora_hons_varme_energy",
+        "stat_rate": "sensor.stora_hons_varme_power"
+      }
+    ],
     "device_consumption_water": []
   }
 }

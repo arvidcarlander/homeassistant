@@ -8,9 +8,10 @@
       "default_panel": "dashboard-mobil",
       "showEntityIdPicker": true,
       "dashboard_favorite_card_types": [
-        "custom:auto-entities",
         "custom:houseplan-space-card",
-        "custom:houseplan-card"
+        "custom:houseplan-card",
+        "custom:mushroom-chips-card",
+        "custom:switch-and-timer-bar-card"
       ]
     },
     "theme": {
@@ -28,15 +29,18 @@
     "sidebar": {
       "panelOrder": [
         "dashboard-mobil",
+        "mobil-2",
+        "dashboard-weather",
+        "dashboard-temperatures",
+        "dashboard-thermostats",
         "liten-kiosk",
-        "alarm-clock",
-        "arvids-dashboard",
         "energy",
         "houseplan",
         "home-plan",
         "dashboard-karen",
-        "dashboard-thermostats",
-        "dashboard-weather",
+        "dashboard-cameras3",
+        "alarm-clock",
+        "arvids-dashboard",
         "hacs",
         "history",
         "dashboard-auto",
@@ -46,7 +50,10 @@
         "maintenance",
         "media-browser",
         "todo",
-        "karen-default"
+        "karen-default",
+        "dashboard-ptt",
+        "kameror-adv-card",
+        "dashboard-weather-2"
       ],
       "hiddenPanels": []
     }

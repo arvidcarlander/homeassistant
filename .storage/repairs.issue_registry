@@ -129,6 +129,55 @@
         "domain": "hacs",
         "is_persistent": false,
         "issue_id": "restart_required_1290210112_tags/v1.85.1"
+      },
+      {
+        "created": "2026-11-15T20:22:34.811070+00:00",
+        "dismissed_version": null,
+        "domain": "vacuum",
+        "is_persistent": false,
+        "issue_id": "segments_changed_9e9df3bd50812fef5a575ea7fe1e00da"
+      },
+      {
+        "created": "2026-11-18T01:15:01.989572+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1290210112_tags/v1.85.2"
+      },
+      {
+        "created": "2026-11-27T09:38:44.478947+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1290210112_tags/v1.86.1"
+      },
+      {
+        "created": "2026-11-30T23:14:25.259731+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_554898014_tags/v3.7.0"
+      },
+      {
+        "created": "2026-11-30T23:14:25.765284+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1290210112_tags/v2.0.0"
+      },
+      {
+        "created": "2026-11-30T23:14:26.481493+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_605635573_tags/v5.12.0"
+      },
+      {
+        "created": "2026-11-30T23:14:45.278076+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_300358676_tags/7.3.13"
       }
     ]
   }

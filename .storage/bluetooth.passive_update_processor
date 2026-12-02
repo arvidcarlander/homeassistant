@@ -3,13 +3,12 @@
   "minor_version": 1,
   "key": "bluetooth.passive_update_processor",
   "data": {
-    "01M73T60AHVV7FS3PGVEYGEF8N": {
+    "01M73STZP7KXR8EJGS7M82HA2J": {
       "binary_sensor": {
         "devices": {
           "": {
-            "name": "Shelly BLU Button1 9C93",
-            "manufacturer": "Shelly",
-            "model": "BLU Button1"
+            "name": "SBBT-EUf00b F00B",
+            "model": "BTHome sensor"
           }
         },
         "entity_descriptions": {},
@@ -19,9 +18,8 @@
       "sensor": {
         "devices": {
           "": {
-            "name": "Shelly BLU Button1 9C93",
-            "manufacturer": "Shelly",
-            "model": "BLU Button1"
+            "name": "SBBT-EUf00b F00B",
+            "model": "BTHome sensor"
           }
         },
         "entity_descriptions": {
@@ -50,9 +48,9 @@
         },
         "entity_names": {},
         "entity_data": {
-          "packet_id___": 245,
-          "battery___": 6,
-          "signal_strength___": -97
+          "packet_id___": 145,
+          "battery___": 100,
+          "signal_strength___": -87
         }
       }
     },
@@ -115,61 +113,10 @@
         },
         "entity_names": {},
         "entity_data": {
-          "packet_id___": 155,
+          "packet_id___": 248,
           "battery___": 100,
-          "humidity___": 82,
-          "temperature___": 11.3,
-          "signal_strength___": -85
-        }
-      }
-    },
-    "01M73STZP7KXR8EJGS7M82HA2J": {
-      "binary_sensor": {
-        "devices": {
-          "": {
-            "name": "SBBT-EUf00b F00B",
-            "model": "BTHome sensor"
-          }
-        },
-        "entity_descriptions": {},
-        "entity_names": {},
-        "entity_data": {}
-      },
-      "sensor": {
-        "devices": {
-          "": {
-            "name": "SBBT-EUf00b F00B",
-            "model": "BTHome sensor"
-          }
-        },
-        "entity_descriptions": {
-          "packet_id___": {
-            "key": "packet_id",
-            "entity_category": "diagnostic",
-            "entity_registry_enabled_default": false,
-            "translation_key": "packet_id",
-            "state_class": "measurement"
-          },
-          "battery___": {
-            "key": "battery_%",
-            "device_class": "battery",
-            "entity_category": "diagnostic",
-            "native_unit_of_measurement": "%",
-            "state_class": "measurement"
-          },
-          "signal_strength___": {
-            "key": "signal_strength_dBm",
-            "device_class": "signal_strength",
-            "entity_category": "diagnostic",
-            "entity_registry_enabled_default": false,
-            "native_unit_of_measurement": "dBm",
-            "state_class": "measurement"
-          }
-        },
-        "entity_names": {},
-        "entity_data": {
-          "packet_id___": 92,
-          "battery___": 100,
+          "humidity___": 89,
+          "temperature___": 14.1,
           "signal_strength___": -88
         }
       }
@@ -233,11 +180,64 @@
         },
         "entity_names": {},
         "entity_data": {
-          "packet_id___": 126,
+          "packet_id___": 219,
           "battery___": 100,
-          "humidity___": 89,
-          "temperature___": 4.2,
-          "signal_strength___": -86
+          "humidity___": 96,
+          "temperature___": 7.1,
+          "signal_strength___": -90
+        }
+      }
+    },
+    "01M73T60AHVV7FS3PGVEYGEF8N": {
+      "binary_sensor": {
+        "devices": {
+          "": {
+            "name": "Shelly BLU Button1 9C93",
+            "manufacturer": "Shelly",
+            "model": "BLU Button1"
+          }
+        },
+        "entity_descriptions": {},
+        "entity_names": {},
+        "entity_data": {}
+      },
+      "sensor": {
+        "devices": {
+          "": {
+            "name": "Shelly BLU Button1 9C93",
+            "manufacturer": "Shelly",
+            "model": "BLU Button1"
+          }
+        },
+        "entity_descriptions": {
+          "packet_id___": {
+            "key": "packet_id",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "translation_key": "packet_id",
+            "state_class": "measurement"
+          },
+          "battery___": {
+            "key": "battery_%",
+            "device_class": "battery",
+            "entity_category": "diagnostic",
+            "native_unit_of_measurement": "%",
+            "state_class": "measurement"
+          },
+          "signal_strength___": {
+            "key": "signal_strength_dBm",
+            "device_class": "signal_strength",
+            "entity_category": "diagnostic",
+            "entity_registry_enabled_default": false,
+            "native_unit_of_measurement": "dBm",
+            "state_class": "measurement"
+          }
+        },
+        "entity_names": {},
+        "entity_data": {
+          "packet_id___": 181,
+          "battery___": 78,
+          "signal_strength___": -100
         }
       }
     }

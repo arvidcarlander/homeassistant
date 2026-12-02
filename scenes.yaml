@@ -97,9 +97,6 @@
       friendly_name: Ladugård korr och loft
       supported_features: 0
       state: 'off'
-    switch.pump:
-      friendly_name: Pump
-      state: 'off'
     cover.ute_vattenkran:
       is_closed: true
       current_position: 0
@@ -138,8 +135,6 @@
     light.tegel:
       entity_only: true
     light.ladugard_korr_och_loft:
-      entity_only: true
-    switch.pump:
       entity_only: true
     cover.ute_vattenkran:
       entity_only: true

@@ -81,7 +81,7 @@
         "id": "dashboard_weather",
         "require_admin": false,
         "show_in_sidebar": true,
-        "title": "Weather",
+        "title": "Weather- all",
         "url_path": "dashboard-weather",
         "mode": "storage"
       },
@@ -94,35 +94,11 @@
         "mode": "storage"
       },
       {
-        "id": "dashboard_cameras",
-        "require_admin": false,
-        "show_in_sidebar": true,
-        "title": "Gårdskamera picture entity",
-        "url_path": "dashboard-cameras",
-        "mode": "storage"
-      },
-      {
-        "id": "dashboard_cameras2",
-        "require_admin": false,
-        "show_in_sidebar": true,
-        "title": "Gårdskamera acvanced camera card",
-        "url_path": "dashboard-cameras2",
-        "mode": "storage"
-      },
-      {
         "id": "dashboard_cameras3",
         "require_admin": false,
         "show_in_sidebar": true,
-        "title": "Gårdskamera TP-Link Smart Home",
+        "title": "Kameror",
         "url_path": "dashboard-cameras3",
-        "mode": "storage"
-      },
-      {
-        "id": "cameras_entity_picture_card",
-        "require_admin": false,
-        "show_in_sidebar": true,
-        "title": "Cameras - entity picture card",
-        "url_path": "cameras-entity-picture-card",
         "mode": "storage"
       },
       {
@@ -131,6 +107,46 @@
         "show_in_sidebar": true,
         "title": "Ptt",
         "url_path": "dashboard-ptt",
+        "mode": "storage"
+      },
+      {
+        "id": "mobil_2",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Mobil 2",
+        "url_path": "mobil-2",
+        "mode": "storage"
+      },
+      {
+        "id": "kameror_adv_card",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Kameror adv card",
+        "url_path": "kameror-adv-card",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_temperatures",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Temperatures",
+        "url_path": "dashboard-temperatures",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_weather_2",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "weather",
+        "url_path": "dashboard-weather-2",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_fullscreen",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Fullscreen",
+        "url_path": "dashboard-fullscreen",
         "mode": "storage"
       }
     ]

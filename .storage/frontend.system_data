@@ -12,10 +12,6 @@
         "switch.shellyplusplugs_80646fd1c78c"
       ]
     },
-    "energy": {
-      "hidden_cards": [
-        "electricity.energy-sources-table"
-      ]
-    }
+    "energy": {}
   }
 }

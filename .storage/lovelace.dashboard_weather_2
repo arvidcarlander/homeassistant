@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.dashboard_weather_2",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "custom:windrose-card",
+                  "title": "Wind direction",
+                  "data_period": {
+                    "period_back": "-12h"
+                  },
+                  "rose_config": {
+                    "windrose_draw_north_offset": 0,
+                    "center_calm_percentage": true
+                  },
+                  "refresh_interval": 300,
+                  "windspeed_bar_location": "right",
+                  "wind_direction_entity": {
+                    "entity": "sensor.ockelbo_wind_direction",
+                    "use_statistics": false,
+                    "direction_compensation": 0
+                  },
+                  "windspeed_entities": [
+                    {
+                      "entity": "sensor.ockelbo_wind_speed",
+                      "name": "Wind speed",
+                      "speed_unit": "auto",
+                      "use_statistics": false,
+                      "windspeed_bar_full": true,
+                      "output_speed_unit": "mps",
+                      "speed_range_beaufort": true,
+                      "current_speed_arrow": true
+                    }
+                  ],
+                  "buttons_config": {
+                    "location": "bottom",
+                    "buttons": [
+                      {
+                        "type": "period_selector",
+                        "button_text": "Today",
+                        "preset_period": "today"
+                      },
+                      {
+                        "type": "period_selector",
+                        "button_text": "Last 7 days",
+                        "preset_period": "last_7_days"
+                      },
+                      {
+                        "type": "period_selector",
+                        "button_text": "Last 30 days",
+                        "preset_period": "last_30_days",
+                        "use_analytics": true,
+                        "analytics_period": "hour"
+                      }
+                    ]
+                  },
+                  "direction_labels": {
+                    "cardinal_direction_letters": "NESW"
+                  },
+                  "current_direction": {
+                    "show_arrow": true
+                  },
+                  "matching_strategy": {
+                    "name": "direction-first"
+                  },
+                  "corner_info": {
+                    "top_left": {
+                      "label": "Wind direction",
+                      "unit": " °",
+                      "entity": "sensor.ockelbo_wind_direction"
+                    },
+                    "top_right": {
+                      "label": "Wind speed",
+                      "unit": " m/s",
+                      "entity": "sensor.ockelbo_wind_speed"
+                    }
+                  },
+                  "text_blocks": {
+                    "top": {
+                      "text": "      <table>\n          <tr>\n              <td>Period:</td><td>${start-date}, ${start-time} - ${end-date}, ${end-time}</td>\n          </tr>\n      </table>"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "custom:windy-card",
+                  "aspect_ratio": "16:9",
+                  "location": "device_tracker.arvidsphone",
+                  "no_padding": true,
+                  "overlay": "radar",
+                  "show_marker": true,
+                  "allow_geolocation": true
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "path": "",
+          "cards": [
+            {
+              "type": "custom:weather-station-flex-card",
+              "entity": "weather.forecast_home",
+              "metric_sources": {
+                "sources": [
+                  {
+                    "ref": "weather.forecast_home"
+                  }
+                ]
+              }
+            }
+          ],
+          "title": "Weather station flex card ltek"
+        }
+      ]
+    }
+  }
+}

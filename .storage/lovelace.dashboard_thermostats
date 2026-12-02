@@ -12,38 +12,15 @@
               "type": "grid",
               "cards": [
                 {
-                  "type": "heading",
-                  "heading": "Combined",
-                  "heading_style": "title"
-                },
-                {
-                  "type": "statistics-graph",
-                  "entities": [
+                  "type": "thermostat",
+                  "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
+                  "name": "Stora frysen",
+                  "show_current_as_primary": true,
+                  "features": [
                     {
-                      "entity": "sensor.ladugarden_shelly_blu_h_t_4066_t_h_kyckling_temperature",
-                      "name": "Kyckling",
-                      "color": "pink"
-                    },
-                    {
-                      "entity": "sensor.ladugarden_shelly_blu_h_t_d8c3_t_h_stora_hons_temperature",
-                      "name": "Stora höns"
-                    },
-                    "sensor.tasmota_ute",
-                    "sensor.ockelbo_air_temperature",
-                    "sensor.ockelbo_road_temperature"
-                  ],
-                  "days_to_show": 1,
-                  "period": "5minute",
-                  "chart_type": "line",
-                  "stat_types": [
-                    "min"
-                  ],
-                  "hide_legend": false,
-                  "expand_legend": false,
-                  "logarithmic_scale": false,
-                  "min_y_axis": -2,
-                  "max_y_axis": 20,
-                  "fit_y_data": true
+                      "type": "climate-hvac-modes"
+                    }
+                  ]
                 }
               ]
             },
@@ -51,62 +28,95 @@
               "type": "grid",
               "cards": [
                 {
-                  "type": "heading",
-                  "heading_style": "title",
-                  "heading": "Sensors - Shelly"
-                },
-                {
                   "type": "tile",
-                  "entity": "sensor.ladugarden_shelly_blu_h_t_4066_t_h_kyckling_temperature",
                   "grid_options": {
+                    "rows": "auto",
                     "columns": "full"
-                  }
+                  },
+                  "entity": "switch.tegel_storfrysenaktiverare",
+                  "name": "Stora frysen på/av",
+                  "show_entity_picture": false,
+                  "hide_state": false,
+                  "state_content": [
+                    "state",
+                    "last_updated",
+                    "last_changed"
+                  ],
+                  "vertical": false,
+                  "features": [
+                    {
+                      "type": "toggle"
+                    }
+                  ],
+                  "features_position": "inline"
                 },
                 {
                   "type": "tile",
-                  "entity": "sensor.ladugarden_shelly_blu_h_t_d8c3_t_h_stora_hons_temperature",
                   "grid_options": {
-                    "columns": "full"
-                  }
+                    "columns": "full",
+                    "rows": "auto"
+                  },
+                  "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
+                  "name": "Termostat på/av",
+                  "hide_state": false,
+                  "state_content": [
+                    "last_updated",
+                    "last_changed"
+                  ],
+                  "vertical": false,
+                  "features": [
+                    {
+                      "type": "climate-hvac-modes"
+                    }
+                  ],
+                  "features_position": "inline"
                 },
                 {
                   "type": "tile",
-                  "entity": "sensor.ladugarden_shelly_blu_h_t_4066_t_h_kyckling_humidity",
                   "grid_options": {
-                    "columns": "full"
-                  }
+                    "columns": "full",
+                    "rows": "auto"
+                  },
+                  "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
+                  "name": "Satt temperatur",
+                  "hide_state": false,
+                  "state_content": [
+                    "last_updated",
+                    "last_changed"
+                  ],
+                  "vertical": false,
+                  "features": [
+                    {
+                      "type": "target-temperature"
+                    }
+                  ],
+                  "features_position": "inline"
                 },
                 {
-                  "type": "tile",
-                  "entity": "sensor.ladugarden_shelly_blu_h_t_d8c3_t_h_stora_hons_humidity",
+                  "type": "custom:entity-progress-card",
+                  "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
+                  "attribute": "current_temperature",
+                  "name": "Frystemperatur",
+                  "value_compact": false,
+                  "value_sign": false,
+                  "min_value": {
+                    "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
+                    "attribute": "min_temp"
+                  },
+                  "max_value": {
+                    "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
+                    "attribute": "max_temp"
+                  },
+                  "multiline": false,
+                  "unit": "C",
+                  "state_content": [
+                    "last_updated",
+                    "last_changed"
+                  ],
                   "grid_options": {
-                    "columns": "full"
+                    "columns": "full",
+                    "rows": 1
                   }
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "TasmotaTegel"
-                },
-                {
-                  "type": "tile",
-                  "entity": "sensor.tasmota_ds18b20_1_id"
-                },
-                {
-                  "type": "tile",
-                  "entity": "sensor.tasmota_ds18b20_2_id"
-                },
-                {
-                  "type": "tile",
-                  "entity": "sensor.tasmota_inne"
-                },
-                {
-                  "type": "tile",
-                  "entity": "sensor.tasmota_ute"
                 }
               ]
             },
@@ -253,6 +263,25 @@
                   "features_position": "bottom"
                 },
                 {
+                  "type": "custom:auto-entities",
+                  "card": {
+                    "type": "entities",
+                    "title": null,
+                    "show_header_toggle": false
+                  },
+                  "filter": {
+                    "template": "{{ label_entities('temp') | select('match', 'sensor\\.') | list }}\n"
+                  },
+                  "visibility": [
+                    {
+                      "condition": "location",
+                      "locations": [
+                        "not_home"
+                      ]
+                    }
+                  ]
+                },
+                {
                   "type": "tile",
                   "entity": "input_number.test_elapsed_sensor",
                   "name": "Ålder",
@@ -264,6 +293,14 @@
                     }
                   ],
                   "features_position": "bottom"
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "location",
+                  "locations": [
+                    "not_home"
+                  ]
                 }
               ]
             }
