@@ -47,3 +47,8 @@ template:
             {{ today_price['SE2'] }}
 zeroconf:
 
+logger:
+  logs:
+    custom_components.tapo_control: debug
+    homeassistant.components.onvif: debug
+

@@ -178,6 +178,55 @@
         "domain": "hacs",
         "is_persistent": false,
         "issue_id": "restart_required_300358676_tags/7.3.13"
+      },
+      {
+        "created": "2026-12-10T23:21:02.260518+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1290210112_tags/v2.1.1"
+      },
+      {
+        "created": "2026-12-10T23:21:28.838523+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1353337175_tags/v3.1.1"
+      },
+      {
+        "created": "2026-12-11T02:19:38.319716+00:00",
+        "dismissed_version": "2026.9.2",
+        "domain": "homeassistant_alerts",
+        "is_persistent": false,
+        "issue_id": "orjson.markdown_homeassistant"
+      },
+      {
+        "created": "2026-12-15T21:08:52.825706+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_942051047_tags/v1.1.1"
+      },
+      {
+        "created": "2026-12-15T21:09:02.368879+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_1290210112_tags/v2.1.2"
+      },
+      {
+        "created": "2026-12-15T23:12:30.445658+00:00",
+        "dismissed_version": null,
+        "domain": "hacs",
+        "is_persistent": false,
+        "issue_id": "restart_required_544426802_tags/v2.0.4"
+      },
+      {
+        "created": "2026-12-17T18:53:50.807349+00:00",
+        "dismissed_version": null,
+        "domain": "shelly",
+        "is_persistent": false,
+        "issue_id": "open_wifi_ap_1C8F5702809C"
       }
     ]
   }

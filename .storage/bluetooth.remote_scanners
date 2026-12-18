@@ -7,32 +7,11 @@
       "connectable": false,
       "expire_seconds": 195.0,
       "discovered_device_advertisement_datas": {
-        "B0:B2:1C:12:A6:46": {
-          "device": {
-            "address": "B0:B2:1C:12:A6:46",
-            "name": "ShellyPlusPlugS-B0B21C12A644",
-            "rssi": -89,
-            "details": {
-              "source": "B8:D6:1A:89:0B:5E"
-            }
-          },
-          "advertisement_data": {
-            "local_name": "ShellyPlusPlugS-B0B21C12A644",
-            "manufacturer_data": {
-              "2985": "0105000b00180a44a6121cb2b0"
-            },
-            "service_data": {},
-            "service_uuids": [],
-            "rssi": -89,
-            "tx_power": -127,
-            "platform_data": []
-          }
-        },
         "80:64:6F:D1:C7:8E": {
           "device": {
             "address": "80:64:6F:D1:C7:8E",
             "name": "ShellyPlusPlugS-80646FD1C78C",
-            "rssi": -80,
+            "rssi": -88,
             "details": {
               "source": "B8:D6:1A:89:0B:5E"
             }
@@ -44,39 +23,58 @@
             },
             "service_data": {},
             "service_uuids": [],
+            "rssi": -88,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "B8:D6:1A:89:DF:0E": {
+          "device": {
+            "address": "B8:D6:1A:89:DF:0E",
+            "name": "ShellyPlus2PM-B8D61A89DF0C",
+            "rssi": -67,
+            "details": {
+              "source": "B8:D6:1A:89:0B:5E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "ShellyPlus2PM-B8D61A89DF0C",
+            "manufacturer_data": {
+              "2985": "0105000b02100a0cdf891ad6b8"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -67,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "D7:AC:EA:DA:92:E9": {
+          "device": {
+            "address": "D7:AC:EA:DA:92:E9",
+            "name": null,
+            "rssi": -86,
+            "details": {
+              "source": "B8:D6:1A:89:0B:5E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "76": "12020000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -86,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "58:33:E4:50:25:41": {
+          "device": {
+            "address": "58:33:E4:50:25:41",
+            "name": null,
             "rssi": -80,
-            "tx_power": -127,
-            "platform_data": []
-          }
-        },
-        "0C:EF:F6:E5:9C:93": {
-          "device": {
-            "address": "0C:EF:F6:E5:9C:93",
-            "name": "SBBT-002C",
-            "rssi": -96,
-            "details": {
-              "source": "B8:D6:1A:89:0B:5E"
-            }
-          },
-          "advertisement_data": {
-            "local_name": "SBBT-002C",
-            "manufacturer_data": {
-              "2985": "0109000b01000a939ce5f6ef0c"
-            },
-            "service_data": {
-              "0000fcd2-0000-1000-8000-00805f9b34fb": "4400c301063a00"
-            },
-            "service_uuids": [],
-            "rssi": -96,
-            "tx_power": -127,
-            "platform_data": []
-          }
-        },
-        "EC:62:60:92:2B:D2": {
-          "device": {
-            "address": "EC:62:60:92:2B:D2",
-            "name": null,
-            "rssi": -96,
             "details": {
               "source": "B8:D6:1A:89:0B:5E"
             }
@@ -84,119 +82,27 @@
           "advertisement_data": {
             "local_name": null,
             "manufacturer_data": {
-              "2985": "0d738e0e6b100e00009079c8699054dd6a100e0000"
+              "76": "10050418df8bce"
             },
             "service_data": {},
             "service_uuids": [],
-            "rssi": -96,
-            "tx_power": -127,
-            "platform_data": []
-          }
-        },
-        "8C:BF:EA:94:BF:26": {
-          "device": {
-            "address": "8C:BF:EA:94:BF:26",
-            "name": null,
-            "rssi": -95,
-            "details": {
-              "source": "B8:D6:1A:89:0B:5E"
-            }
-          },
-          "advertisement_data": {
-            "local_name": null,
-            "manufacturer_data": {
-              "2985": "0d688e0e6b100e00009079c8699054dd6a100e0000"
-            },
-            "service_data": {},
-            "service_uuids": [],
-            "rssi": -95,
-            "tx_power": -127,
-            "platform_data": []
-          }
-        },
-        "4B:99:EA:53:41:29": {
-          "device": {
-            "address": "4B:99:EA:53:41:29",
-            "name": null,
-            "rssi": -81,
-            "details": {
-              "source": "B8:D6:1A:89:0B:5E"
-            }
-          },
-          "advertisement_data": {
-            "local_name": null,
-            "manufacturer_data": {
-              "76": "10022300"
-            },
-            "service_data": {},
-            "service_uuids": [],
-            "rssi": -81,
+            "rssi": -80,
             "tx_power": 12,
-            "platform_data": []
-          }
-        },
-        "3D:5E:F7:9A:1F:31": {
-          "device": {
-            "address": "3D:5E:F7:9A:1F:31",
-            "name": null,
-            "rssi": -86,
-            "details": {
-              "source": "B8:D6:1A:89:0B:5E"
-            }
-          },
-          "advertisement_data": {
-            "local_name": null,
-            "manufacturer_data": {
-              "6": "0109212a102054c863104445534b544f502d3342474e454a43"
-            },
-            "service_data": {},
-            "service_uuids": [],
-            "rssi": -86,
-            "tx_power": -127,
-            "platform_data": []
-          }
-        },
-        "61:6B:ED:43:D1:D2": {
-          "device": {
-            "address": "61:6B:ED:43:D1:D2",
-            "name": null,
-            "rssi": -91,
-            "details": {
-              "source": "B8:D6:1A:89:0B:5E"
-            }
-          },
-          "advertisement_data": {
-            "local_name": null,
-            "manufacturer_data": {
-              "76": "10066b1e2ba2995d"
-            },
-            "service_data": {},
-            "service_uuids": [],
-            "rssi": -91,
-            "tx_power": 7,
             "platform_data": []
           }
         }
       },
       "discovered_device_timestamps": {
-        "B0:B2:1C:12:A6:46": 1796116078.4326515,
-        "80:64:6F:D1:C7:8E": 1796116078.0096524,
-        "0C:EF:F6:E5:9C:93": 1796116060.427686,
-        "EC:62:60:92:2B:D2": 1796116082.782643,
-        "8C:BF:EA:94:BF:26": 1796116072.945662,
-        "4B:99:EA:53:41:29": 1796116073.6366606,
-        "3D:5E:F7:9A:1F:31": 1796116081.5506456,
-        "61:6B:ED:43:D1:D2": 1796116059.4706879
+        "80:64:6F:D1:C7:8E": 1797511848.3653548,
+        "B8:D6:1A:89:DF:0E": 1797511840.6733656,
+        "D7:AC:EA:DA:92:E9": 1797511847.9023554,
+        "58:33:E4:50:25:41": 1797511820.672394
       },
       "discovered_device_raw": {
-        "B0:B2:1C:12:A6:46": "02010610ffa90b0105000b00180a44a6121cb2b01d095368656c6c79506c7573506c7567532d423042323143313241363434",
         "80:64:6F:D1:C7:8E": "02010610ffa90b0105000b00180a8cc7d16f64801d095368656c6c79506c7573506c7567532d383036343646443143373843",
-        "0C:EF:F6:E5:9C:93": "0201060a16d2fc4400c301063a000a08534242542d3030324310ffa90b0109000b01000a939ce5f6ef0c",
-        "EC:62:60:92:2B:D2": "02010618ffa90b0d738e0e6b100e00009079c8699054dd6a100e0000",
-        "8C:BF:EA:94:BF:26": "02010618ffa90b0d688e0e6b100e00009079c8699054dd6a100e0000",
-        "4B:99:EA:53:41:29": "02011a020a0c07ff4c0010022300",
-        "3D:5E:F7:9A:1F:31": "1cff06000109212a102054c863104445534b544f502d3342474e454a43",
-        "61:6B:ED:43:D1:D2": "02011a020a070bff4c0010066b1e2ba2995d"
+        "B8:D6:1A:89:DF:0E": "02010610ffa90b0105000b02100a0cdf891ad6b81b095368656c6c79506c757332504d2d423844363141383944463043",
+        "D7:AC:EA:DA:92:E9": "07ff4c0012020000",
+        "58:33:E4:50:25:41": "02011a020a0c0aff4c0010050418df8bce"
       }
     },
     "54:43:B2:3D:93:62": {
@@ -207,7 +113,7 @@
           "device": {
             "address": "8C:BF:EA:98:BE:C6",
             "name": null,
-            "rssi": -77,
+            "rssi": -69,
             "details": {
               "source": "54:43:B2:3D:93:62"
             }
@@ -215,11 +121,11 @@
           "advertisement_data": {
             "local_name": null,
             "manufacturer_data": {
-              "2985": "0d6b8e0e6b100e00009079c8699054dd6a100e0000"
+              "2985": "0da6da236b100e00009079c8699054dd6a100e0000"
             },
             "service_data": {},
             "service_uuids": [],
-            "rssi": -77,
+            "rssi": -69,
             "tx_power": -127,
             "platform_data": []
           }
@@ -236,7 +142,7 @@
           "advertisement_data": {
             "local_name": null,
             "manufacturer_data": {
-              "2985": "0d748e0e6b100e00009079c8699054dd6a100e0000"
+              "2985": "0daada236b100e00009079c8699054dd6a100e0000"
             },
             "service_data": {},
             "service_uuids": [],
@@ -249,7 +155,7 @@
           "device": {
             "address": "8C:BF:EA:9D:E8:66",
             "name": null,
-            "rssi": -86,
+            "rssi": -77,
             "details": {
               "source": "54:43:B2:3D:93:62"
             }
@@ -257,11 +163,11 @@
           "advertisement_data": {
             "local_name": null,
             "manufacturer_data": {
-              "2985": "0d6d8e0e6b100e00009079c8699054dd6a100e0000"
+              "2985": "0da8da236b100e00009079c8699054dd6a100e0000"
             },
             "service_data": {},
             "service_uuids": [],
-            "rssi": -86,
+            "rssi": -77,
             "tx_power": -127,
             "platform_data": []
           }
@@ -270,7 +176,7 @@
           "device": {
             "address": "C8:F0:9E:87:C0:C6",
             "name": null,
-            "rssi": -85,
+            "rssi": -84,
             "details": {
               "source": "54:43:B2:3D:93:62"
             }
@@ -278,11 +184,11 @@
           "advertisement_data": {
             "local_name": null,
             "manufacturer_data": {
-              "2985": "0d6d8e0e6b100e00009079c8699054dd6a100e0000"
+              "2985": "0daada236b100e00009079c8699054dd6a100e0000"
             },
             "service_data": {},
             "service_uuids": [],
-            "rssi": -85,
+            "rssi": -84,
             "tx_power": -127,
             "platform_data": []
           }
@@ -302,7 +208,7 @@
               "2985": "0101000b03000a664064b6c67c"
             },
             "service_data": {
-              "0000fcd2-0000-1000-8000-00805f9b34fb": "4400d201642e60452b00"
+              "0000fcd2-0000-1000-8000-00805f9b34fb": "4400b001642e61451e00"
             },
             "service_uuids": [],
             "rssi": -85,
@@ -310,25 +216,23 @@
             "platform_data": []
           }
         },
-        "94:B2:16:07:D8:C3": {
+        "8C:BF:EA:94:BF:26": {
           "device": {
-            "address": "94:B2:16:07:D8:C3",
-            "name": "SBHT-003C",
-            "rssi": -88,
+            "address": "8C:BF:EA:94:BF:26",
+            "name": null,
+            "rssi": -84,
             "details": {
               "source": "54:43:B2:3D:93:62"
             }
           },
           "advertisement_data": {
-            "local_name": "SBHT-003C",
+            "local_name": null,
             "manufacturer_data": {
-              "2985": "0101000b03000ac3d80716b294"
+              "2985": "0da8da236b100e00009079c8699054dd6a100e0000"
             },
-            "service_data": {
-              "0000fcd2-0000-1000-8000-00805f9b34fb": "4400ef01642e59457c00"
-            },
+            "service_data": {},
             "service_uuids": [],
-            "rssi": -88,
+            "rssi": -84,
             "tx_power": -127,
             "platform_data": []
           }
@@ -337,7 +241,7 @@
           "device": {
             "address": "80:64:6F:D1:C7:8E",
             "name": "ShellyPlusPlugS-80646FD1C78C",
-            "rssi": -89,
+            "rssi": -96,
             "details": {
               "source": "54:43:B2:3D:93:62"
             }
@@ -349,7 +253,497 @@
             },
             "service_data": {},
             "service_uuids": [],
+            "rssi": -96,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "94:B2:16:07:D8:C3": {
+          "device": {
+            "address": "94:B2:16:07:D8:C3",
+            "name": "SBHT-003C",
             "rssi": -89,
+            "details": {
+              "source": "54:43:B2:3D:93:62"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "SBHT-003C",
+            "manufacturer_data": {
+              "2985": "0101000b03000ac3d80716b294"
+            },
+            "service_data": {
+              "0000fcd2-0000-1000-8000-00805f9b34fb": "4400ce01642e55455e00"
+            },
+            "service_uuids": [],
+            "rssi": -89,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "D7:AC:EA:DA:92:E9": {
+          "device": {
+            "address": "D7:AC:EA:DA:92:E9",
+            "name": null,
+            "rssi": -90,
+            "details": {
+              "source": "54:43:B2:3D:93:62"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "76": "12020000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -90,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "58:33:E4:50:25:41": {
+          "device": {
+            "address": "58:33:E4:50:25:41",
+            "name": null,
+            "rssi": -92,
+            "details": {
+              "source": "54:43:B2:3D:93:62"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "76": "10050418df8bce"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -92,
+            "tx_power": 12,
+            "platform_data": []
+          }
+        }
+      },
+      "discovered_device_timestamps": {
+        "8C:BF:EA:98:BE:C6": 1797511845.4013588,
+        "8C:BF:EA:9D:F8:AE": 1797511849.6933527,
+        "8C:BF:EA:9D:E8:66": 1797511848.2853549,
+        "C8:F0:9E:87:C0:C6": 1797511850.927351,
+        "7C:C6:B6:64:40:66": 1797511819.8573952,
+        "8C:BF:EA:94:BF:26": 1797511848.5233545,
+        "80:64:6F:D1:C7:8E": 1797511848.5233545,
+        "94:B2:16:07:D8:C3": 1797511822.5293913,
+        "D7:AC:EA:DA:92:E9": 1797511845.8783581,
+        "58:33:E4:50:25:41": 1797511832.6063771
+      },
+      "discovered_device_raw": {
+        "8C:BF:EA:98:BE:C6": "02010618ffa90b0da6da236b100e00009079c8699054dd6a100e0000",
+        "8C:BF:EA:9D:F8:AE": "02010618ffa90b0daada236b100e00009079c8699054dd6a100e0000",
+        "8C:BF:EA:9D:E8:66": "02010618ffa90b0da8da236b100e00009079c8699054dd6a100e0000",
+        "C8:F0:9E:87:C0:C6": "02010618ffa90b0daada236b100e00009079c8699054dd6a100e0000",
+        "7C:C6:B6:64:40:66": "0201060d16d2fc4400b001642e61451e000a08534248542d3030334310ffa90b0101000b03000a664064b6c67c",
+        "8C:BF:EA:94:BF:26": "02010618ffa90b0da8da236b100e00009079c8699054dd6a100e0000",
+        "80:64:6F:D1:C7:8E": "02010610ffa90b0105000b00180a8cc7d16f64801d095368656c6c79506c7573506c7567532d383036343646443143373843",
+        "94:B2:16:07:D8:C3": "0201060d16d2fc4400ce01642e55455e000a08534248542d3030334310ffa90b0101000b03000ac3d80716b294",
+        "D7:AC:EA:DA:92:E9": "07ff4c0012020000",
+        "58:33:E4:50:25:41": "02011a020a0c0aff4c0010050418df8bce"
+      }
+    },
+    "C8:F0:9E:87:C0:C6": {
+      "connectable": false,
+      "expire_seconds": 195.0,
+      "discovered_device_advertisement_datas": {
+        "8C:BF:EA:9D:E8:66": {
+          "device": {
+            "address": "8C:BF:EA:9D:E8:66",
+            "name": null,
+            "rssi": -99,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "2985": "0d9eda236b100e00009079c8699054dd6a100e0000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -99,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "EC:62:60:92:2B:D2": {
+          "device": {
+            "address": "EC:62:60:92:2B:D2",
+            "name": null,
+            "rssi": -93,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "2985": "0d91da236b100e00009079c8699054dd6a100e0000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -93,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "8C:BF:EA:98:BE:C6": {
+          "device": {
+            "address": "8C:BF:EA:98:BE:C6",
+            "name": null,
+            "rssi": -87,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "2985": "0da6da236b100e00009079c8699054dd6a100e0000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -87,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "54:43:B2:3D:93:62": {
+          "device": {
+            "address": "54:43:B2:3D:93:62",
+            "name": "ShellyPlus2PM-5443B23D9360",
+            "rssi": -92,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "ShellyPlus2PM-5443B23D9360",
+            "manufacturer_data": {
+              "2985": "0105000b02100a60933db24354"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -92,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "8C:BF:EA:98:85:AE": {
+          "device": {
+            "address": "8C:BF:EA:98:85:AE",
+            "name": null,
+            "rssi": -94,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "2985": "0da8da236b100e00009079c8699054dd6a100e0000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -94,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "94:B2:16:07:D8:C3": {
+          "device": {
+            "address": "94:B2:16:07:D8:C3",
+            "name": "SBHT-003C",
+            "rssi": -83,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "SBHT-003C",
+            "manufacturer_data": {
+              "2985": "0101000b03000ac3d80716b294"
+            },
+            "service_data": {
+              "0000fcd2-0000-1000-8000-00805f9b34fb": "4400ce01642e55455e00"
+            },
+            "service_uuids": [],
+            "rssi": -83,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "8C:BF:EA:9B:64:EE": {
+          "device": {
+            "address": "8C:BF:EA:9B:64:EE",
+            "name": null,
+            "rssi": -96,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "2985": "0da9da236b100e00009079c8699054dd6a100e0000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -96,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "78:02:B7:37:5B:A6": {
+          "device": {
+            "address": "78:02:B7:37:5B:A6",
+            "name": "DM58",
+            "rssi": -95,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "DM58",
+            "manufacturer_data": {},
+            "service_data": {},
+            "service_uuids": [
+              "00005555-0000-1000-8000-00805f9b34fb"
+            ],
+            "rssi": -95,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "3B:20:2E:1B:F1:F6": {
+          "device": {
+            "address": "3B:20:2E:1B:F1:F6",
+            "name": null,
+            "rssi": -100,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {},
+            "service_data": {
+              "0000fef3-0000-1000-8000-00805f9b34fb": "4a17235a445753113257e7f816d3495787c73c7e3fd669ff834486"
+            },
+            "service_uuids": [],
+            "rssi": -100,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "59:9C:86:7C:87:5F": {
+          "device": {
+            "address": "59:9C:86:7C:87:5F",
+            "name": null,
+            "rssi": -93,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {},
+            "service_data": {
+              "0000fe2c-0000-1000-8000-00805f9b34fb": "10408200a182215ef1347f7f7f"
+            },
+            "service_uuids": [],
+            "rssi": -93,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "4C:5E:7C:3E:AC:26": {
+          "device": {
+            "address": "4C:5E:7C:3E:AC:26",
+            "name": null,
+            "rssi": -98,
+            "details": {
+              "source": "C8:F0:9E:87:C0:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "76": "071901242002f78f1100063b187a88325160d2e3e1a761733f47ce"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -98,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        }
+      },
+      "discovered_device_timestamps": {
+        "8C:BF:EA:9D:E8:66": 1797511839.6253672,
+        "EC:62:60:92:2B:D2": 1797511827.1123848,
+        "8C:BF:EA:98:BE:C6": 1797511845.6393585,
+        "54:43:B2:3D:93:62": 1797511848.2853549,
+        "8C:BF:EA:98:85:AE": 1797511849.0093539,
+        "94:B2:16:07:D8:C3": 1797511822.6043913,
+        "8C:BF:EA:9B:64:EE": 1797511849.7283528,
+        "78:02:B7:37:5B:A6": 1797511674.5566015,
+        "3B:20:2E:1B:F1:F6": 1797511745.298501,
+        "59:9C:86:7C:87:5F": 1797511747.2234983,
+        "4C:5E:7C:3E:AC:26": 1797511749.6334949
+      },
+      "discovered_device_raw": {
+        "8C:BF:EA:9D:E8:66": "02010618ffa90b0d9eda236b100e00009079c8699054dd6a100e0000",
+        "EC:62:60:92:2B:D2": "02010618ffa90b0d91da236b100e00009079c8699054dd6a100e0000",
+        "8C:BF:EA:98:BE:C6": "02010618ffa90b0da6da236b100e00009079c8699054dd6a100e0000",
+        "54:43:B2:3D:93:62": "02010610ffa90b0105000b02100a60933db24354",
+        "8C:BF:EA:98:85:AE": "02010618ffa90b0da8da236b100e00009079c8699054dd6a100e0000",
+        "94:B2:16:07:D8:C3": "0201060d16d2fc4400ce01642e55455e00",
+        "8C:BF:EA:9B:64:EE": "02010618ffa90b0da9da236b100e00009079c8699054dd6a100e0000",
+        "78:02:B7:37:5B:A6": "020106030355550509444d3538",
+        "3B:20:2E:1B:F1:F6": "1e16f3fe4a17235a445753113257e7f816d3495787c73c7e3fd669ff834486",
+        "59:9C:86:7C:87:5F": "02011810162cfe10408200a182215ef1347f7f7f",
+        "4C:5E:7C:3E:AC:26": "1eff4c00071901242002f78f1100063b187a88325160d2e3e1a761733f47ce"
+      }
+    },
+    "8C:BF:EA:98:BE:C6": {
+      "connectable": false,
+      "expire_seconds": 195.0,
+      "discovered_device_advertisement_datas": {
+        "54:43:B2:3D:93:62": {
+          "device": {
+            "address": "54:43:B2:3D:93:62",
+            "name": "ShellyPlus2PM-5443B23D9360",
+            "rssi": -73,
+            "details": {
+              "source": "8C:BF:EA:98:BE:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "ShellyPlus2PM-5443B23D9360",
+            "manufacturer_data": {
+              "2985": "0105000b02100a60933db24354"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -73,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "C8:F0:9E:87:C0:C6": {
+          "device": {
+            "address": "C8:F0:9E:87:C0:C6",
+            "name": null,
+            "rssi": -95,
+            "details": {
+              "source": "8C:BF:EA:98:BE:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "2985": "0daada236b100e00009079c8699054dd6a100e0000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -95,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "8C:BF:EA:9D:E8:66": {
+          "device": {
+            "address": "8C:BF:EA:9D:E8:66",
+            "name": null,
+            "rssi": -51,
+            "details": {
+              "source": "8C:BF:EA:98:BE:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "2985": "0da8da236b100e00009079c8699054dd6a100e0000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -51,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "8C:BF:EA:9D:F8:AE": {
+          "device": {
+            "address": "8C:BF:EA:9D:F8:AE",
+            "name": null,
+            "rssi": -91,
+            "details": {
+              "source": "8C:BF:EA:98:BE:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "2985": "0daada236b100e00009079c8699054dd6a100e0000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -91,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "7C:C6:B6:64:40:66": {
+          "device": {
+            "address": "7C:C6:B6:64:40:66",
+            "name": "SBHT-003C",
+            "rssi": -83,
+            "details": {
+              "source": "8C:BF:EA:98:BE:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "SBHT-003C",
+            "manufacturer_data": {
+              "2985": "0101000b03000a664064b6c67c"
+            },
+            "service_data": {
+              "0000fcd2-0000-1000-8000-00805f9b34fb": "4400b001642e61451e00"
+            },
+            "service_uuids": [],
+            "rssi": -83,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "94:B2:16:07:D8:C3": {
+          "device": {
+            "address": "94:B2:16:07:D8:C3",
+            "name": "SBHT-003C",
+            "rssi": -90,
+            "details": {
+              "source": "8C:BF:EA:98:BE:C6"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "SBHT-003C",
+            "manufacturer_data": {
+              "2985": "0101000b03000ac3d80716b294"
+            },
+            "service_data": {
+              "0000fcd2-0000-1000-8000-00805f9b34fb": "4400ce01642e55455e00"
+            },
+            "service_uuids": [],
+            "rssi": -90,
             "tx_power": -127,
             "platform_data": []
           }
@@ -358,112 +752,41 @@
           "device": {
             "address": "8C:BF:EA:94:BF:26",
             "name": null,
-            "rssi": -89,
+            "rssi": -95,
             "details": {
-              "source": "54:43:B2:3D:93:62"
+              "source": "8C:BF:EA:98:BE:C6"
             }
           },
           "advertisement_data": {
             "local_name": null,
             "manufacturer_data": {
-              "2985": "0d728e0e6b100e00009079c8699054dd6a100e0000"
+              "2985": "0da8da236b100e00009079c8699054dd6a100e0000"
             },
             "service_data": {},
             "service_uuids": [],
-            "rssi": -89,
-            "tx_power": -127,
-            "platform_data": []
-          }
-        },
-        "B0:B2:1C:12:A6:46": {
-          "device": {
-            "address": "B0:B2:1C:12:A6:46",
-            "name": "ShellyPlusPlugS-B0B21C12A644",
-            "rssi": -99,
-            "details": {
-              "source": "54:43:B2:3D:93:62"
-            }
-          },
-          "advertisement_data": {
-            "local_name": "ShellyPlusPlugS-B0B21C12A644",
-            "manufacturer_data": {
-              "2985": "0105000b00180a44a6121cb2b0"
-            },
-            "service_data": {},
-            "service_uuids": [],
-            "rssi": -99,
-            "tx_power": -127,
-            "platform_data": []
-          }
-        },
-        "4B:99:EA:53:41:29": {
-          "device": {
-            "address": "4B:99:EA:53:41:29",
-            "name": null,
-            "rssi": -98,
-            "details": {
-              "source": "54:43:B2:3D:93:62"
-            }
-          },
-          "advertisement_data": {
-            "local_name": null,
-            "manufacturer_data": {
-              "76": "10022300"
-            },
-            "service_data": {},
-            "service_uuids": [],
-            "rssi": -98,
-            "tx_power": 12,
-            "platform_data": []
-          }
-        },
-        "3D:5E:F7:9A:1F:31": {
-          "device": {
-            "address": "3D:5E:F7:9A:1F:31",
-            "name": null,
-            "rssi": -97,
-            "details": {
-              "source": "54:43:B2:3D:93:62"
-            }
-          },
-          "advertisement_data": {
-            "local_name": null,
-            "manufacturer_data": {
-              "6": "0109212a102054c863104445534b544f502d3342474e454a43"
-            },
-            "service_data": {},
-            "service_uuids": [],
-            "rssi": -97,
+            "rssi": -95,
             "tx_power": -127,
             "platform_data": []
           }
         }
       },
       "discovered_device_timestamps": {
-        "8C:BF:EA:98:BE:C6": 1796116075.0026581,
-        "8C:BF:EA:9D:F8:AE": 1796116083.422642,
-        "8C:BF:EA:9D:E8:66": 1796116076.6806548,
-        "C8:F0:9E:87:C0:C6": 1796116076.6806548,
-        "7C:C6:B6:64:40:66": 1796116082.6956434,
-        "94:B2:16:07:D8:C3": 1796116064.3746784,
-        "80:64:6F:D1:C7:8E": 1796116073.5116608,
-        "8C:BF:EA:94:BF:26": 1796116081.7116451,
-        "B0:B2:1C:12:A6:46": 1796116064.636678,
-        "4B:99:EA:53:41:29": 1796116082.5126438,
-        "3D:5E:F7:9A:1F:31": 1796116082.9306428
+        "54:43:B2:3D:93:62": 1797511848.281355,
+        "C8:F0:9E:87:C0:C6": 1797511850.9153512,
+        "8C:BF:EA:9D:E8:66": 1797511848.281355,
+        "8C:BF:EA:9D:F8:AE": 1797511849.9873524,
+        "7C:C6:B6:64:40:66": 1797511819.6193955,
+        "94:B2:16:07:D8:C3": 1797511822.5293913,
+        "8C:BF:EA:94:BF:26": 1797511849.7493527
       },
       "discovered_device_raw": {
-        "8C:BF:EA:98:BE:C6": "02010618ffa90b0d6b8e0e6b100e00009079c8699054dd6a100e0000",
-        "8C:BF:EA:9D:F8:AE": "02010618ffa90b0d748e0e6b100e00009079c8699054dd6a100e0000",
-        "8C:BF:EA:9D:E8:66": "02010618ffa90b0d6d8e0e6b100e00009079c8699054dd6a100e0000",
-        "C8:F0:9E:87:C0:C6": "02010618ffa90b0d6d8e0e6b100e00009079c8699054dd6a100e0000",
-        "7C:C6:B6:64:40:66": "0201060d16d2fc4400d201642e60452b000a08534248542d3030334310ffa90b0101000b03000a664064b6c67c",
-        "94:B2:16:07:D8:C3": "0201060d16d2fc4400ef01642e59457c000a08534248542d3030334310ffa90b0101000b03000ac3d80716b294",
-        "80:64:6F:D1:C7:8E": "02010610ffa90b0105000b00180a8cc7d16f64801d095368656c6c79506c7573506c7567532d383036343646443143373843",
-        "8C:BF:EA:94:BF:26": "02010618ffa90b0d728e0e6b100e00009079c8699054dd6a100e0000",
-        "B0:B2:1C:12:A6:46": "02010610ffa90b0105000b00180a44a6121cb2b01d095368656c6c79506c7573506c7567532d423042323143313241363434",
-        "4B:99:EA:53:41:29": "02011a020a0c07ff4c0010022300",
-        "3D:5E:F7:9A:1F:31": "1cff06000109212a102054c863104445534b544f502d3342474e454a43"
+        "54:43:B2:3D:93:62": "02010610ffa90b0105000b02100a60933db24354",
+        "C8:F0:9E:87:C0:C6": "02010618ffa90b0daada236b100e00009079c8699054dd6a100e0000",
+        "8C:BF:EA:9D:E8:66": "02010618ffa90b0da8da236b100e00009079c8699054dd6a100e0000",
+        "8C:BF:EA:9D:F8:AE": "02010618ffa90b0daada236b100e00009079c8699054dd6a100e0000",
+        "7C:C6:B6:64:40:66": "0201060d16d2fc4400b001642e61451e00",
+        "94:B2:16:07:D8:C3": "0201060d16d2fc4400ce01642e55455e00",
+        "8C:BF:EA:94:BF:26": "02010618ffa90b0da8da236b100e00009079c8699054dd6a100e0000"
       }
     },
     "40:74:E0:39:CC:7B": {
@@ -472,6 +795,200 @@
       "discovered_device_advertisement_datas": {},
       "discovered_device_timestamps": {},
       "discovered_device_raw": {}
+    },
+    "1C:8F:57:02:80:9E": {
+      "connectable": false,
+      "expire_seconds": 195.0,
+      "discovered_device_advertisement_datas": {
+        "B8:D6:1A:89:DF:0E": {
+          "device": {
+            "address": "B8:D6:1A:89:DF:0E",
+            "name": "ShellyPlus2PM-B8D61A89DF0C",
+            "rssi": -70,
+            "details": {
+              "source": "1C:8F:57:02:80:9E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "ShellyPlus2PM-B8D61A89DF0C",
+            "manufacturer_data": {
+              "2985": "0105000b02100a0cdf891ad6b8"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -70,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "B8:D6:1A:89:0B:5E": {
+          "device": {
+            "address": "B8:D6:1A:89:0B:5E",
+            "name": "ShellyPlus2PM-B8D61A890B5C",
+            "rssi": -77,
+            "details": {
+              "source": "1C:8F:57:02:80:9E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "ShellyPlus2PM-B8D61A890B5C",
+            "manufacturer_data": {
+              "2985": "0105000b02100a5c0b891ad6b8"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -77,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "80:64:6F:D1:C7:8E": {
+          "device": {
+            "address": "80:64:6F:D1:C7:8E",
+            "name": "ShellyPlusPlugS-80646FD1C78C",
+            "rssi": -96,
+            "details": {
+              "source": "1C:8F:57:02:80:9E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "ShellyPlusPlugS-80646FD1C78C",
+            "manufacturer_data": {
+              "2985": "0105000b00180a8cc7d16f6480"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -96,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "6F:38:12:46:36:50": {
+          "device": {
+            "address": "6F:38:12:46:36:50",
+            "name": null,
+            "rssi": -94,
+            "details": {
+              "source": "1C:8F:57:02:80:9E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "76": "10073b1fee4d7f5908"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -94,
+            "tx_power": 0,
+            "platform_data": []
+          }
+        },
+        "4D:E9:09:17:03:21": {
+          "device": {
+            "address": "4D:E9:09:17:03:21",
+            "name": null,
+            "rssi": -93,
+            "details": {
+              "source": "1C:8F:57:02:80:9E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "76": "1007361fde79655828"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -93,
+            "tx_power": 12,
+            "platform_data": []
+          }
+        },
+        "B0:C7:DE:14:7C:CD": {
+          "device": {
+            "address": "B0:C7:DE:14:7C:CD",
+            "name": "SBMO-003Z",
+            "rssi": -93,
+            "details": {
+              "source": "1C:8F:57:02:80:9E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": "SBMO-003Z",
+            "manufacturer_data": {},
+            "service_data": {
+              "0000fcd2-0000-1000-8000-00805f9b34fb": "44003a016405b8d3002100"
+            },
+            "service_uuids": [],
+            "rssi": -93,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "75:52:9C:00:B7:6E": {
+          "device": {
+            "address": "75:52:9C:00:B7:6E",
+            "name": null,
+            "rssi": -98,
+            "details": {
+              "source": "1C:8F:57:02:80:9E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "76": "1608009e1851eb74bcb5"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -98,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        },
+        "F8:82:BC:A6:7D:B4": {
+          "device": {
+            "address": "F8:82:BC:A6:7D:B4",
+            "name": null,
+            "rssi": -96,
+            "details": {
+              "source": "1C:8F:57:02:80:9E"
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "76": "12020000"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -96,
+            "tx_power": -127,
+            "platform_data": []
+          }
+        }
+      },
+      "discovered_device_timestamps": {
+        "B8:D6:1A:89:DF:0E": 1797588880.7863872,
+        "B8:D6:1A:89:0B:5E": 1797588883.2713833,
+        "80:64:6F:D1:C7:8E": 1797588883.2713833,
+        "6F:38:12:46:36:50": 1797588858.0644228,
+        "4D:E9:09:17:03:21": 1797588872.7713997,
+        "B0:C7:DE:14:7C:CD": 1797588866.970409,
+        "75:52:9C:00:B7:6E": 1797588853.6804297,
+        "F8:82:BC:A6:7D:B4": 1797588860.6914186
+      },
+      "discovered_device_raw": {
+        "B8:D6:1A:89:DF:0E": "02010610ffa90b0105000b02100a0cdf891ad6b8",
+        "B8:D6:1A:89:0B:5E": "02010610ffa90b0105000b02100a5c0b891ad6b8",
+        "80:64:6F:D1:C7:8E": "02010610ffa90b0105000b00180a8cc7d16f6480",
+        "6F:38:12:46:36:50": "02011a0cff4c0010073b1fee4d7f5908020a00",
+        "4D:E9:09:17:03:21": "02011a020a0c0cff4c001007361fde79655828",
+        "B0:C7:DE:14:7C:CD": "0201060e16d2fc44003a016405b8d3002100",
+        "75:52:9C:00:B7:6E": "02011a0dff4c001608009e1851eb74bcb5",
+        "F8:82:BC:A6:7D:B4": "07ff4c0012020000"
+      }
     }
   }
 }

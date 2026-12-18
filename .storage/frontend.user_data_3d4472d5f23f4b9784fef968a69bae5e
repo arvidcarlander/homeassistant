@@ -5,13 +5,13 @@
   "data": {
     "core": {
       "apps_info_dismissed": true,
-      "default_panel": "dashboard-mobil",
+      "default_panel": "mobil-2",
       "showEntityIdPicker": true,
       "dashboard_favorite_card_types": [
         "custom:houseplan-space-card",
         "custom:houseplan-card",
         "custom:mushroom-chips-card",
-        "custom:switch-and-timer-bar-card"
+        "custom:sankey-chart"
       ]
     },
     "theme": {
@@ -28,20 +28,21 @@
     },
     "sidebar": {
       "panelOrder": [
-        "dashboard-mobil",
         "mobil-2",
-        "dashboard-weather",
+        "dashboard-el",
+        "energy",
+        "dashboard-varme",
         "dashboard-temperatures",
         "dashboard-thermostats",
-        "liten-kiosk",
-        "energy",
-        "houseplan",
-        "home-plan",
-        "dashboard-karen",
         "dashboard-cameras3",
-        "alarm-clock",
-        "arvids-dashboard",
+        "houseplan",
+        "dashboard-karen",
+        "dashboard-fullscreen",
         "hacs",
+        "alarm-clock",
+        "dashboard-mobil",
+        "arvids-dashboard",
+        "liten-kiosk",
         "history",
         "dashboard-auto",
         "logbook",
@@ -53,7 +54,9 @@
         "karen-default",
         "dashboard-ptt",
         "kameror-adv-card",
-        "dashboard-weather-2"
+        "kameror-tapo-cameras-control",
+        "dashboard-weather-2",
+        "dashboard-unifi"
       ],
       "hiddenPanels": []
     }

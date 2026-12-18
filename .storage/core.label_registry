@@ -48,6 +48,15 @@
         "name": "Temp",
         "created_at": "2026-11-20T16:12:12.674007+00:00",
         "modified_at": "2026-11-20T16:12:12.674014+00:00"
+      },
+      {
+        "color": null,
+        "description": null,
+        "icon": null,
+        "label_id": "heater",
+        "name": "heater",
+        "created_at": "2026-12-10T15:20:03.420687+00:00",
+        "modified_at": "2026-12-10T15:20:03.420689+00:00"
       }
     ]
   }

@@ -195,6 +195,65 @@
                 {
                   "type": "thermostat",
                   "entity": "climate.arvids_kontor_arvids_kontorslampa_testthermostat"
+                },
+                {
+                  "name": "Battery",
+                  "soc_threshold_very_high": 80,
+                  "soc_threshold_high": 60,
+                  "soc_threshold_medium": 40,
+                  "soc_threshold_low": 20,
+                  "soc_colour_very_high": [
+                    0,
+                    128,
+                    0
+                  ],
+                  "soc_colour_high": [
+                    0,
+                    128,
+                    0
+                  ],
+                  "soc_colour_medium": [
+                    255,
+                    166,
+                    0
+                  ],
+                  "soc_colour_low": [
+                    219,
+                    68,
+                    55
+                  ],
+                  "soc_colour_very_low": [
+                    139,
+                    0,
+                    0
+                  ],
+                  "decimal_places": 3,
+                  "enable_trickle_charge_filter": false,
+                  "trickle_charge_threshold": 25,
+                  "temp_entity": null,
+                  "cycles_entity": null,
+                  "health_entity": null,
+                  "cutoff_entity": null,
+                  "cutoff": null,
+                  "gauge_thickness": 15,
+                  "power_gauge_scale": 78,
+                  "show_runtime": true,
+                  "show_rates": true,
+                  "show_rate_labels": true,
+                  "show_gauge_labels": true,
+                  "show_power_percent": true,
+                  "show_power_direction": true,
+                  "show_capacity": true,
+                  "show_stats": true,
+                  "header_style": "full",
+                  "gauge_label_position": "above",
+                  "invert_power": false,
+                  "date_format": "auto",
+                  "time_format": "auto",
+                  "type": "custom:universal-battery-card",
+                  "soc_entity": "sensor.arvidsphone_battery_level",
+                  "power_entity": "sensor.arvidsphone_battery_state_trans",
+                  "state_entity": "sensor.arvidsphone_battery_state_trans"
                 }
               ],
               "column_span": 3
@@ -299,6 +358,19 @@
                 {
                   "type": "heading",
                   "heading": "New section"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "shelly1l-E8DB84AB6983"
+                },
+                {
+                  "type": "tile",
+                  "entity": "device_tracker.shelly1l_e8db84ab6983"
                 }
               ]
             }

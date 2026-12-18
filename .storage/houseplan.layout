@@ -3,6 +3,18 @@
   "minor_version": 2,
   "key": "houseplan.layout",
   "data": {
+    "plan_graph_migration_backup": {
+      "version": 1,
+      "sha256": "98dc1388090b2df7918b255dd974d0b73953c49f1da99899013a155d222d0300",
+      "store": "houseplan.plan_graph_source.98dc1388090b2df7918b255dd974d0b73953c49f1da99899013a155d222d0300",
+      "bytes": 25241
+    },
+    "plan_graph_migration": {
+      "version": 1,
+      "source_sha256": "98dc1388090b2df7918b255dd974d0b73953c49f1da99899013a155d222d0300",
+      "source_model": 10,
+      "target_model": 11
+    },
     "layout": {
       "95db8d253e6ba9b3caf5a03b9969267d": {
         "x": 2.966666666666667,
@@ -25,14 +37,14 @@
         }
       },
       "lg_light.vita_soffa_a": {
-        "x": 1.6833333333333333,
-        "y": 4.270833333333333,
+        "x": 1.7791666666666666,
+        "y": 4.258333333333334,
         "s": "smw0jhysp",
         "contact_basis": {
           "v": 1,
           "at": {
-            "x": 1.6833333333333333,
-            "y": 4.270833333333333,
+            "x": 1.7791666666666666,
+            "y": 4.258333333333334,
             "s": "smw0jhysp"
           },
           "diameter": 0.1125,
@@ -163,8 +175,53 @@
             0.0713671875
           ]
         }
+      },
+      "lg_light.vita_vita_kok_diskbank": {
+        "s": "smw0jhysp",
+        "x": 4.8625,
+        "y": 1.3083333333333333
+      },
+      "lg_light.vita_vita_kok_fonster": {
+        "x": 5.183333333333334,
+        "y": 1.3041666666666667,
+        "s": "smw0jhysp",
+        "contact_basis": {
+          "v": 1,
+          "at": {
+            "x": 5.183333333333334,
+            "y": 1.3041666666666667,
+            "s": "smw0jhysp"
+          },
+          "diameter": 0.1125,
+          "box": [
+            -0.0713671875,
+            -0.0713671875,
+            0.0713671875,
+            0.0713671875
+          ]
+        }
+      },
+      "lg_light.vita_soffa_b_2": {
+        "x": 2.325,
+        "y": 4.804166666666666,
+        "s": "smw0jhysp",
+        "contact_basis": {
+          "v": 1,
+          "at": {
+            "x": 2.325,
+            "y": 4.804166666666666,
+            "s": "smw0jhysp"
+          },
+          "diameter": 0.1125,
+          "box": [
+            -0.0713671875,
+            -0.0713671875,
+            0.0713671875,
+            0.0713671875
+          ]
+        }
       }
     },
-    "rev": 28
+    "rev": 40
   }
 }

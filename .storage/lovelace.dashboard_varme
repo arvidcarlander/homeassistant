@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.dashboard_varme",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Stora höns värme"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.stora_hons_varme"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

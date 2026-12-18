@@ -78,22 +78,6 @@
         "mode": "storage"
       },
       {
-        "id": "dashboard_weather",
-        "require_admin": false,
-        "show_in_sidebar": true,
-        "title": "Weather- all",
-        "url_path": "dashboard-weather",
-        "mode": "storage"
-      },
-      {
-        "id": "home_plan",
-        "require_admin": false,
-        "show_in_sidebar": true,
-        "title": "House plan",
-        "url_path": "home-plan",
-        "mode": "storage"
-      },
-      {
         "id": "dashboard_cameras3",
         "require_admin": false,
         "show_in_sidebar": true,
@@ -147,6 +131,38 @@
         "show_in_sidebar": true,
         "title": "Fullscreen",
         "url_path": "dashboard-fullscreen",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_unifi",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Unifi",
+        "url_path": "dashboard-unifi",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_varme",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Värme",
+        "url_path": "dashboard-varme",
+        "mode": "storage"
+      },
+      {
+        "id": "dashboard_el",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "El",
+        "url_path": "dashboard-el",
+        "mode": "storage"
+      },
+      {
+        "id": "kameror_tapo_cameras_control",
+        "require_admin": false,
+        "show_in_sidebar": true,
+        "title": "Kameror tapo cameras control",
+        "url_path": "kameror-tapo-cameras-control",
         "mode": "storage"
       }
     ]

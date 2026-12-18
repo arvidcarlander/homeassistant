@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "houseplan.startup-paint",
+  "data": {
+    "e70878f4fd3ae0eb28148489e66e4c1c563003801390255a4b3a7c4ea4cea232": {
+      "generation": "8376c468e833aa688fcc3017deae148b9fa1ccdbbe9f3d78d54f849a40c4fb8f",
+      "source": [
+        "83540a8681addf4cfd3abfe10e1acfd2f90bec58d2855225553059362af1a990",
+        "d1e2830f2786f90f6eab1bd47e1ccadc1b6fce8468f288f7455f65e5dd659792"
+      ],
+      "variant": "10d035fa3b843e8b44a2e24d6c514513a561345283bcfaf20af4c2c93a4cb14a",
+      "bytes": 1680,
+      "used": 1
+    }
+  }
+}

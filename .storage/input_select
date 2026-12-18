@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "minor_version": 2,
+  "key": "input_select",
+  "data": {
+    "items": [
+      {
+        "id": "tidspann",
+        "name": "Tidspann",
+        "options": [
+          "dag",
+          "vecka",
+          "månad"
+        ]
+      }
+    ]
+  }
+}

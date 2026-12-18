@@ -592,7 +592,10 @@
                     "columns": "full"
                   },
                   "show_pressure": true,
-                  "hide_message": true
+                  "hide_message": true,
+                  "no_padding": true,
+                  "latitude": 61,
+                  "longitude": 16
                 }
               ]
             },
@@ -682,6 +685,167 @@
                   }
                 }
               ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "type": "custom:sankey-chart",
+                  "round": 0,
+                  "unit_prefix": "k",
+                  "nodes": [
+                    {
+                      "id": "sensor.p1ib_active_power_plus_q1_q4",
+                      "section": 0,
+                      "color": "var(--energy-grid-consumption-color)",
+                      "name": "Grid",
+                      "icon": "mdi:transmission-tower"
+                    },
+                    {
+                      "id": "fel",
+                      "section": 1,
+                      "type": "remaining_parent_state",
+                      "name": " "
+                    },
+                    {
+                      "id": "L0",
+                      "section": 1,
+                      "type": "remaining_child_state",
+                      "name": "L0"
+                    },
+                    {
+                      "id": "sensor.p1ib_active_power_l1",
+                      "section": 1,
+                      "name": "L1",
+                      "color": "brown"
+                    },
+                    {
+                      "id": "sensor.p1ib_active_power_l2",
+                      "section": 1,
+                      "name": "L2",
+                      "color": "blue"
+                    },
+                    {
+                      "id": "sensor.p1ib_active_power_l3",
+                      "section": 1,
+                      "name": "L3",
+                      "color": "yellow"
+                    },
+                    {
+                      "id": "sensor.ute_motorvarmare_vanster_power",
+                      "section": 2,
+                      "color": "var(--color-1)"
+                    },
+                    {
+                      "id": "sensor.ladugarden_lilla_hons_varme_power",
+                      "section": 2,
+                      "name": "Lilla värme"
+                    },
+                    {
+                      "id": "device_tracker.4pm_hons",
+                      "section": 2,
+                      "name": "4PM",
+                      "entity_id": "sensor.stora_hons_varme_power",
+                      "type": "remaining_child_state"
+                    },
+                    {
+                      "id": "sensor.frostvakt_stora_hons_power",
+                      "section": 3,
+                      "name": "Frost stora",
+                      "color": "var(--color-1)"
+                    },
+                    {
+                      "id": "sensor.ladugarden_frostvakt_svin_och_far_power",
+                      "section": 2
+                    },
+                    {
+                      "id": "sensor.stora_hons_varme_power",
+                      "name": "Stora värme",
+                      "section": 3,
+                      "color": "var(--color-1)"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "source": "sensor.p1ib_active_power_l1",
+                      "target": "sensor.ute_motorvarmare_vanster_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_plus_q1_q4",
+                      "target": "fel"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_plus_q1_q4",
+                      "target": "L0"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_plus_q1_q4",
+                      "target": "sensor.p1ib_active_power_l1"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_plus_q1_q4",
+                      "target": "sensor.p1ib_active_power_l2"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_plus_q1_q4",
+                      "target": "sensor.p1ib_active_power_l3"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l3",
+                      "target": "device_tracker.4pm_hons"
+                    },
+                    {
+                      "source": "device_tracker.4pm_hons",
+                      "target": "sensor.stora_hons_varme_power"
+                    },
+                    {
+                      "source": "device_tracker.4pm_hons",
+                      "target": "sensor.frostvakt_stora_hons_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l2",
+                      "target": "sensor.ladugarden_lilla_hons_varme_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l2",
+                      "target": "sensor.ladugarden_lilla_hons_varme_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l3",
+                      "target": "sensor.ladugarden_frostvakt_svin_och_far_power"
+                    }
+                  ],
+                  "sections": [
+                    {
+                      "sort_group_by_parent": false
+                    },
+                    {},
+                    {},
+                    {
+                      "sort_by": "state",
+                      "sort_group_by_parent": true
+                    },
+                    {},
+                    {}
+                  ],
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": 6
+                  },
+                  "layout": "horizontal",
+                  "show_names": true,
+                  "show_icons": false,
+                  "show_states": true,
+                  "show_units": true,
+                  "box_thickness": 10,
+                  "height": 300
+                }
+              ],
+              "column_span": 2
             }
           ],
           "footer": {

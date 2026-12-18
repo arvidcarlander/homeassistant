@@ -12,6 +12,55 @@
               "type": "grid",
               "cards": [
                 {
+                  "type": "heading",
+                  "heading": "New section"
+                },
+                {
+                  "show_state": true,
+                  "show_name": true,
+                  "camera_view": "live",
+                  "fit_mode": "cover",
+                  "type": "picture-entity",
+                  "entity": "camera.sabyas_gardsbutik_tapocamerascontrol_hd_stream"
+                },
+                {
+                  "type": "custom:mushroom-chips-card",
+                  "chips": [
+                    {
+                      "type": "entity",
+                      "entity": "binary_sensor.sabyas_gardsbutik_tapocamerascontrol_sabyas_gardsbutik_motion_alarm",
+                      "name": "Motion Alarm",
+                      "card_mod": {
+                        "style": "ha-card {\n  {% if is_state('binary_sensor.sabyas_gardsbutik_tapocamerascontrol_sabyas_gardsbutik_motion_alarm', 'on') %}\n    --text-color: red !important;\n    --icon-color: red !important;\n    animation: blink 1s infinite;\n  {% else %}\n    --text-color: green !important;\n    --icon-color: green !important;\n   \n  {% endif %}\n}\n@keyframes blink {\n  50% {\n    opacity: 0;\n  }\n}\n"
+                      },
+                      "content_info": "name"
+                    },
+                    {
+                      "type": "entity",
+                      "entity": "binary_sensor.sabyas_gardsbutik_tapocamerascontrol_sabyas_gardsbutik_person_detection",
+                      "content_info": "name",
+                      "name": "Person",
+                      "card_mod": {
+                        "style": "ha-card {\n  {% if is_state(' binary_sensor.sabyas_gardsbutik_tapocamerascontrol_sabyas_gardsbutik_person_detection', 'On') %}\n    --text-color: red !important;\n    --icon-color: red !important;\n    animation: blink 1s infinite;\n  {% else %}\n    --text-color: green !important;\n    --icon-color: green !important;\n   \n  {% endif %}\n}\n@keyframes blink {\n  50% {\n    opacity: 0;\n  }\n}\n"
+                      }
+                    },
+                    {
+                      "type": "entity",
+                      "entity": "binary_sensor.sabyas_gardsbutik_tapocamerascontrol_sabyas_gardsbutik_cell_motion_detection",
+                      "name": "Cell motion",
+                      "card_mod": {
+                        "style": "ha-card {\n  {% if is_state(' binary_sensor.sabyas_gardsbutik_tapocamerascontrol_sabyas_gardsbutik_person_detection', 'on') %}\n    --text-color: red !important;\n    --icon-color: red !important;\n    animation: blink 1s infinite;\n  {% else %}\n    --text-color: green !important;\n    --icon-color: green !important;\n   \n  {% endif %}\n}\n@keyframes blink {\n  50% {\n    opacity: 0;\n  }\n}\n"
+                      },
+                      "content_info": "name"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
                   "show_state": true,
                   "show_name": true,
                   "camera_view": "live",
@@ -121,15 +170,6 @@
                   "type": "button",
                   "entity": "light.stora_utelampor",
                   "show_state": false
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
-                  "heading": "New section"
                 }
               ]
             }

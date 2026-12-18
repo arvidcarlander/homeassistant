@@ -47,7 +47,7 @@
                         "action": "toggle"
                       },
                       "card_mod": {
-                        "style": ":host {\n  --card-mod-icon-color:\n{% set age = as_timestamp(now()) -\n  as_timestamp(states[config.entity].last_reported) %}\n{% if age > 120%}\n  yellow\n{% elif is_state(config.entity, 'on') %}\n\n  green\n  \n{% else %}\n  red\n{% endif %};\n}\n"
+                        "style": ":host {\n  --card-mod-icon-color:\n{% set age = as_timestamp(now()) -\n  as_timestamp(states[config.entity].last_reported) %}\n{% if age > 20%}\n  pink\n{% elif is_state(config.entity, 'on') %}\n\n  green\n  \n{% else %}\n  red\n{% endif %};\n}\n"
                       }
                     },
                     {
@@ -288,18 +288,32 @@
                   }
                 },
                 {
+                  "show_name": true,
+                  "show_icon": false,
                   "type": "button",
-                  "name": "Kiosk mode",
-                  "icon": "mdi:fullscreen",
-                  "show_name": false,
+                  "icon": "mdi:text",
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "input_text.set_value",
+                    "target": {
+                      "entity_id": [
+                        "input_text.flexutrymme_a"
+                      ]
+                    },
+                    "data": {
+                      "value": "El"
+                    }
+                  },
+                  "show_state": false,
+                  "entity": "input_text.flexutrymme_a",
                   "grid_options": {
                     "columns": 2,
                     "rows": 1
                   },
-                  "icon_height": "40px",
-                  "tap_action": {
-                    "action": "javascript",
-                    "javascript": "[[[\n  const url = new URL(window.location.href);\n  url.searchParams.set('kiosk', '');\n  window.location.href = url.toString();\n]]]\n"
+                  "name": "El",
+                  "hold_action": {
+                    "action": "navigate",
+                    "navigation_path": "/dashboard-el"
                   }
                 }
               ],
@@ -409,7 +423,11 @@
                   "icon_height": "40px",
                   "entity": "scene.mys",
                   "double_tap_action": {
-                    "action": "toggle"
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.mys"
+                    }
                   },
                   "hold_action": {
                     "action": "perform-action",
@@ -517,27 +535,14 @@
                           "state_not": "idle"
                         }
                       ]
+                    },
+                    {
+                      "condition": "location",
+                      "locations": [
+                        "not_home"
+                      ]
                     }
                   ]
-                },
-                {
-                  "type": "custom:advanced-camera-card",
-                  "cameras": [
-                    {
-                      "camera_entity": "camera.gardskamera_live_view"
-                    }
-                  ],
-                  "visibility": [
-                    {
-                      "condition": "state",
-                      "entity": "switch.gardskamera_motion_detection",
-                      "state": "on"
-                    }
-                  ],
-                  "grid_options": {
-                    "columns": 6,
-                    "rows": "auto"
-                  }
                 },
                 {
                   "type": "statistics-graph",
@@ -604,7 +609,8 @@
                     },
                     "sensor.tasmota_ute",
                     "sensor.ockelbo_air_temperature",
-                    "sensor.ockelbo_road_temperature"
+                    "sensor.ockelbo_road_temperature",
+                    "sensor.tasmota_sht3x_temperature"
                   ],
                   "days_to_show": 1,
                   "period": "5minute",
@@ -633,6 +639,210 @@
             {
               "type": "grid",
               "cards": [
+                {
+                  "type": "custom:sankey-chart",
+                  "round": 0,
+                  "unit": "current",
+                  "nodes": [
+                    {
+                      "id": "L0",
+                      "section": 1,
+                      "type": "remaining_child_state",
+                      "name": "L0"
+                    },
+                    {
+                      "id": "sensor.grid_current_l1",
+                      "section": 1,
+                      "name": "L1",
+                      "color": "brown"
+                    },
+                    {
+                      "id": "sensor.grid_current_l2",
+                      "section": 1,
+                      "name": "L2",
+                      "color": "blue"
+                    },
+                    {
+                      "id": "sensor.grid_current_l3",
+                      "section": 1,
+                      "name": "L3",
+                      "color": "yellow"
+                    },
+                    {
+                      "id": "lada_l1",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "lada"
+                    },
+                    {
+                      "id": "lada_l2",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "lada l2"
+                    },
+                    {
+                      "id": "lada_l3",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "lada l3"
+                    },
+                    {
+                      "id": "tegel_l1",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "tegel l1"
+                    },
+                    {
+                      "id": "sensor.ute_motorvarmare_vanster_current",
+                      "section": 3,
+                      "color": "var(--color-1)",
+                      "name": "Motor vänster"
+                    },
+                    {
+                      "id": "sensor.ladugarden_lilla_hons_varme_current",
+                      "section": 3,
+                      "name": "Värme lilla"
+                    },
+                    {
+                      "id": "sensor.ladugarden_frostvakt_svin_och_far_current",
+                      "section": 3,
+                      "name": "Frost svin/får"
+                    },
+                    {
+                      "id": "sensor.stora_hons_varme_current_2",
+                      "name": "Värme stora",
+                      "section": 3,
+                      "color": "var(--color-1)"
+                    },
+                    {
+                      "id": "sensor.frostvakt_stora_hons_current_2",
+                      "section": 3,
+                      "name": "Frost stora",
+                      "color": "var(--color-1)"
+                    },
+                    {
+                      "id": "sensor.stora_gardslampan_current",
+                      "section": 3,
+                      "name": "Gård stora"
+                    },
+                    {
+                      "id": "sensor.stora_tegel_current_2",
+                      "section": 3,
+                      "name": "Gård tegel"
+                    },
+                    {
+                      "id": "sensor.main_fuse_capacity",
+                      "section": 0,
+                      "name": "Grid"
+                    },
+                    {
+                      "id": "sensor.main_fuse_capacity_2",
+                      "entity_id": "sensor.main_fuse_capacity",
+                      "section": 0,
+                      "name": "Grid"
+                    },
+                    {
+                      "id": "sensor.main_fuse_capacity_3",
+                      "entity_id": "sensor.main_fuse_capacity",
+                      "section": 0,
+                      "name": "Grid"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "source": "sensor.p1ib_active_power_l1",
+                      "target": "sensor.ute_motorvarmare_vanster_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l2",
+                      "target": "sensor.ladugarden_lilla_hons_varme_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l2",
+                      "target": "sensor.ladugarden_lilla_hons_varme_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l3",
+                      "target": "sensor.ladugarden_frostvakt_svin_och_far_current"
+                    },
+                    {
+                      "source": "sensor.main_fuse_capacity",
+                      "target": "sensor.grid_current_l1"
+                    },
+                    {
+                      "source": "sensor.main_fuse_capacity_2",
+                      "target": "sensor.grid_current_l2"
+                    },
+                    {
+                      "source": "sensor.main_fuse_capacity_3",
+                      "target": "sensor.grid_current_l3"
+                    },
+                    {
+                      "source": "lada_l1",
+                      "target": "sensor.ute_motorvarmare_vanster_current"
+                    },
+                    {
+                      "source": "sensor.grid_current_l1",
+                      "target": "lada_l1"
+                    },
+                    {
+                      "source": "sensor.grid_current_l3",
+                      "target": "lada_l3"
+                    },
+                    {
+                      "source": "lada_l3",
+                      "target": "sensor.ladugarden_frostvakt_svin_och_far_current"
+                    },
+                    {
+                      "source": "lada_l3",
+                      "target": "sensor.stora_hons_varme_current_2"
+                    },
+                    {
+                      "source": "lada_l2",
+                      "target": "sensor.ladugarden_lilla_hons_varme_current"
+                    },
+                    {
+                      "source": "sensor.grid_current_l2",
+                      "target": "lada_l2"
+                    },
+                    {
+                      "source": "lada_l3",
+                      "target": "sensor.frostvakt_stora_hons_current_2"
+                    },
+                    {
+                      "source": "lada_l1",
+                      "target": "sensor.stora_gardslampan_current"
+                    },
+                    {
+                      "source": "tegel_l1",
+                      "target": "sensor.stora_tegel_current_2"
+                    },
+                    {
+                      "source": "sensor.grid_current_l1",
+                      "target": "tegel_l1"
+                    }
+                  ],
+                  "sections": [
+                    {},
+                    {},
+                    {},
+                    {
+                      "sort_by": "state",
+                      "sort_group_by_parent": true
+                    }
+                  ],
+                  "grid_options": {
+                    "rows": "auto",
+                    "columns": "full"
+                  },
+                  "layout": "horizontal",
+                  "show_names": true,
+                  "show_icons": false,
+                  "show_states": true,
+                  "show_units": true,
+                  "box_thickness": 10,
+                  "height": 300
+                },
                 {
                   "type": "custom:apexcharts-card",
                   "show": {
@@ -790,17 +1000,52 @@
                 {
                   "type": "tile",
                   "grid_options": {
-                    "columns": 6,
-                    "rows": 2
+                    "columns": 12,
+                    "rows": 3
                   },
                   "entity": "vacuum.karen",
                   "vertical": false,
                   "features": [
                     {
-                      "type": "vacuum-commands"
+                      "type": "vacuum-commands",
+                      "commands": [
+                        "start_pause",
+                        "stop",
+                        "return_home",
+                        "locate"
+                      ]
                     },
                     {
                       "type": "vacuum-fan-speed"
+                    },
+                    {
+                      "type": "custom:entity-progress-multi-feature",
+                      "entities": [
+                        {
+                          "entity": "sensor.karen_battery_level"
+                        }
+                      ],
+                      "hide": [
+                        "name"
+                      ],
+                      "bar_max_width": "300px",
+                      "bar_size": "xlarge"
+                    },
+                    {
+                      "type": "custom:entity-progress-multi-feature",
+                      "entities": [
+                        {
+                          "entity": "sensor.karen_cleaned_area"
+                        },
+                        {
+                          "entity": "sensor.karen_cleaning_time"
+                        },
+                        {
+                          "entity": "select.karen_drying_time",
+                          "bar_stack": {}
+                        }
+                      ],
+                      "hide": []
                     }
                   ],
                   "features_position": "inline"
@@ -826,19 +1071,6 @@
                   "features_position": "bottom"
                 },
                 {
-                  "show_state": false,
-                  "show_name": false,
-                  "camera_view": "auto",
-                  "fit_mode": "cover",
-                  "type": "picture-entity",
-                  "entity": "camera.karen_map",
-                  "camera_image": "camera.karen_map",
-                  "grid_options": {
-                    "columns": "full",
-                    "rows": "auto"
-                  }
-                },
-                {
                   "show_name": true,
                   "show_icon": false,
                   "type": "button",
@@ -860,6 +1092,19 @@
                       "entity_id": "vacuum.karen"
                     },
                     "data": {}
+                  }
+                },
+                {
+                  "show_state": false,
+                  "show_name": false,
+                  "camera_view": "auto",
+                  "fit_mode": "cover",
+                  "type": "picture-entity",
+                  "entity": "camera.karen_map",
+                  "camera_image": "camera.karen_map",
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": "auto"
                   }
                 }
               ],
@@ -891,8 +1136,28 @@
                       "state": "Vita"
                     }
                   ],
+                  "view": "flat",
+                  "plan_rotation": 0
+                },
+                {
+                  "type": "custom:houseplan-card",
+                  "grid_options": {
+                    "columns": "full",
+                    "rows": 1
+                  },
+                  "rotation": 0,
+                  "kiosk": true,
+                  "icon_size": 5,
+                  "live_states": true,
+                  "visibility": [
+                    {
+                      "condition": "state",
+                      "entity": "input_text.flexutrymme_a",
+                      "state": "Vita"
+                    }
+                  ],
                   "view": "iso",
-                  "plan_rotation": 315
+                  "plan_rotation": 270
                 }
               ],
               "visibility": [
@@ -973,6 +1238,28 @@
                 {
                   "type": "heading",
                   "heading": "New section"
+                },
+                {
+                  "show_state": true,
+                  "show_name": false,
+                  "camera_view": "auto",
+                  "fit_mode": "fill",
+                  "type": "picture-entity",
+                  "entity": "camera.sabyas_gardsbutik_live_view",
+                  "camera_image": "camera.sabyas_gardsbutik_live_view",
+                  "grid_options": {
+                    "rows": 3,
+                    "columns": 6
+                  },
+                  "show_entity_picture": true
+                }
+              ],
+              "visibility": [
+                {
+                  "condition": "location",
+                  "locations": [
+                    "not_home"
+                  ]
                 }
               ]
             }

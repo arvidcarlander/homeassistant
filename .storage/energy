@@ -14,13 +14,27 @@
         "number_energy_price": null,
         "entity_energy_price_export": null,
         "number_energy_price_export": null,
-        "cost_adjustment_day": 0.0
+        "cost_adjustment_day": 0.0,
+        "power_config": {
+          "stat_rate": "sensor.p1ib_active_power_plus_q1_q4"
+        },
+        "stat_rate": "sensor.p1ib_active_power_plus_q1_q4"
       }
     ],
     "device_consumption": [
       {
         "stat_consumption": "sensor.stora_hons_varme_energy",
         "stat_rate": "sensor.stora_hons_varme_power"
+      },
+      {
+        "stat_consumption": "sensor.ladugarden_lilla_hons_varme_energy",
+        "stat_rate": "sensor.ladugarden_lilla_hons_varme_power",
+        "name": "Lilla höns värme"
+      },
+      {
+        "stat_consumption": "sensor.frostvakt_stora_hons_energy",
+        "stat_rate": "sensor.frostvakt_stora_hons_power",
+        "name": "Frostvakt Stora"
       }
     ],
     "device_consumption_water": []

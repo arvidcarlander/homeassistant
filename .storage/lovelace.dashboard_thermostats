@@ -12,202 +12,12 @@
               "type": "grid",
               "cards": [
                 {
-                  "type": "thermostat",
-                  "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
-                  "name": "Stora frysen",
-                  "show_current_as_primary": true,
-                  "features": [
-                    {
-                      "type": "climate-hvac-modes"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "tile",
-                  "grid_options": {
-                    "rows": "auto",
-                    "columns": "full"
-                  },
-                  "entity": "switch.tegel_storfrysenaktiverare",
-                  "name": "Stora frysen på/av",
-                  "show_entity_picture": false,
-                  "hide_state": false,
-                  "state_content": [
-                    "state",
-                    "last_updated",
-                    "last_changed"
-                  ],
-                  "vertical": false,
-                  "features": [
-                    {
-                      "type": "toggle"
-                    }
-                  ],
-                  "features_position": "inline"
-                },
-                {
-                  "type": "tile",
-                  "grid_options": {
-                    "columns": "full",
-                    "rows": "auto"
-                  },
-                  "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
-                  "name": "Termostat på/av",
-                  "hide_state": false,
-                  "state_content": [
-                    "last_updated",
-                    "last_changed"
-                  ],
-                  "vertical": false,
-                  "features": [
-                    {
-                      "type": "climate-hvac-modes"
-                    }
-                  ],
-                  "features_position": "inline"
-                },
-                {
-                  "type": "tile",
-                  "grid_options": {
-                    "columns": "full",
-                    "rows": "auto"
-                  },
-                  "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
-                  "name": "Satt temperatur",
-                  "hide_state": false,
-                  "state_content": [
-                    "last_updated",
-                    "last_changed"
-                  ],
-                  "vertical": false,
-                  "features": [
-                    {
-                      "type": "target-temperature"
-                    }
-                  ],
-                  "features_position": "inline"
-                },
-                {
-                  "type": "custom:entity-progress-card",
-                  "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
-                  "attribute": "current_temperature",
-                  "name": "Frystemperatur",
-                  "value_compact": false,
-                  "value_sign": false,
-                  "min_value": {
-                    "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
-                    "attribute": "min_temp"
-                  },
-                  "max_value": {
-                    "entity": "climate.tegel_storfrysenaktiverare_storfrysentermostat",
-                    "attribute": "max_temp"
-                  },
-                  "multiline": false,
-                  "unit": "C",
-                  "state_content": [
-                    "last_updated",
-                    "last_changed"
-                  ],
-                  "grid_options": {
-                    "columns": "full",
-                    "rows": 1
-                  }
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
                   "type": "heading",
                   "heading": "New section"
                 },
                 {
-                  "type": "tile",
-                  "entity": "sensor.ockelbo_air_temperature",
-                  "state_content": [
-                    "last_changed",
-                    "last_updated",
-                    "state"
-                  ],
-                  "vertical": false,
-                  "features_position": "bottom",
-                  "grid_options": {
-                    "columns": "full",
-                    "rows": "auto"
-                  }
-                },
-                {
-                  "type": "tile",
-                  "entity": "input_number.test_number_helper",
-                  "state_content": [
-                    "last_changed",
-                    "last_updated"
-                  ],
-                  "vertical": false,
-                  "features_position": "bottom"
-                },
-                {
-                  "type": "entities",
-                  "entities": [
-                    {
-                      "entity": "input_number.test_number_helper"
-                    }
-                  ]
-                },
-                {
-                  "type": "custom:entity-progress-card-template",
-                  "entity": "light.stora_utelampor",
-                  "icon": "mdi:washing-machine",
-                  "name": "Entity Progress Card",
-                  "secondary": "{{( (as_timestamp(now()) -as_timestamp(states.sensor.test_template_sensor.last_changed))*60/100)|int}}",
-                  "badge_icon": "mdi:update",
-                  "badge_color": "green",
-                  "percent": "{{( (as_timestamp(now()) -as_timestamp(states.sensor.test_template_sensor.last_changed))*60/100)}}",
-                  "force_circular_background": true
-                },
-                {
-                  "type": "custom:entity-progress-card",
-                  "entity": "sensor.test_template_sensor",
-                  "name": "Simulated temperature",
-                  "min_value": 0,
-                  "max_value": 10,
-                  "value": "{{ (as_timestamp(now()) -      as_timestamp(states.sensor.simulated_temperature.last_updated)) | int }}\n",
-                  "state_content": [
-                    "last_changed",
-                    "last_updated"
-                  ],
-                  "custom_info": "{{( (as_timestamp(now()) -as_timestamp(states.sensor.test_template_sensor.last_changed))/100)|int}}",
-                  "multiline": false,
-                  "value_sign": true,
-                  "grid_options": {
-                    "rows": "auto",
-                    "columns": "full"
-                  }
-                },
-                {
-                  "type": "entity",
-                  "entity": "input_number.test_number_helper"
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "user",
-                  "users": []
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
                   "type": "thermostat",
-                  "entity": "climate.arvids_kontor_arvids_kontorslampa_testthermostat",
+                  "entity": "climate.stora_hons_varme_stora_hons",
                   "features": [
                     {
                       "style": "icons",
@@ -216,91 +26,33 @@
                         "heat",
                         "off"
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "custom:apexcharts-card",
+                  "graph_span": "24h",
+                  "series": [
+                    {
+                      "entity": "climate.stora_hons_varme_stora_hons",
+                      "attribute": "current_temperature",
+                      "name": "Current"
                     },
                     {
-                      "type": "custom:sensor-bar-card-plus-feature",
-                      "entity": "input_number.test_elapsed_sensor",
-                      "bar": {
-                        "needle": {
-                          "show": true
-                        },
-                        "fill_style": "gradient"
-                      },
-                      "scale": {
-                        "max": {
-                          "fixed": 60
-                        },
-                        "min": {
-                          "fixed": 0
-                        }
-                      }
+                      "entity": "climate.stora_hons_varme_stora_hons",
+                      "attribute": "temperature",
+                      "name": "Target",
+                      "curve": "stepline"
                     }
                   ],
-                  "show_current_as_primary": true,
-                  "name": "Test termostat"
-                },
-                {
-                  "type": "entities",
-                  "entities": [
-                    {
-                      "entity": "input_text.test_text_helper",
-                      "name": " "
-                    }
-                  ],
-                  "title": "Simulerad temperatur",
-                  "show_header_toggle": true
-                },
-                {
-                  "type": "tile",
-                  "entity": "sensor.test_template_sensor",
-                  "hide_state": true,
-                  "vertical": false,
-                  "features": [
-                    {
-                      "type": "trend-graph"
-                    }
-                  ],
-                  "features_position": "bottom"
-                },
-                {
-                  "type": "custom:auto-entities",
-                  "card": {
-                    "type": "entities",
-                    "title": null,
-                    "show_header_toggle": false
+                  "chart_type": "line",
+                  "all_series_config": {
+                    "min": -5,
+                    "max": 30
                   },
-                  "filter": {
-                    "template": "{{ label_entities('temp') | select('match', 'sensor\\.') | list }}\n"
-                  },
-                  "visibility": [
-                    {
-                      "condition": "location",
-                      "locations": [
-                        "not_home"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "tile",
-                  "entity": "input_number.test_elapsed_sensor",
-                  "name": "Ålder",
-                  "hide_state": true,
-                  "vertical": false,
-                  "features": [
-                    {
-                      "type": "numeric-input"
-                    }
-                  ],
-                  "features_position": "bottom"
-                }
-              ],
-              "visibility": [
-                {
-                  "condition": "location",
-                  "locations": [
-                    "not_home"
-                  ]
+                  "now": {
+                    "show": true
+                  }
                 }
               ]
             }
