@@ -80,6 +80,16 @@
                         "action": "toggle"
                       },
                       "icon": "mdi:egg"
+                    },
+                    {
+                      "entity": "switch.sommarhagen",
+                      "icon": "fa6-solid:tractor",
+                      "hold_action": {
+                        "action": "toggle"
+                      },
+                      "double_tap_action": {
+                        "action": "toggle"
+                      }
                     }
                   ],
                   "grid_options": {

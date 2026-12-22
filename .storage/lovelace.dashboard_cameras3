@@ -54,6 +54,19 @@
                       "content_info": "name"
                     }
                   ]
+                },
+                {
+                  "type": "history-graph",
+                  "entities": [
+                    "binary_sensor.sabyas_gardsbutik_tapocamerascontrol_sabyas_gardsbutik_motion_alarm",
+                    "binary_sensor.sabyas_gardsbutik_tapocamerascontrol_sabyas_gardsbutik_person_detection"
+                  ],
+                  "title": "History",
+                  "hours_to_show": 1,
+                  "expand_legend": false,
+                  "grid_options": {
+                    "columns": "full"
+                  }
                 }
               ]
             },
@@ -112,6 +125,24 @@
                     }
                   ],
                   "features_position": "bottom"
+                },
+                {
+                  "type": "custom:auto-entities",
+                  "card": {
+                    "type": "entities",
+                    "title": "Tapo C200",
+                    "show_header_toggle": false
+                  },
+                  "filter": {
+                    "include": [
+                      {
+                        "entity_id": "*sabyas_gardsbutik_tapocamerascontrol*"
+                      }
+                    ]
+                  },
+                  "sort": {
+                    "method": "name"
+                  }
                 }
               ],
               "column_span": 1
@@ -172,6 +203,15 @@
                   "show_state": false
                 }
               ]
+            },
+            {
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "History"
+                }
+              ],
+              "column_span": 1
             }
           ]
         }

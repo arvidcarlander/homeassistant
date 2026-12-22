@@ -17,6 +17,13 @@
         "content_type": "image/png",
         "name": "vita.png",
         "uploaded_at": "2026-10-09T13:08:03.570914+00:00"
+      },
+      {
+        "id": "d8b8df7669287e4e0875ef23788afa48",
+        "filesize": 50257,
+        "content_type": "image/png",
+        "name": "Fasdiagram.png",
+        "uploaded_at": "2026-12-21T22:36:06.610384+00:00"
       }
     ]
   }

@@ -6,6 +6,9 @@ default_config:
 frontend:
   themes: !include_dir_merge_named themes
 
+lovelace:
+  dashboards: !include dashboards.yaml
+
 script: !include scripts.yaml
 scene: !include scenes.yaml
 automation: !include automations.yaml

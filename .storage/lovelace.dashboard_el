@@ -4,6 +4,14 @@
   "key": "lovelace.dashboard_el",
   "data": {
     "config": {
+      "header_cards": {
+        "cards": [
+          {
+            "type": "markdown",
+            "content": "<small>{{ states(\"sensor.current_time\") }} **U** {{ states('sensor.ockelbo_air_temperature') | round(0)}}&nbsp;&nbsp; **V** {{ states('sensor.ockelbo_road_temperature') | round(0)}}&nbsp;&nbsp; **Vi** {{ states('sensor.ockelbo_wind_speed') | round(0)}}/{{ states('sensor.ockelbo_wind_direction_cardinal') }}&nbsp; **R** {{ states('sensor.ockelbo_precipitation_intensity') |round(0)}}&nbsp; **N** {{ '-' if states('sensor.ockelbo_precipitation_intensity') | float(0) == 0 else states('sensor.ockelbo_precipitation_type')~'/'~states('sensor.ockelbo_water_equivalent_depth_on_road') }} &nbsp;**V** {{ '∞' if states('sensor.ockelbo_visible_distance') | float(0) > 100 else (states('sensor.ockelbo_visible_distance') | float(0) | round(0) | int ~ ' m') }}&nbsp;**SP** {{ (states('sensor.nord_pool_se2_current_price')|float(0)*100) | round(0)}}&nbsp;</small>\n"
+          }
+        ]
+      },
       "views": [
         {
           "type": "sections",
@@ -44,54 +52,87 @@
                       "id": "lada_l1",
                       "section": 2,
                       "type": "remaining_child_state",
-                      "name": "lada l1"
+                      "name": "lada 1",
+                      "color": "green"
                     },
                     {
                       "id": "lada_l2",
                       "section": 2,
                       "type": "remaining_child_state",
-                      "name": "lada l2"
+                      "name": "lada 2",
+                      "color": "green"
                     },
                     {
                       "id": "lada_l3",
                       "section": 2,
                       "type": "remaining_child_state",
-                      "name": "lada l3"
+                      "name": "lada 3",
+                      "color": "green"
                     },
                     {
                       "id": "sensor.3em_tegel_p1_current",
                       "section": 2,
-                      "name": "tegel l1"
+                      "name": "tegel l1",
+                      "color": "purple"
                     },
                     {
                       "id": "sensor.3em_tegel_p2_current_2",
                       "entity_id": "sensor.3em_tegel_p2_current",
                       "section": 2,
-                      "name": "tegel l2"
+                      "name": "tegel l2",
+                      "color": "purple"
                     },
                     {
-                      "id": "sensor.3em_tegel_p2_current",
+                      "id": "sensor.3em_tegel_p3_current",
                       "section": 2,
-                      "name": "tegel l3"
+                      "name": "tegel l3",
+                      "color": "purple"
                     },
                     {
                       "id": "vita l1",
                       "section": 2,
                       "type": "remaining_child_state",
-                      "name": "vita l1"
+                      "name": "vita l1",
+                      "color": "white"
                     },
                     {
                       "id": "vita l2",
                       "section": 2,
                       "type": "remaining_child_state",
-                      "name": "vita l2"
+                      "name": "vita l2",
+                      "color": "white"
                     },
                     {
                       "id": "vita l3",
                       "section": 2,
                       "type": "remaining_child_state",
-                      "name": "vita l3"
+                      "name": "vita l3",
+                      "color": "white"
                     },
+                    
+                    {
+                      "id": "hast 1",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "häst l",
+                      "color": "grey"
+                    },
+                    {
+                      "id": "hast 2",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "häst 2",
+                      "color": "grey"
+                    },
+                    {
+                      "id": "hast 3",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "häst 3",
+                      "color": "grey"
+                    },
+
+
                     {
                       "id": "sensor.ute_motorvarmare_vanster_current",
                       "section": 3,
@@ -101,7 +142,7 @@
                     {
                       "id": "sensor.ladugarden_lilla_hons_varme_current",
                       "section": 3,
-                      "name": "Lilla värme"
+                      "name": "Värme lilla"
                     },
                     {
                       "id": "sensor.ladugarden_frostvakt_svin_och_far_current",
@@ -110,9 +151,9 @@
                     },
                     {
                       "id": "sensor.stora_hons_varme_current_2",
-                      "name": "Stora värme",
                       "section": 3,
-                      "color": "var(--color-1)"
+                      "color": "var(--color-1)",
+                      "name": "Värme stora"
                     },
                     {
                       "id": "sensor.frostvakt_stora_hons_current_2",
@@ -136,14 +177,9 @@
                       "name": "Stora Parkering"
                     },
                     {
-                      "id": "sensor.frostvakt_stora_hons_current_2_2",
-                      "entity_id": "sensor.frostvakt_stora_hons_current_2",
-                      "section": 3,
-                      "name": "Frost stora"
-                    },
-                    {
                       "id": "sensor.stora_lada_m_tegel_current",
-                      "section": 3
+                      "section": 3,
+                      "name": "Stora lada"
                     },
                     {
                       "id": "sensor.shelly2pmg3_8cbfea94bf24_output_1_current",
@@ -152,6 +188,11 @@
                         "sensor.shelly2pmg3_8cbfea94bf24_output_0_current"
                       ],
                       "name": "Vita hall tak"
+                    },
+                    {
+                      "id": "sensor.vintervatten_tegel_vintervatten_hast_current",
+                      "section": 3,
+                      "name": "Frost tegel"
                     },
                     {
                       "id": "sensor.main_fuse_capacity",
@@ -172,6 +213,11 @@
                       "section": 0,
                       "name": "Grid",
                       "color": "lightyellow"
+                    },
+                    {
+                      "id": "sensor.sommarhagen_current",
+                      "section": 3,
+                      "name": "Värme Traktor"
                     }
                   ],
                   "links": [
@@ -249,10 +295,6 @@
                     },
                     {
                       "source": "lada_l1",
-                      "target": "sensor.frostvakt_stora_hons_current_2_2"
-                    },
-                    {
-                      "source": "lada_l1",
                       "target": "sensor.light_stora_hons_parkering_current"
                     },
                     {
@@ -261,7 +303,7 @@
                     },
                     {
                       "source": "sensor.grid_current_l3",
-                      "target": "sensor.3em_tegel_p2_current"
+                      "target": "sensor.3em_tegel_p3_current"
                     },
                     {
                       "source": "sensor.grid_current_l2",
@@ -279,9 +321,28 @@
                       "source": "sensor.grid_current_l3",
                       "target": "vita l3"
                     },
+
+                    {
+                      "source": "sensor.grid_current_l1",
+                      "target": "hast 1"
+                    },
+                    {
+                      "source": "sensor.grid_current_l2",
+                      "target": "hast 2"
+                    },
+                    {
+                      "source": "sensor.grid_current_l3",
+                      "target": "hast 3"
+                    },
+
+
                     {
                       "source": "vita l1",
                       "target": "sensor.shelly2pmg3_8cbfea94bf24_output_1_current"
+                    },
+                    {
+                      "source": "hast 1",
+                      "target": "sensor.sommarhagen_current"
                     }
                   ],
                   "sections": [
@@ -306,7 +367,7 @@
                   "height": 300
                 }
               ],
-              "column_span": 3
+              "column_span": 4
             },
             {
               "type": "grid",
@@ -369,318 +430,462 @@
                     "rows": "auto",
                     "columns": 6
                   }
+                },
+                {
+                  "type": "custom:apexcharts-card",
+                  "header": {
+                    "title": "ApexCharts-Card"
+                  },
+                  "series": [
+                    {
+                      "entity": "sensor.3em_tegel_p1_current",
+                      "group_by": {
+                        "func": "avg",
+                        "duration": "1h"
+                      },
+                      "color": "red",
+                      "type": "area"
+                    },
+                    {
+                      "entity": "sensor.3em_tegel_p2_current",
+                      "group_by": {
+                        "func": "avg",
+                        "duration": "1h"
+                      },
+                      "color": "blue",
+                      "type": "area"
+                    },
+                    {
+                      "entity": "sensor.3em_tegel_p3_current",
+                      "group_by": {
+                        "func": "avg",
+                        "duration": "1h"
+                      },
+                      "color": "yellow",
+                      "type": "area"
+                    },
+                    {
+                      "entity": "sensor.p1ib_current_l1",
+                      "group_by": {
+                        "func": "avg",
+                        "duration": "1h"
+                      },
+                      "color": "red"
+                    },
+                    {
+                      "entity": "sensor.p1ib_current_l2",
+                      "group_by": {
+                        "func": "avg",
+                        "duration": "1h"
+                      },
+                      "color": "blue"
+                    },
+                    {
+                      "entity": "sensor.p1ib_current_l3",
+                      "group_by": {
+                        "func": "avg",
+                        "duration": "1h"
+                      },
+                      "color": "yellow"
+                    }
+                  ],
+                  "section_mode": true,
+                  "zoom": true
                 }
               ],
               "column_span": 3
             }
-          ]
+          ],
+          "max_columns": 4,
+          "title": "Vy1",
+          "cards": [],
+          "header": {
+            "layout": "center",
+            "badges_position": "top",
+            "badges_wrap": "scroll"
+          }
         },
         {
           "type": "panel",
           "path": "",
           "cards": [
-            {
-              "type": "custom:sankey-chart",
-              "round": 0,
-              "unit": "current",
-              "nodes": [
                 {
-                  "id": "L0",
-                  "section": 1,
-                  "type": "remaining_child_state",
-                  "name": "L0"
-                },
-                {
-                  "id": "sensor.grid_current_l1",
-                  "section": 1,
-                  "name": "L1",
-                  "color": "brown"
-                },
-                {
-                  "id": "sensor.grid_current_l2",
-                  "section": 1,
-                  "name": "L2",
-                  "color": "blue"
-                },
-                {
-                  "id": "sensor.grid_current_l3",
-                  "section": 1,
-                  "name": "L3",
-                  "color": "yellow"
-                },
-                {
-                  "id": "lada_l1",
-                  "section": 2,
-                  "type": "remaining_child_state",
-                  "name": "lada l1",
-                  "color": "Orange"
-                },
-                {
-                  "id": "lada_l2",
-                  "section": 2,
-                  "type": "remaining_child_state",
-                  "name": "lada l2",
-                  "color": "Lightblue"
-                },
-                {
-                  "id": "lada_l3",
-                  "section": 2,
-                  "type": "remaining_child_state",
-                  "name": "lada l3",
-                  "color": "Lightyellow"
-                },
-                {
-                  "id": "sensor.3em_tegel_p1_current",
-                  "section": 2,
-                  "name": "tegel l1",
-                  "color": "Orange"
-                },
-                {
-                  "id": "sensor.3em_tegel_p2_current_2",
-                  "entity_id": "sensor.3em_tegel_p2_current",
-                  "section": 2,
-                  "name": "tegel l2",
-                  "color": "Lightblue"
-                },
-                {
-                  "id": "sensor.3em_tegel_p2_current",
-                  "section": 2,
-                  "name": "tegel l3",
-                  "color": "Lightyellow"
-                },
-                {
-                  "id": "vita l1",
-                  "section": 2,
-                  "type": "remaining_child_state",
-                  "name": "vita l1",
-                  "color": "Orange"
-                },
-                {
-                  "id": "vita l2",
-                  "section": 2,
-                  "type": "remaining_child_state",
-                  "name": "vita l2",
-                  "color": "Lightblue"
-                },
-                {
-                  "id": "vita l3",
-                  "section": 2,
-                  "type": "remaining_child_state",
-                  "name": "vita l3",
-                  "color": "Lightyellow"
-                },
-                {
-                  "id": "sensor.ute_motorvarmare_vanster_current",
-                  "section": 3,
-                  "color": "var(--color-1)",
-                  "name": "Motor vänster"
-                },
-                {
-                  "id": "sensor.ladugarden_lilla_hons_varme_current",
-                  "section": 3,
-                  "name": "Lilla värme"
-                },
-                {
-                  "id": "sensor.ladugarden_frostvakt_svin_och_far_current",
-                  "section": 3,
-                  "name": "Frost svin/får"
-                },
-                {
-                  "id": "sensor.stora_hons_varme_current_2",
-                  "name": "Stora värme",
-                  "section": 3,
-                  "color": "var(--color-1)"
-                },
-                {
-                  "id": "sensor.frostvakt_stora_hons_current_2",
-                  "section": 3,
-                  "name": "Frost stora",
-                  "color": "var(--color-1)"
-                },
-                {
-                  "id": "sensor.stora_gardslampan_current",
-                  "section": 3,
-                  "name": "Stora gård"
-                },
-                {
-                  "id": "sensor.stora_tegel_current_2",
-                  "section": 3,
-                  "name": "Stora Tegel"
-                },
-                {
-                  "id": "sensor.light_stora_hons_parkering_current",
-                  "section": 3,
-                  "name": "Stora Parkering"
-                },
-                {
-                  "id": "sensor.frostvakt_stora_hons_current_2_2",
-                  "entity_id": "sensor.frostvakt_stora_hons_current_2",
-                  "section": 3,
-                  "name": "Stora Höns"
-                },
-                {
-                  "id": "sensor.stora_lada_m_tegel_current",
-                  "section": 3
-                },
-                {
-                  "id": "sensor.shelly2pmg3_8cbfea94bf24_output_1_current",
-                  "section": 3,
-                  "add_entities": [
-                    "sensor.shelly2pmg3_8cbfea94bf24_output_0_current"
+                  "type": "custom:sankey-chart",
+                  "round": 0,
+                  "unit": "current",
+                  "nodes": [
+                    {
+                      "id": "L0",
+                      "section": 1,
+                      "type": "remaining_child_state",
+                      "name": "L0"
+                    },
+                    {
+                      "id": "sensor.grid_current_l1",
+                      "section": 1,
+                      "name": "L1",
+                      "color": "brown"
+                    },
+                    {
+                      "id": "sensor.grid_current_l2",
+                      "section": 1,
+                      "name": "L2",
+                      "color": "blue"
+                    },
+                    {
+                      "id": "sensor.grid_current_l3",
+                      "section": 1,
+                      "name": "L3",
+                      "color": "yellow"
+                    },
+                    {
+                      "id": "lada_l1",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "lada 1",
+                      "color": "green"
+                    },
+                    {
+                      "id": "lada_l2",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "lada 2",
+                      "color": "green"
+                    },
+                    {
+                      "id": "lada_l3",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "lada 3",
+                      "color": "green"
+                    },
+                    {
+                      "id": "sensor.3em_tegel_p1_current",
+                      "section": 2,
+                      "name": "tegel l1",
+                      "color": "purple"
+                    },
+                    {
+                      "id": "sensor.3em_tegel_p2_current_2",
+                      "entity_id": "sensor.3em_tegel_p2_current",
+                      "section": 2,
+                      "name": "tegel l2",
+                      "color": "purple"
+                    },
+                    {
+                      "id": "sensor.3em_tegel_p3_current",
+                      "section": 2,
+                      "name": "tegel l3",
+                      "color": "purple"
+                    },
+                    {
+                      "id": "vita l1",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "vita l1",
+                      "color": "white"
+                    },
+                    {
+                      "id": "vita l2",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "vita l2",
+                      "color": "white"
+                    },
+                    {
+                      "id": "vita l3",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "vita l3",
+                      "color": "white"
+                    },
+                    
+                    {
+                      "id": "hast 1",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "häst l",
+                      "color": "grey"
+                    },
+                    {
+                      "id": "hast 2",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "häst 2",
+                      "color": "grey"
+                    },
+                    {
+                      "id": "hast 3",
+                      "section": 2,
+                      "type": "remaining_child_state",
+                      "name": "häst 3",
+                      "color": "grey"
+                    },
+
+
+                    {
+                      "id": "sensor.ute_motorvarmare_vanster_current",
+                      "section": 3,
+                      "color": "var(--color-1)",
+                      "name": "Motor vänster"
+                    },
+                    {
+                      "id": "sensor.ladugarden_lilla_hons_varme_current",
+                      "section": 3,
+                      "name": "Värme lilla"
+                    },
+                    {
+                      "id": "sensor.ladugarden_frostvakt_svin_och_far_current",
+                      "section": 3,
+                      "name": "Frost svin/får"
+                    },
+                    {
+                      "id": "sensor.stora_hons_varme_current_2",
+                      "section": 3,
+                      "color": "var(--color-1)",
+                      "name": "Värme stora"
+                    },
+                    {
+                      "id": "sensor.frostvakt_stora_hons_current_2",
+                      "section": 3,
+                      "name": "Frost stora",
+                      "color": "var(--color-1)"
+                    },
+                    {
+                      "id": "sensor.stora_gardslampan_current",
+                      "section": 3,
+                      "name": "Stora gård"
+                    },
+                    {
+                      "id": "sensor.stora_tegel_current_2",
+                      "section": 3,
+                      "name": "Stora Tegel"
+                    },
+                    {
+                      "id": "sensor.light_stora_hons_parkering_current",
+                      "section": 3,
+                      "name": "Stora Parkering"
+                    },
+                    {
+                      "id": "sensor.stora_lada_m_tegel_current",
+                      "section": 3,
+                      "name": "Stora lada"
+                    },
+                    {
+                      "id": "sensor.shelly2pmg3_8cbfea94bf24_output_1_current",
+                      "section": 3,
+                      "add_entities": [
+                        "sensor.shelly2pmg3_8cbfea94bf24_output_0_current"
+                      ],
+                      "name": "Vita hall tak"
+                    },
+                    {
+                      "id": "sensor.vintervatten_tegel_vintervatten_hast_current",
+                      "section": 3,
+                      "name": "Frost tegel"
+                    },
+                    {
+                      "id": "sensor.main_fuse_capacity",
+                      "section": 0,
+                      "name": "Grid",
+                      "color": "orange"
+                    },
+                    {
+                      "id": "sensor.main_fuse_capacity_2",
+                      "entity_id": "sensor.main_fuse_capacity",
+                      "section": 0,
+                      "name": "Grid",
+                      "color": "lightblue"
+                    },
+                    {
+                      "id": "sensor.main_fuse_capacity_3",
+                      "entity_id": "sensor.main_fuse_capacity",
+                      "section": 0,
+                      "name": "Grid",
+                      "color": "lightyellow"
+                    },
+                    {
+                      "id": "sensor.sommarhagen_current",
+                      "section": 3,
+                      "name": "Värme Traktor"
+                    }
                   ],
-                  "name": "Vita hall tak"
-                },
-                {
-                  "id": "sensor.main_fuse_capacity",
-                  "section": 0,
-                  "name": "Grid",
-                  "color": "orange"
-                },
-                {
-                  "id": "sensor.main_fuse_capacity_2",
-                  "entity_id": "sensor.main_fuse_capacity",
-                  "section": 0,
-                  "name": "Grid",
-                  "color": "lightblue"
-                },
-                {
-                  "id": "sensor.main_fuse_capacity_3",
-                  "entity_id": "sensor.main_fuse_capacity",
-                  "section": 0,
-                  "name": "Grid",
-                  "color": "lightyellow"
+                  "links": [
+                    {
+                      "source": "sensor.p1ib_active_power_l1",
+                      "target": "sensor.ute_motorvarmare_vanster_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l2",
+                      "target": "sensor.ladugarden_lilla_hons_varme_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l2",
+                      "target": "sensor.ladugarden_lilla_hons_varme_power"
+                    },
+                    {
+                      "source": "sensor.p1ib_active_power_l3",
+                      "target": "sensor.ladugarden_frostvakt_svin_och_far_current"
+                    },
+                    {
+                      "source": "sensor.main_fuse_capacity",
+                      "target": "sensor.grid_current_l1"
+                    },
+                    {
+                      "source": "sensor.main_fuse_capacity_2",
+                      "target": "sensor.grid_current_l2"
+                    },
+                    {
+                      "source": "sensor.main_fuse_capacity_3",
+                      "target": "sensor.grid_current_l3"
+                    },
+                    {
+                      "source": "lada_l1",
+                      "target": "sensor.ute_motorvarmare_vanster_current"
+                    },
+                    {
+                      "source": "sensor.grid_current_l1",
+                      "target": "lada_l1"
+                    },
+                    {
+                      "source": "sensor.grid_current_l3",
+                      "target": "lada_l3"
+                    },
+                    {
+                      "source": "lada_l3",
+                      "target": "sensor.ladugarden_frostvakt_svin_och_far_current"
+                    },
+                    {
+                      "source": "lada_l3",
+                      "target": "sensor.stora_hons_varme_current_2"
+                    },
+                    {
+                      "source": "lada_l2",
+                      "target": "sensor.ladugarden_lilla_hons_varme_current"
+                    },
+                    {
+                      "source": "sensor.grid_current_l2",
+                      "target": "lada_l2"
+                    },
+                    {
+                      "source": "lada_l3",
+                      "target": "sensor.frostvakt_stora_hons_current_2"
+                    },
+                    {
+                      "source": "lada_l1",
+                      "target": "sensor.stora_gardslampan_current"
+                    },
+                    {
+                      "source": "sensor.3em_tegel_p1_current",
+                      "target": "sensor.stora_tegel_current_2"
+                    },
+                    {
+                      "source": "sensor.grid_current_l1",
+                      "target": "sensor.3em_tegel_p1_current"
+                    },
+                    {
+                      "source": "lada_l1",
+                      "target": "sensor.light_stora_hons_parkering_current"
+                    },
+                    {
+                      "source": "lada_l1",
+                      "target": "sensor.stora_lada_m_tegel_current"
+                    },
+                    {
+                      "source": "sensor.grid_current_l3",
+                      "target": "sensor.3em_tegel_p3_current"
+                    },
+                    {
+                      "source": "sensor.grid_current_l2",
+                      "target": "sensor.3em_tegel_p2_current_2"
+                    },
+                    {
+                      "source": "sensor.grid_current_l1",
+                      "target": "vita l1"
+                    },
+                    {
+                      "source": "sensor.grid_current_l2",
+                      "target": "vita l2"
+                    },
+                    {
+                      "source": "sensor.grid_current_l3",
+                      "target": "vita l3"
+                    },
+
+                    {
+                      "source": "sensor.grid_current_l1",
+                      "target": "hast 1"
+                    },
+                    {
+                      "source": "sensor.grid_current_l2",
+                      "target": "hast 2"
+                    },
+                    {
+                      "source": "sensor.grid_current_l3",
+                      "target": "hast 3"
+                    },
+
+
+                    {
+                      "source": "vita l1",
+                      "target": "sensor.shelly2pmg3_8cbfea94bf24_output_1_current"
+                    },
+                    {
+                      "source": "hast 1",
+                      "target": "sensor.sommarhagen_current"
+                    }
+                  ],
+                  "sections": [
+                    {},
+                    {},
+                    {},
+                    {
+                      "sort_by": "state",
+                      "sort_group_by_parent": true
+                    }
+                  ],
+                  "grid_options": {
+                    "rows": "auto",
+                    "columns": "full"
+                  },
+                  "layout": "horizontal",
+                  "show_names": true,
+                  "show_icons": false,
+                  "show_states": true,
+                  "show_units": true,
+                  "box_thickness": 10,
+                  "height": 300
                 }
-              ],
-              "links": [
-                {
-                  "source": "sensor.p1ib_active_power_l1",
-                  "target": "sensor.ute_motorvarmare_vanster_power"
-                },
-                {
-                  "source": "sensor.p1ib_active_power_l2",
-                  "target": "sensor.ladugarden_lilla_hons_varme_power"
-                },
-                {
-                  "source": "sensor.p1ib_active_power_l2",
-                  "target": "sensor.ladugarden_lilla_hons_varme_power"
-                },
-                {
-                  "source": "sensor.p1ib_active_power_l3",
-                  "target": "sensor.ladugarden_frostvakt_svin_och_far_current"
-                },
-                {
-                  "source": "sensor.main_fuse_capacity",
-                  "target": "sensor.grid_current_l1"
-                },
-                {
-                  "source": "sensor.main_fuse_capacity_2",
-                  "target": "sensor.grid_current_l2"
-                },
-                {
-                  "source": "sensor.main_fuse_capacity_3",
-                  "target": "sensor.grid_current_l3"
-                },
-                {
-                  "source": "lada_l1",
-                  "target": "sensor.ute_motorvarmare_vanster_current"
-                },
-                {
-                  "source": "sensor.grid_current_l1",
-                  "target": "lada_l1"
-                },
-                {
-                  "source": "sensor.grid_current_l3",
-                  "target": "lada_l3"
-                },
-                {
-                  "source": "lada_l3",
-                  "target": "sensor.ladugarden_frostvakt_svin_och_far_current"
-                },
-                {
-                  "source": "lada_l3",
-                  "target": "sensor.stora_hons_varme_current_2"
-                },
-                {
-                  "source": "lada_l2",
-                  "target": "sensor.ladugarden_lilla_hons_varme_current"
-                },
-                {
-                  "source": "sensor.grid_current_l2",
-                  "target": "lada_l2"
-                },
-                {
-                  "source": "lada_l3",
-                  "target": "sensor.frostvakt_stora_hons_current_2"
-                },
-                {
-                  "source": "lada_l1",
-                  "target": "sensor.stora_gardslampan_current"
-                },
-                {
-                  "source": "sensor.3em_tegel_p1_current",
-                  "target": "sensor.stora_tegel_current_2"
-                },
-                {
-                  "source": "sensor.grid_current_l1",
-                  "target": "sensor.3em_tegel_p1_current"
-                },
-                {
-                  "source": "lada_l1",
-                  "target": "sensor.frostvakt_stora_hons_current_2_2"
-                },
-                {
-                  "source": "lada_l1",
-                  "target": "sensor.light_stora_hons_parkering_current"
-                },
-                {
-                  "source": "lada_l1",
-                  "target": "sensor.stora_lada_m_tegel_current"
-                },
-                {
-                  "source": "sensor.grid_current_l3",
-                  "target": "sensor.3em_tegel_p2_current"
-                },
-                {
-                  "source": "sensor.grid_current_l2",
-                  "target": "sensor.3em_tegel_p2_current_2"
-                },
-                {
-                  "source": "sensor.grid_current_l1",
-                  "target": "vita l1"
-                },
-                {
-                  "source": "sensor.grid_current_l2",
-                  "target": "vita l2"
-                },
-                {
-                  "source": "sensor.grid_current_l3",
-                  "target": "vita l3"
-                },
-                {
-                  "source": "vita l1",
-                  "target": "sensor.shelly2pmg3_8cbfea94bf24_output_1_current"
-                }
-              ],
-              "sections": [
-                {},
-                {},
-                {},
-                {
-                  "sort_by": "state",
-                  "sort_group_by_parent": true
-                }
-              ],
-              "grid_options": {
-                "rows": "auto",
-                "columns": "full"
+          ],
+          "title": "Vy2"
+        },
+        {
+          "type": "panel",
+          "title": "Fasdiagram",
+          "path": "fasdiagram",
+          "cards": [
+            {
+              "type": "picture",
+              "tap_action": {
+                "action": "url",
+                "url_path": "/api/image/serve/d8b8df7669287e4e0875ef23788afa48/original"
               },
-              "layout": "horizontal",
-              "show_names": true,
-              "show_icons": false,
-              "show_states": true,
-              "show_units": true,
-              "box_thickness": 10,
-              "height": 300
+              "image": {
+                "media_content_id": "media-source://image_upload/d8b8df7669287e4e0875ef23788afa48",
+                "media_content_type": "image/png",
+                "metadata": {
+                  "title": "Fasdiagram.png",
+                  "thumbnail": "/api/image/serve/d8b8df7669287e4e0875ef23788afa48/256x256",
+                  "media_class": "image",
+                  "navigateIds": [
+                    {},
+                    {
+                      "media_content_type": "app",
+                      "media_content_id": "media-source://image_upload"
+                    }
+                  ]
+                }
+              }
             }
           ]
         }

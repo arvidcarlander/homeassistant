@@ -30,6 +30,7 @@
       "panelOrder": [
         "mobil-2",
         "dashboard-el",
+        "el-yaml",
         "energy",
         "dashboard-varme",
         "dashboard-temperatures",

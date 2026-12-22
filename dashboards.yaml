@@ -1,0 +1,6 @@
+el-yaml:
+  mode: yaml
+  title: EL (YAML)
+  icon: mdi:flash
+  show_in_sidebar: true
+  filename: dashboards/el.yaml

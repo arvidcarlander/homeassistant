@@ -6,6 +6,10 @@ instance, checked into git for backup/versioning. There is no build step,
 package manager, or test suite — changes take effect when Home Assistant
 reloads or restarts.
 
+## Change approval
+
+- Ask the user for confirmation before making any changes to files in this repository.
+
 ## Validating changes
 
 - Home Assistant validates YAML config on reload; there is no separate lint

@@ -6,7 +6,7 @@
     "items": [
       {
         "id": "46d98c9a399848c5af81576454e8a2af",
-        "url": "/hacsfiles/apexcharts-card/apexcharts-card.js?hacstag=331701152310",
+        "url": "/hacsfiles/apexcharts-card/apexcharts-card.js?hacstag=331701152320",
         "type": "module"
       },
       {
@@ -41,7 +41,7 @@
       },
       {
         "id": "04cfc9ccf9e04eaa894b6487d686598c",
-        "url": "/hacsfiles/lovelace-mushroom/mushroom.js?hacstag=444350375540",
+        "url": "/hacsfiles/lovelace-mushroom/mushroom.js?hacstag=444350375550",
         "type": "module"
       },
       {
@@ -81,7 +81,7 @@
       },
       {
         "id": "03695768fb3141278dcac10906628d3f",
-        "url": "/hacsfiles/weather-station-flex-card/weather-station-flex-card.js?hacstag=142483592846047",
+        "url": "/hacsfiles/weather-station-flex-card/weather-station-flex-card.js?hacstag=14248359280535531",
         "type": "module"
       },
       {
@@ -135,8 +135,13 @@
         "type": "module"
       },
       {
-        "id": "7bd52f485d2448a7a3659447e02c8635",
-        "url": "/dreame_vacuum/frontend.js?v=629545f1ecae3459e5c43b520c8de747",
+        "id": "f87971b8436947e6825834ba038769af",
+        "url": "/dreame_vacuum/frontend.js?v=c40519d4a3b53741e5c43b520c8de747",
+        "type": "module"
+      },
+      {
+        "id": "68405f6737094992bd201f34968e1909",
+        "url": "/hacsfiles/lovelace-header-cards/lovelace-header-cards.js?hacstag=4661961920010",
         "type": "module"
       }
     ]
